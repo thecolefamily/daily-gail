@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Daily Gail</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Daily Gail">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Mountains+of+Christmas:wght@700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+/* =========================================================
+   THEMES — coastal is the everyday look; "grinch" is December
+   ========================================================= */
+:root{
+  --paper:#fbf7ee; --paper2:#f3ecdc; --ink:#1f2a36; --muted:#5d6672;
+  --accent:#1f5f8b; --accent2:#e07a5f; --rule:#c9bfa8; --card:#fffdf7;
+  --head-font:'Abril Fatface', Georgia, serif;
+  --body-font:'Lora', Georgia, serif;
+  --hand-font:'Caveat', cursive;
+  --w-correct:#4a8f5c; --w-present:#d9a93b; --w-absent:#8b8f96;
+}
+body.grinch{
+  --paper:#f4f8ec; --paper2:#e4efd3; --ink:#1d2b14; --muted:#51613f;
+  --accent:#3f8a24; --accent2:#c8202f; --rule:#a9c08a; --card:#fbfdf6;
+  --head-font:'Mountains of Christmas', 'Abril Fatface', Georgia, serif;
+  --w-correct:#3f8a24; --w-present:#c8202f; --w-absent:#7d8577;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--paper2); color:var(--ink);
+  font-family:var(--body-font); font-size:19px; line-height:1.55;
+  background-image:radial-gradient(rgba(0,0,0,.025) 1px, transparent 1px);
+  background-size:4px 4px;
+}
+a{color:var(--accent)}
+.paper{
+  max-width:980px; margin:0 auto; background:var(--paper);
+  padding:28px 34px 60px; min-height:100vh;
+  box-shadow:0 0 40px rgba(0,0,0,.08);
+  position:relative; overflow:hidden;
+}
+
+/* ---------- Masthead ---------- */
+.masthead{text-align:center; border-bottom:4px double var(--ink); padding-bottom:12px; margin-bottom:6px; position:relative; z-index:1}
+.ears{display:flex; justify-content:space-between; font-size:14px; color:var(--muted); font-style:italic}
+.masthead h1{
+  font-family:var(--head-font); font-weight:400; margin:4px 0 0;
+  font-size:clamp(54px, 10vw, 96px); line-height:1; letter-spacing:1px;
+}
+body.grinch .masthead h1{color:var(--accent); font-weight:700; text-shadow:2px 2px 0 rgba(200,32,47,.25)}
+.tagline{font-family:var(--hand-font); font-size:28px; color:var(--accent2); margin-top:4px}
+.dateline{
+  display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px;
+  border-top:1px solid var(--ink); border-bottom:1px solid var(--ink);
+  padding:6px 4px; font-size:15px; text-transform:uppercase; letter-spacing:1.5px; margin-bottom:22px;
+}
+.banner{
+  text-align:center; font-family:var(--head-font); font-size:32px; padding:14px;
+  border:3px solid var(--accent2); background:var(--card); margin-bottom:22px; border-radius:6px;
+}
+body.grinch .banner{font-weight:700}
+
+/* ---------- Layout ---------- */
+.grid{display:grid; grid-template-columns:1fr; gap:22px}
+@media (min-width:760px){ .grid.two{grid-template-columns:1fr 1fr} }
+section.card{
+  background:var(--card); border:1px solid var(--rule); border-radius:6px;
+  padding:20px 22px; position:relative;
+}
+.kicker{
+  font-size:13px; letter-spacing:2.5px; text-transform:uppercase; color:var(--accent2);
+  font-weight:700; margin-bottom:2px;
+}
+h2{font-family:var(--head-font); font-weight:400; font-size:34px; line-height:1.1; margin:0 0 12px}
+body.grinch h2{font-weight:700; color:var(--accent)}
+h3{font-size:20px; margin:16px 0 6px; border-bottom:1px solid var(--rule); padding-bottom:3px}
+.muted{color:var(--muted); font-size:16px}
+.big-btn{
+  display:inline-block; background:var(--accent); color:#fff; text-decoration:none;
+  padding:12px 22px; border-radius:30px; font-weight:700; font-size:18px; margin-top:8px;
+}
+.placeholder{font-style:italic; color:var(--muted)}
+.rule-fancy{text-align:center; color:var(--rule); letter-spacing:10px; margin:26px 0 18px; font-size:18px}
+
+/* ---------- News ---------- */
+.news-col ul{list-style:none; padding:0; margin:0}
+.news-col li{padding:9px 0; border-bottom:1px dotted var(--rule)}
+.news-col li:last-child{border-bottom:none}
+.news-col a{color:var(--ink); text-decoration:none; font-weight:600}
+.news-col .src{display:block; font-size:14px; color:var(--muted); font-weight:400}
+
+/* ---------- Wordle ---------- */
+.wordle{display:flex; flex-direction:column; align-items:center}
+.board{display:grid; grid-template-rows:repeat(6, 1fr); gap:7px; margin:6px 0 16px}
+.row{display:grid; grid-template-columns:repeat(5, 62px); gap:7px}
+.tile{
+  width:62px; height:62px; border:2px solid var(--rule); display:flex; align-items:center; justify-content:center;
+  font-size:32px; font-weight:700; text-transform:uppercase; background:#fff; border-radius:4px;
+}
+.tile.filled{border-color:var(--muted)}
+.tile.correct{background:var(--w-correct); border-color:var(--w-correct); color:#fff}
+.tile.present{background:var(--w-present); border-color:var(--w-present); color:#fff}
+.tile.absent{background:var(--w-absent); border-color:var(--w-absent); color:#fff}
+.keyboard{width:100%; max-width:640px}
+.krow{display:flex; justify-content:center; gap:6px; margin-bottom:7px}
+.key{
+  flex:1; max-width:56px; height:58px; border:none; border-radius:6px; background:#d8dbd2; color:#1b1b1b;
+  font-size:20px; font-weight:700; font-family:inherit; cursor:pointer; touch-action:manipulation;
+}
+.key.wide{max-width:92px; font-size:15px}
+.key.correct{background:var(--w-correct); color:#fff}
+.key.present{background:var(--w-present); color:#fff}
+.key.absent{background:var(--w-absent); color:#fff}
+.wmsg{min-height:30px; font-weight:700; font-size:20px; text-align:center; color:var(--accent)}
+
+/* ---------- Beach ---------- */
+section.card.beach{
+  padding:0; overflow:hidden; border:none;
+  background:linear-gradient(#bfe3f2 0%, #e9f6fb 38%, #7cc3d6 38.1%, #4ea4bd 52%, #f1dfb7 52.1%, #ecd3a1 100%);
+}
+body.grinch .beach{background:linear-gradient(#d8ecf2 0%, #f2fafc 38%, #8bc6d3 38.1%, #5aa8ba 52%, #f1e3c2 52.1%, #e7d4a8 100%)}
+.beach-inner{padding:20px 22px 24px}
+.beach h2{color:#14394d}
+.beach .kicker{color:#c4552f}
+.beach-cards{display:grid; grid-template-columns:1fr; gap:16px; margin-top:120px}
+@media (min-width:760px){ .beach-cards{grid-template-columns:1fr 1fr} }
+.bcard{background:rgba(255,253,245,.92); border-radius:14px; padding:16px 18px; box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.bcard h3{border:none; margin:0 0 4px; font-family:var(--head-font); font-weight:400; font-size:26px}
+body.grinch .bcard h3{font-weight:700}
+.wx{font-size:20px; margin-bottom:8px}
+.wx .temp{font-size:40px; font-weight:700}
+.sunrow{display:flex; gap:18px; font-size:17px; margin:6px 0 10px; flex-wrap:wrap}
+.tides{width:100%; border-collapse:collapse; font-size:17px}
+.tides td{padding:4px 2px; border-bottom:1px dashed #d8c79e}
+.tides tr.next td{font-weight:700; color:#14394d}
+.sun-deco{position:absolute; top:22px; right:34px; width:70px; height:70px; border-radius:50%;
+  background:radial-gradient(#ffe8a3, #ffc94d); box-shadow:0 0 40px #ffd76a}
+.wave{display:block; width:100%; height:26px}
+
+/* ---------- Lists / misc ---------- */
+.bday-list, .count-list{list-style:none; padding:0; margin:0}
+.bday-list li, .count-list li{display:flex; justify-content:space-between; padding:9px 0; border-bottom:1px dotted var(--rule); gap:10px}
+.bday-list li:last-child, .count-list li:last-child{border-bottom:none}
+.pill{background:var(--paper2); border-radius:20px; padding:2px 12px; font-size:15px; white-space:nowrap; align-self:center; height:fit-content}
+.big-num{font-family:var(--head-font); font-size:64px; line-height:1; color:var(--accent2)}
+body.grinch .big-num{font-weight:700}
+.pats-score{font-size:22px; font-weight:700}
+.note{font-family:var(--hand-font); font-size:30px; line-height:1.3}
+footer{text-align:center; margin-top:40px; font-size:14px; color:var(--muted); font-style:italic}
+
+/* ---------- Video thumbnail ---------- */
+.vthumb{position:relative; cursor:pointer; border-radius:8px; overflow:hidden; background:#000; aspect-ratio:16/9}
+.vthumb img{width:100%; height:100%; object-fit:cover; display:block}
+.vplay{position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:84px; height:84px; border-radius:50%;
+  background:rgba(200,32,47,.92); color:#fff; font-size:38px; display:flex; align-items:center; justify-content:center; padding-left:6px;
+  box-shadow:0 4px 18px rgba(0,0,0,.35)}
+
+/* ---------- Next birthday ---------- */
+.nb-name{font-family:var(--head-font); font-size:34px; line-height:1.15; margin:4px 0}
+body.grinch .nb-name{font-weight:700}
+
+/* ---------- Calendar ---------- */
+.cal-head{display:flex; align-items:center; justify-content:space-between; margin:4px 0 12px}
+.cal-nav{width:54px; height:54px; border-radius:50%; border:2px solid var(--rule); background:var(--paper); font-size:32px; line-height:1; color:var(--ink); cursor:pointer}
+.cal-grid{display:grid; grid-template-columns:repeat(7, 1fr); gap:5px}
+.cal-dow{text-align:center; font-size:13px; letter-spacing:1.5px; text-transform:uppercase; color:var(--muted); font-weight:700; padding-bottom:4px}
+.cal-day{min-height:86px; border:1px solid var(--rule); border-radius:6px; padding:4px 5px; background:var(--paper); cursor:pointer; overflow:hidden; text-align:left; font-family:inherit; color:var(--ink)}
+.cal-day.empty{background:transparent; border:none; cursor:default}
+.cal-day .num{font-weight:700; font-size:17px}
+.cal-day.today{border:3px solid var(--accent2)}
+.cal-day.sel{background:var(--paper2)}
+.cal-ev{display:block; font-size:12px; line-height:1.25; margin-top:2px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.cal-detail{margin-top:14px; min-height:30px}
+.cal-detail li{padding:4px 0}
+.cal-today{background:none; border:none; color:var(--accent); font-family:inherit; font-size:16px; text-decoration:underline; cursor:pointer}
+@media (max-width:620px){ .cal-ev{display:none} .cal-day{min-height:52px} .cal-day.has::after{content:'•'; color:var(--accent2); font-size:22px; display:block; line-height:.6} }
+
+/* ---------- Snow (December only) ---------- */
+.snow{position:absolute; inset:0; pointer-events:none; z-index:0; overflow:hidden}
+.flake{position:absolute; top:-20px; color:#fff; text-shadow:0 0 3px rgba(0,0,0,.25); animation:fall linear infinite; opacity:.9}
+@keyframes fall{to{transform:translateY(110vh)}}
+@media (prefers-reduced-motion:reduce){ .flake{display:none} }
+
+@media (max-width:520px){
+  .paper{padding:18px 14px 40px}
+  .row{grid-template-columns:repeat(5, 52px)} .tile{width:52px; height:52px; font-size:26px}
+}
+</style>
+</head>
+<body>
+<div class="paper">
+  <div class="snow" id="snow"></div>
+
+  <header class="masthead">
+    <div class="ears"><span id="earLeft">Est. 2026</span><span id="earRight">Price: one hug</span></div>
+    <h1>The Daily Gail</h1>
+    <div class="tagline" id="tagline">All the news that's fit to crochet</div>
+  </header>
+  <div class="dateline"><span id="dateText"></span><span id="editionText"></span></div>
+
+  <div id="bdayBanner"></div>
+
+  <!-- NOTE FROM JENNA (hidden until notes are added) -->
+  <section class="card" id="noteCard" style="display:none; margin-bottom:22px">
+    <div class="kicker">Letters to the Editor</div>
+    <h2>A Note from Jenna</h2>
+    <div class="note" id="noteText"></div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="card" style="margin-bottom:22px">
+    <div class="kicker">Front Page</div>
+    <h2>The News</h2>
+    <div class="grid two">
+      <div class="news-col"><h3 id="localA-h"></h3><ul id="localA"><li class="muted">Loading…</li></ul></div>
+      <div class="news-col"><h3 id="localB-h"></h3><ul id="localB"><li class="muted">Loading…</li></ul></div>
+      <div class="news-col"><h3 id="regionA-h"></h3><ul id="regionA"><li class="muted">Loading…</li></ul></div>
+      <div class="news-col"><h3 id="regionB-h"></h3><ul id="regionB"><li class="muted">Loading…</li></ul></div>
+    </div>
+    <div class="news-col"><h3>National</h3><ul id="national"><li class="muted">Loading…</li></ul></div>
+  </section>
+
+  <!-- WORDLE -->
+  <section class="card" style="margin-bottom:22px">
+    <div class="kicker">Puzzle Page</div>
+    <h2>Gail's Wordle</h2>
+    <p class="muted" style="margin-top:-6px">Guess today's 5-letter word in 6 tries. Green = right spot, <span id="presentColorName">gold</span> = in the word, gray = not in it.</p>
+    <div class="wordle">
+      <div class="board" id="board"></div>
+      <div class="wmsg" id="wmsg"></div>
+      <div class="keyboard" id="keyboard"></div>
+    </div>
+  </section>
+
+  <!-- BEACH -->
+  <section class="card beach" style="margin-bottom:22px">
+    <div class="sun-deco"></div>
+    <div class="beach-inner">
+      <div class="kicker">Beach Report</div>
+      <h2>Tides, Sun &amp; Sky</h2>
+      <div class="beach-cards" id="beachCards"></div>
+    </div>
+  </section>
+
+  <div class="grid two" style="margin-bottom:22px">
+    <!-- CRAFT TIP -->
+    <section class="card">
+      <div class="kicker">Craft Corner</div>
+      <h2>Tip of the Day</h2>
+      <p id="craftTip"></p>
+    </section>
+    <!-- INSPIRATION -->
+    <section class="card">
+      <div class="kicker">Craft Corner</div>
+      <h2>Today's Inspiration</h2>
+      <p id="craftIdea"></p>
+    </section>
+  </div>
+
+  <!-- VIDEO -->
+  <section class="card" style="margin-bottom:22px">
+    <div class="kicker">Watch &amp; Make</div>
+    <h2>Video of the Day</h2>
+    <div id="video"></div>
+  </section>
+
+  <div class="grid two" style="margin-bottom:22px">
+    <!-- PATTERN OF THE WEEK -->
+    <section class="card">
+      <div class="kicker">Hook of the Week</div>
+      <h2>Crochet Pattern of the Week</h2>
+      <div id="pattern"></div>
+    </section>
+    <!-- THRIFT FLIP -->
+    <section class="card">
+      <div class="kicker">The Flip Side</div>
+      <h2>Thrift Flip Challenge</h2>
+      <div id="flip"></div>
+    </section>
+  </div>
+
+  <div class="grid two" style="margin-bottom:22px">
+    <!-- BIRTHDAYS -->
+    <section class="card">
+      <div class="kicker">Society Pages</div>
+      <h2>Next Birthday</h2>
+      <div id="bdays"></div>
+    </section>
+    <!-- COUNTDOWNS -->
+    <section class="card">
+      <div class="kicker">Mark Your Calendar</div>
+      <h2>Countdowns</h2>
+      <ul class="count-list" id="countdowns"></ul>
+    </section>
+  </div>
+
+  <!-- CALENDAR -->
+  <section class="card" style="margin-bottom:22px">
+    <div class="kicker">Mark Your Calendar</div>
+    <div class="cal-head">
+      <button class="cal-nav" id="calPrev" type="button" aria-label="Previous month">‹</button>
+      <h2 id="calTitle" style="margin:0"></h2>
+      <button class="cal-nav" id="calNext" type="button" aria-label="Next month">›</button>
+    </div>
+    <div class="cal-grid" id="calGrid"></div>
+    <div id="calDetail" class="cal-detail"></div>
+    <p style="text-align:center;margin:10px 0 0"><button class="cal-today" id="calToday" type="button">Back to this month</button></p>
+  </section>
+
+  <!-- PATRIOTS -->
+  <section class="card" style="margin-bottom:22px">
+    <div class="kicker">Sports</div>
+    <h2>Patriots Corner</h2>
+    <div id="pats"><p class="muted">Loading…</p></div>
+  </section>
+
+  <div class="grid two" style="margin-bottom:22px">
+    <!-- BOOK NOOK -->
+    <section class="card">
+      <div class="kicker">Book Nook</div>
+      <h2>Book of the Week</h2>
+      <div id="book"></div>
+    </section>
+    <!-- MAHJONG -->
+    <section class="card">
+      <div class="kicker">Game Table</div>
+      <h2>Mahjong Tip of the Day</h2>
+      <p id="mahjong"></p>
+    </section>
+  </div>
+
+  <footer>Printed with love by Jenna · The Daily Gail</footer>
+</div>
+
+<script>
+/* =========================================================
+   EDIT ME — everything Jenna will want to change lives here
+   ========================================================= */
+
+// Wordle words, one per day, in order. All must be 5 letters.
+// Day 1 = WORDLE_START. When the list runs out it starts over.
+const WORDLE_WORDS = ["BEACH", "CRAFT", "MERRY", "ADORE", "BLOOM", "HELLO", "BREAD", "PASTA", "SMILE", "PLANE", "MAINE", "WATER", "QUILT", "CAKES", "HAPPY"];
+const WORDLE_START = "2026-12-10"; // set to the day Gail gets her gift
+
+// Birthdays: month is 1–12
+const BIRTHDAYS = [
+  { name: "Jenna's birthday",         month: 5,  day: 4  },
+  { name: "Gail's birthday",          month: 12, day: 18 },
+  { name: "Tucker's birthday",        month: 6,  day: 8  },
+  { name: "Christie's birthday",      month: 10, day: 2  },
+  { name: "Rob's birthday",           month: 12, day: 6  },
+  { name: "Cris's birthday",          month: 5,  day: 11 },
+  { name: "Randy's birthday",         month: 1,  day: 8  },
+  { name: "Bruce's birthday",         month: 4,  day: 9  },
+  { name: "Amanda's birthday",        month: 7,  day: 20 },
+  { name: "Tyler's birthday",         month: 12, day: 9  },
+  { name: "Justin's birthday",        month: 5,  day: 31 },
+  { name: "Nathan's birthday",        month: 8,  day: 25 },
+  { name: "Frank's birthday",         month: 8,  day: 29 },
+  { name: "Ringo's birthday",         month: 11, day: 22 },
+  { name: "Duncan's birthday",        month: 6,  day: 10 },
+  { name: "Duck & Goose's birthday",  month: 2,  day: 22 },
+  { name: "Houdini's birthday",       month: 2,  day: 2  },
+  { name: "Scott's birthday",         month: 5,  day: 21 },
+  { name: "Sami's birthday",          month: 6,  day: 3  },
+  { name: "Lora's birthday",          month: 11, day: 4  },
+  { name: "Baby Leland's birthday",   month: 6,  day: 6  },
+  { name: "Jim's birthday",           month: 11, day: 9  },
+  { name: "TJ's birthday",            month: 5,  day: 26 },
+  // { name: "So-and-so's birthday", month: 1, day: 1 },
+];
+
+// Countdowns. "yearly" ones roll over to next year automatically.
+const COUNTDOWNS = [
+  { name: "Christmas Day", month: 12, day: 25, yearly: true, todayText: "Merry Christmas!" },
+  // { name: "Heading north to Maine", date: "2027-05-01" },
+  // { name: "Jenna's next visit", date: "2027-03-15" },
+];
+
+// Other important days for the calendar (yearly or one-time). Holidays are added automatically.
+const IMPORTANT_DAYS = [
+  // { name: "Anniversary", month: 9, day: 14, emoji: "💍" },
+  // { name: "Jenna visits!", date: "2027-03-15", emoji: "✈️" },
+];
+
+// Notes from Jenna — one shows per day, in order. Leave empty to hide the section.
+const NOTES = [
+  // "Saw a lamp at a thrift store today and immediately thought of you.",
+];
+
+// Book of the week — one per week, in order. Leave empty for the placeholder.
+const BOOKS = [
+  // { title: "Book Title", author: "Author Name", why: "Because you loved ___, I think you'll like this one." },
+];
+
+// Which beach shows first. Florida months listed here; Maine the rest.
+const FLORIDA_MONTHS = [11, 12, 1, 2, 3, 4]; // placeholder until we know their travel dates
+
+/* ---------- Content lists ---------- */
+const CRAFT_TIPS = [
+  "Before painting a thrifted piece, wipe it down with a degreaser. Years of hand oils are the number one reason paint peels.",
+  "Scuff-sand glossy furniture with 220-grit paper before painting. You're not removing the finish, just giving the paint something to grip.",
+  "Use a stitch marker in the first stitch of every round. It saves so much counting (and frogging).",
+  "Weave yarn ends in three directions, back and forth, and they'll never wiggle loose in the wash.",
+  "Keep a little notebook with each project: hook size, yarn brand and colorway. Future you will thank you.",
+  "Thin coats of paint beat one thick coat every time. Thick coats drip, crack and take forever to cure.",
+  "Chalk-style paint sticks to almost anything, but seal it with wax or water-based poly on tabletops that get used.",
+  "If your crochet edges keep curling, try going up a hook size for your foundation chain.",
+  "Old pillowcases and thrifted sheets make great practice fabric (or a free project lining).",
+  "Swap dated hardware and a piece looks new instantly. Spray-painted old knobs count!",
+  "Block your granny squares before joining. A little steam or a spritz of water makes them all the same size.",
+  "Store yarn in clear bins or zip bags so you can see colors at a glance and keep dust off.",
+  "Test paint colors on the back or underside of a piece first. Thrift wood can surprise you.",
+  "For the neatest color changes, switch yarn on the last yarn-over of the stitch before the new color.",
+  "Painter's pyramids (little plastic stands) let you paint both sides of a door or tabletop without waiting.",
+  "Shellac-based primer stops old wood stains and knots from bleeding pink or yellow through light paint.",
+  "Put a magic ring on your must-know list. It closes the center of circles and amigurumi with no hole.",
+  "A drop of dish soap on a sticky drawer runner or a bar of soap on a wood runner makes drawers glide again.",
+  "When sewing, press every seam as you go. Ironing is half the secret to a store-bought look.",
+  "Save cardboard tubes to wind leftover yarn scraps, then use the scraps for scrappy granny squares.",
+  "Cotton yarn is best for bags, dishcloths and coasters. It's sturdy and doesn't stretch out like acrylic.",
+  "Wood filler and a putty knife hide dings and old hardware holes. Sand it flush once it's dry.",
+  "Count your stitches at the end of every row for the first few rows of a new pattern. That's where mistakes sneak in.",
+  "A lint roller cleans up a crochet piece fast before you gift it.",
+  "Mod Podge plus pretty paper or napkins turns a plain thrift tray or drawer front into something special.",
+  "Hold your hook like a pencil or a knife, whichever feels comfier. Relaxed hands make even tension.",
+  "Use painter's tape and press its edges down with a credit card for crisp stripes and two-tone looks.",
+  "Wash and dry thrifted fabric before sewing so it doesn't shrink later.",
+  "Take a 'before' photo of every flip. The after is twice as satisfying with proof!",
+  "Tension too tight? Try loosening your grip on the working yarn, not the hook.",
+];
+
+const CRAFT_IDEAS = [
+  "Crochet a set of cotton coasters in beach colors: sand, seafoam and sunset coral.",
+  "Paint a thrifted wooden tray and decoupage a map of Old Orchard Beach in the center.",
+  "Turn a mismatched thrift-store frame collection into one gallery wall by painting them all the same color.",
+  "Make a scrappy granny square pillow from leftover yarn.",
+  "Give a plain thrifted basket a crocheted rim in a bright color.",
+  "Sew a simple drawstring project bag from a thrifted pillowcase.",
+  "Crochet a market tote for farmers' market trips in both Maine and Florida.",
+  "Refinish a small step stool with a painted seat and natural-wood legs.",
+  "Crochet a few seashell or starfish appliqués to stitch onto a beach bag.",
+  "Turn an old dresser drawer into a wall shelf or under-bed storage on casters.",
+  "Make a set of crocheted dishcloths to keep on hand as little gifts for friends.",
+  "Paint a thrifted lamp base and pair it with a new (or thrifted!) shade.",
+  "Crochet a mahjong tile bag or a cozy for your mahjong card.",
+  "Stencil a pattern onto the top of a plain side table.",
+  "Make a Patriots-colored granny square throw for game days.",
+  "Cover a thrifted footstool with a remnant of fun fabric and a staple gun.",
+  "Crochet a hanging plant holder for a sunny porch.",
+  "Make a quick no-sew fabric garland from thrifted scarves or fabric scraps.",
+  "Paint the inside of a bookshelf a bold color so the shelves pop.",
+  "Crochet a cozy blanket border onto a plain thrifted throw.",
+  "Turn thrifted teacups into little succulent planters.",
+  "Make a set of crocheted ornaments to tie onto gift packages.",
+];
+
+// Weekly crochet patterns (free versions available — links go to the pattern pages)
+const PATTERNS = [
+  { name: "Christmas Tree Ornament", by: "Larysa Shakhrai", level: "Beginner", note: "A quick little tree using only chain, slip stitch and single crochet. It's free on Ravelry.", url: "https://ravelry.com/patterns/library/christmas-tree-ornament-71" },
+  { name: "Christmas Gift Ornament", by: "Cilla Richards", level: "Easy", note: "A tiny 2-inch present ornament, great for using up yarn scraps. A free version is available.", url: "https://www.ravelry.com/patterns/library/christmas-gift-ornament-3" },
+  { name: "Christmas Star Ornament", by: "Clare M. (Truly Crochet)", level: "Easy", note: "A simple star for the tree or a gift topper. It's free on her blog.", url: "https://ravelry.com/patterns/library/christmas-star-ornament-10" },
+  { name: "Christmas Ornaments Collection", by: "Tauriz Designs", level: "Intermediate", note: "Textured baubles (ribbed, striped, cabled and bobble) to mix and match. It's a free Ravelry download.", url: "https://www.ravelry.com/patterns/library/christmas-ornaments-79" },
+  { name: "Easy Granny Square Blanket", by: "Clare M. (Truly Crochet)", level: "Easy", note: "A cozy January project with classic granny squares. A free version is on her blog.", url: "https://www.ravelry.com/patterns/library/easy-granny-square-blanket-2" },
+  { name: "Continuous Granny Square Blanket", by: "Joy of Motion Crochet", level: "Easy", note: "One never-ending granny square, so there's no joining. Make it as big as you like. It's free on the designer's blog.", url: "https://www.ravelry.com/patterns/library/continuous-granny-square-blanket-3" },
+  { name: "Kingfisher Granny Square Blanket", by: "April Garwood", level: "Easy", note: "A pretty granny blanket. The free version is on Banana Moon Studio.", url: "https://www.ravelry.com/patterns/library/kingfisher-granny-square-blanket" },
+  { name: "Simple Striped Tote Bag", by: "Jennifer Renaud", level: "Easy", note: "A classic navy-and-white striped tote, very New England.", url: "https://www.ravelry.com/patterns/library/simple-striped-tote-bag" },
+  { name: "Beach Please Summer Tote", by: "Loops and Love Crochet", level: "Beginner-friendly", note: "A roomy bulky-yarn tote, about 16\" × 12\". It's free on her blog.", url: "https://www.ravelry.com/patterns/library/beach-please-summer-tote" },
+  { name: "Day at the Beach Bag", by: "Tamara Kelly", level: "Easy", note: "Textured, vintage-style stitches worked seamlessly in the round. A free version is available.", url: "https://api.ravelry.com/patterns/library/day-at-the-beach-bag" },
+  { name: "Seaside Beach Tote", by: "Kristi Garris", level: "Easy", note: "An oversized cotton-linen tote with rope straps, big enough for towels and a book. A free version is available.", url: "https://www.ravelry.com/patterns/library/seaside-beach-tote" },
+  { name: "Summer Essentials Beach Bag", by: "Jennifer Renaud", level: "Easy", note: "A big tote with a mesh middle that also makes a great project bag. A free version is available.", url: "https://www.ravelry.com/patterns/library/summer-essentials-beach-bag" },
+  { name: "Everyday Beach Tote Bag", by: "Laura Brian", level: "Easy", note: "A sturdy tote using single and half double crochet. A free version is available.", url: "https://ravelry.com/patterns/library/everyday-beach-tote-bag" },
+  { name: "Beach Day Tote Bag", by: "Carolyn Calderon (The Purple Poncho)", level: "Easy", note: "A chunky, quick-to-make beach tote. A free version is available.", url: "https://api.ravelry.com/patterns/library/beach-day-tote-bag" },
+];
+
+const FLIPS = [
+  { title: "The $5 Lamp", text: "Find a lamp base under $5 and give it a whole new personality with paint, a new shade, or both." },
+  { title: "Frame Up", text: "Grab three mismatched frames and make them a matching set." },
+  { title: "Hardware Swap", text: "Find a small piece with dated knobs or pulls and modernize it with new (or spray-painted) hardware." },
+  { title: "Basket Case", text: "Thrift a plain basket and dress it up with paint, fabric or a crocheted trim." },
+  { title: "Tray Chic", text: "Turn a boring tray into a beach-house serving tray." },
+  { title: "Stool Story", text: "Find a step stool or footstool and give it a fresh top: paint, fabric or a stencil." },
+  { title: "Two-Tone Table", text: "Paint a side table's legs or base one color and leave the top natural wood (or vice versa)." },
+  { title: "Sweater Rescue", text: "Find a sweater in a great color and unravel it for the yarn, or turn it into pillow covers." },
+  { title: "Mirror, Mirror", text: "Give a thrifted mirror frame a coastal makeover: whitewash, rope trim or shells." },
+  { title: "Teacup Garden", text: "Find mismatched teacups or mugs and turn them into planters or candle holders." },
+  { title: "Drawer Dreams", text: "Line the inside of a thrifted dresser's drawers with pretty paper or fabric." },
+  { title: "Patriots Pride", text: "Find something (anything!) to flip in red, white and blue for game day." },
+  { title: "Pick of the Rack", text: "Wild card week: buy the ugliest thing you can find for under $3 and make it lovely." },
+];
+
+// Video of the day: YouTube searches (always work). To feature a specific
+// video, add { title, id: "VIDEO_ID" } instead and it will play right here.
+const VIDEOS = [
+  { title: "Easy Crochet Christmas Tree Ornament", id: "MHIzzUsNok8" },
+  { title: "Granny Square for Beginners", id: "euqnRKNJaXo" },
+  { title: "End Table Makeover with Chalk Paint", id: "drYaqWtHdGs" },
+  { title: "Granny-Stitch Christmas Tree Ornament", id: "7hbV5ZS5PGs" },
+  { title: "Four Thrift Store Lamp Makeovers", id: "QYcB9KdfaYg" },
+  { title: "Basic Ridge Ornament", id: "q8BrLj5w75Q" },
+  { title: "Magic Ring, Two Ways", id: "Z6rbZMSCJ7Q" },
+  { title: "Small Dresser Flip with Chalk Paint", id: "IpTFK3Y_VtI" },
+  { title: "Crochet Cover for a Christmas Ball", id: "8ImyIda4ips" },
+  { title: "Easiest Granny Square in 4 Rounds", id: "mzzqplEapvA" },
+  { title: "Dining Chair Chalk Paint Makeover", id: "bxkT8SFXulo" },
+  { title: "Simple Crochet Tote Bag", id: "ECWzJSS4OD4" },
+  { title: "Faux Vintage Brass Lamp Makeover", id: "tFQBPOGv-Os" },
+  { title: "Granny Square with Color Changes", id: "eCmpm26n8EA" },
+  { title: "$3 Thrifted End Table Makeover", id: "MY2pa5bPrfM" },
+  { title: "Easiest No-Sew Crochet Tote", id: "eWtIGWp9ng8" },
+  { title: "Magic Ring the Easy Way", id: "5uN9TQID6gU" },
+  { title: "$12 Nightstand Modern Makeover", id: "j7hHQo2DC7w" },
+  { title: "Granny Square with Bella Coco", id: "GALGQdP_POw" },
+  { title: "How to Strip a Painted Brass Lamp", id: "GQHG5G-ECUE" },
+  { title: "Basic Crochet Tote Bag", id: "ho9qJiKEbsI" },
+];
+
+const MAHJONG_TIPS = [
+  "During the Charleston, keep two or three possible hands in mind instead of locking into one too early.",
+  "Jokers can't be used for singles or pairs, so a hand full of pairs needs the real tiles.",
+  "Never pass a joker in the Charleston. Hold on to every one you get!",
+  "On your turn, you can swap the matching real tile for a joker in anyone's exposure, including your own.",
+  "Watch what other players expose and try not to discard the tiles they obviously need.",
+  "Staying concealed as long as you can keeps the table guessing about your hand.",
+  "Concealed hands pay more on the card. Worth it if your tiles cooperate!",
+  "You can only call a discard for a pair if it gives you Mahjong.",
+  "There are four of each regular tile. If three are already out, the last one is a long shot.",
+  "The optional blind pass on the last Charleston pass lets you pass tiles you just received without looking.",
+  "The courtesy pass is optional: zero to three tiles with the player across from you.",
+  "Double-check your exposures against the card. A mismatched exposure can make your hand dead.",
+  "The Soap (white dragon) does double duty as a zero in year hands.",
+  "If your hand stalls, it's okay to switch hands midgame, especially before you expose.",
+  "Flowers are great when a hand needs them, but don't hang on to them just because.",
+  "A new card comes out every year, so take a few minutes to read through the new hands before game day.",
+];
+
+/* =========================================================
+   Engine — no need to edit below here
+   ========================================================= */
+const params = new URLSearchParams(location.search);
+const NOW = params.get('date') ? new Date(params.get('date') + 'T09:00:00') : new Date(); // ?date=2027-01-05 to preview
+const today = new Date(NOW.getFullYear(), NOW.getMonth(), NOW.getDate());
+const DAY = 86400000;
+const EPOCH = new Date(2026, 11, 7); // a Monday
+const dayIdx = Math.max(0, Math.round((today - EPOCH) / DAY));
+const weekIdx = Math.floor(dayIdx / 7);
+const pick = (arr, i) => arr[((i % arr.length) + arr.length) % arr.length];
+const pad = n => String(n).padStart(2, '0');
+const ymd = d => d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate());
+const isoDay = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store = {
+  get(k){ try { return JSON.parse(localStorage.getItem(k)); } catch(e){ return null; } },
+  set(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
+};
+
+/* ---------- Theme ---------- */
+const isDecember = today.getMonth() === 11;
+const inFlorida = FLORIDA_MONTHS.includes(today.getMonth() + 1);
+if (isDecember) {
+  document.body.classList.add('grinch');
+  $('tagline').textContent = "Even Grinches read the morning paper";
+  $('earLeft').textContent = "Grinch Season Edition";
+  $('presentColorName').textContent = "red";
+  const snow = $('snow');
+  for (let i = 0; i < 22; i++) {
+    const f = document.createElement('span');
+    f.className = 'flake'; f.textContent = '❄';
+    f.style.left = Math.random() * 100 + '%';
+    f.style.fontSize = (10 + Math.random() * 16) + 'px';
+    f.style.animationDuration = (9 + Math.random() * 12) + 's';
+    f.style.animationDelay = (-Math.random() * 20) + 's';
+    snow.appendChild(f);
+  }
+}
+$('dateText').textContent = NOW.toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
+$('editionText').textContent = inFlorida ? "New Smyrna Beach Edition" : "Old Orchard Beach Edition";
+
+/* ---------- Birthdays ---------- */
+function nextOccurrence(month, day) {
+  let d = new Date(today.getFullYear(), month - 1, day);
+  if (d < today) d = new Date(today.getFullYear() + 1, month - 1, day);
+  return d;
+}
+(function renderBirthdays() {
+  const items = BIRTHDAYS.map(b => {
+    const d = nextOccurrence(b.month, b.day);
+    return { ...b, date: d, days: Math.round((d - today) / DAY) };
+  }).sort((a, b) => a.days - b.days);
+  const todays = items.filter(b => b.days === 0);
+  if (todays.length) {
+    $('bdayBanner').innerHTML = todays.map(b => `<div class="banner">🎂 Today is ${esc(b.name)}! 🎉</div>`).join('');
+  }
+  if (!items.length) { $('bdays').innerHTML = '<p class="placeholder">No birthdays added yet.</p>'; }
+  else {
+    const nextDays = items[0].days;
+    const group = items.filter(b => b.days === nextDays);
+    const when = nextDays === 0 ? 'Today!' : nextDays === 1 ? 'Tomorrow!' : `in ${nextDays} days`;
+    $('bdays').innerHTML = `<div style="font-size:44px;line-height:1">🎂</div>
+      ${group.map(b => `<div class="nb-name">${esc(b.name)}</div>`).join('')}
+      <p style="margin:4px 0 0">${group[0].date.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' })} · <strong>${when}</strong></p>
+      <p class="muted" style="margin-top:10px">See everyone's birthdays on the calendar below.</p>`;
+  }
+})();
+
+/* ---------- Countdowns ---------- */
+(function renderCountdowns() {
+  const items = COUNTDOWNS.map(c => {
+    const d = c.yearly ? nextOccurrence(c.month, c.day) : new Date(c.date + 'T00:00:00');
+    return { ...c, date: d, days: Math.round((d - today) / DAY) };
+  }).filter(c => c.days >= 0).sort((a, b) => a.days - b.days);
+  $('countdowns').innerHTML = items.map(c => {
+    if (c.days === 0) return `<li><span style="font-size:24px;font-weight:700">🎄 ${esc(c.todayText || 'Today: ' + c.name)}</span></li>`;
+    return `<li><span><span class="big-num">${c.days}</span><br>${c.days === 1 ? 'day' : 'days'} until ${esc(c.name)}</span><span class="pill">${c.date.toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}</span></li>`;
+  }).join('') || '<li class="placeholder">No countdowns yet.</li>';
+})();
+
+/* ---------- Note from Jenna ---------- */
+if (NOTES.length) { $('noteCard').style.display = ''; $('noteText').textContent = pick(NOTES, dayIdx); }
+
+/* ---------- Daily & weekly content ---------- */
+$('craftTip').textContent = pick(CRAFT_TIPS, dayIdx);
+$('craftIdea').textContent = pick(CRAFT_IDEAS, dayIdx + 3);
+$('mahjong').textContent = pick(MAHJONG_TIPS, dayIdx);
+(function () {
+  const p = pick(PATTERNS, weekIdx);
+  $('pattern').innerHTML = `<h3 style="border:none;margin-top:0">${esc(p.name)}</h3>
+    <p class="muted" style="margin:0">by ${esc(p.by)} · ${esc(p.level)}</p><p>${esc(p.note)}</p>
+    <a class="big-btn" href="${p.url}" target="_blank" rel="noopener">See the pattern</a>`;
+  const f = pick(FLIPS, weekIdx);
+  $('flip').innerHTML = `<h3 style="border:none;margin-top:0">This week: ${esc(f.title)}</h3><p>${esc(f.text)}</p>
+    <p class="muted">Snap a before and after and send them to Jenna! 📸</p>`;
+  const v = pick(VIDEOS, dayIdx);
+  if (v.id) {
+    const id = encodeURIComponent(v.id);
+    $('video').innerHTML = `<p style="font-weight:700;font-size:22px;margin:0 0 10px">${esc(v.title)}</p>
+      <div class="vthumb" id="vthumb" role="button" aria-label="Play video">
+        <img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="">
+        <span class="vplay">▶</span>
+      </div>
+      <p class="muted" style="margin:8px 0 0">Tap the picture to play. Won't play? <a href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">Open it on YouTube</a>.</p>`;
+    $('vthumb').addEventListener('click', () => {
+      $('vthumb').outerHTML = `<div style="position:relative;padding-top:56.25%"><iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&playsinline=1" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:8px" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe></div>`;
+    });
+  } else {
+    $('video').innerHTML = `<p style="font-weight:700;font-size:22px;margin:0">${esc(v.title)}</p>
+      <a class="big-btn" href="https://www.youtube.com/results?search_query=${encodeURIComponent(v.search)}" target="_blank" rel="noopener">▶ Watch on YouTube</a>`;
+  }
+  if (BOOKS.length) {
+    const b = pick(BOOKS, weekIdx);
+    $('book').innerHTML = `<h3 style="border:none;margin-top:0">${esc(b.title)}</h3><p class="muted" style="margin:0">by ${esc(b.author)}</p><p>${esc(b.why || '')}</p>`;
+  } else {
+    $('book').innerHTML = `<p class="placeholder">Jenna is picking out this week's book. Check back soon! 📚</p>`;
+  }
+})();
+
+/* ---------- News ---------- */
+const gnews = q => `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=en-US&gl=US&ceid=US:en`;
+const FEEDS = {
+  maineLocal: { title: "Old Orchard Beach", url: gnews('"Old Orchard Beach" OR Saco OR Biddeford when:7d') },
+  flLocal:    { title: "New Smyrna Beach",  url: gnews('"New Smyrna Beach" OR "Volusia County" when:7d') },
+  maine:      { title: "Around Maine",      url: gnews('Maine when:2d') },
+  florida:    { title: "Around Florida",    url: gnews('Florida when:2d') },
+  national:   { title: "National",          url: 'https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en' },
+};
+async function fetchFeed(url) {
+  try {
+    const r = await fetch('https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent(url));
+    const j = await r.json();
+    if (j.status === 'ok' && j.items && j.items.length) return j.items.map(i => ({ title: i.title, link: i.link }));
+  } catch (e) {}
+  try {
+    const r = await fetch('https://api.allorigins.win/raw?url=' + encodeURIComponent(url));
+    const xml = new DOMParser().parseFromString(await r.text(), 'text/xml');
+    return [...xml.querySelectorAll('item')].map(i => ({ title: i.querySelector('title')?.textContent || '', link: i.querySelector('link')?.textContent || '#' }));
+  } catch (e) {}
+  return [];
+}
+async function renderNews(listId, headId, feed, count) {
+  if (headId) $(headId).textContent = feed.title;
+  const items = await fetchFeed(feed.url);
+  const seen = new Set();
+  const out = [];
+  for (const it of items) {
+    let title = it.title, src = '';
+    const cut = title.lastIndexOf(' - ');
+    if (cut > 0) { src = title.slice(cut + 3); title = title.slice(0, cut); }
+    if (seen.has(title)) continue; seen.add(title);
+    out.push(`<li><a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(title)}</a><span class="src">${esc(src)}</span></li>`);
+    if (out.length >= count) break;
+  }
+  $(listId).innerHTML = out.join('') || '<li class="muted">The news is taking a beach day. Try again later.</li>';
+}
+// Current home goes first
+const [locA, locB, regA, regB] = inFlorida
+  ? [FEEDS.flLocal, FEEDS.maineLocal, FEEDS.florida, FEEDS.maine]
+  : [FEEDS.maineLocal, FEEDS.flLocal, FEEDS.maine, FEEDS.florida];
+renderNews('localA', 'localA-h', locA, 4);
+renderNews('localB', 'localB-h', locB, 4);
+renderNews('regionA', 'regionA-h', regA, 4);
+renderNews('regionB', 'regionB-h', regB, 4);
+renderNews('national', null, FEEDS.national, 6);
+
+/* ---------- Beach: weather, sun, tides ---------- */
+const BEACHES = [
+  { key: 'fl', name: 'New Smyrna Beach', lat: 29.026, lon: -80.927, station: '8721164' },
+  { key: 'me', name: 'Old Orchard Beach', lat: 43.517, lon: -70.377, station: '8418557' },
+];
+if (!inFlorida) BEACHES.reverse();
+const WX = { 0:['☀️','Clear'],1:['🌤️','Mostly clear'],2:['⛅','Partly cloudy'],3:['☁️','Cloudy'],45:['🌫️','Foggy'],48:['🌫️','Foggy'],
+  51:['🌦️','Light drizzle'],53:['🌦️','Drizzle'],55:['🌧️','Drizzle'],61:['🌦️','Light rain'],63:['🌧️','Rain'],65:['🌧️','Heavy rain'],
+  71:['🌨️','Light snow'],73:['🌨️','Snow'],75:['❄️','Heavy snow'],77:['🌨️','Snow grains'],80:['🌦️','Showers'],81:['🌧️','Showers'],82:['⛈️','Heavy showers'],
+  85:['🌨️','Snow showers'],86:['❄️','Snow showers'],95:['⛈️','Thunderstorms'],96:['⛈️','Thunderstorms'],99:['⛈️','Thunderstorms'] };
+const fmtTime = s => { const d = new Date(s.replace(' ', 'T')); return d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }); };
+$('beachCards').innerHTML = BEACHES.map(b => `<div class="bcard" id="b-${b.key}"><h3>${b.name}</h3>
+  <div class="wx" id="wx-${b.key}"><span class="muted">Checking the sky…</span></div>
+  <div class="sunrow" id="sun-${b.key}"></div>
+  <table class="tides" id="tide-${b.key}"><tr><td class="muted">Checking the tides…</td></tr></table></div>`).join('');
+BEACHES.forEach(async b => {
+  try {
+    const u = `https://api.open-meteo.com/v1/forecast?latitude=${b.lat}&longitude=${b.lon}&current=temperature_2m,weather_code,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,sunrise,sunset&temperature_unit=fahrenheit&wind_speed_unit=mph&timezone=America%2FNew_York&forecast_days=1`;
+    const j = await (await fetch(u)).json();
+    const w = WX[j.current.weather_code] || ['🌡️', ''];
+    $('wx-' + b.key).innerHTML = `<span class="temp">${Math.round(j.current.temperature_2m)}°</span> ${w[0]} ${w[1]}<br>
+      <span class="muted">High ${Math.round(j.daily.temperature_2m_max[0])}° · Low ${Math.round(j.daily.temperature_2m_min[0])}° · Wind ${Math.round(j.current.wind_speed_10m)} mph</span>`;
+    $('sun-' + b.key).innerHTML = `<span>🌅 Sunrise ${fmtTime(j.daily.sunrise[0])}</span><span>🌇 Sunset ${fmtTime(j.daily.sunset[0])}</span>`;
+  } catch (e) { $('wx-' + b.key).innerHTML = '<span class="muted">Weather is napping. Try again later.</span>'; }
+  try {
+    const u = `https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=TheDailyGail&begin_date=${ymd(today)}&end_date=${ymd(today)}&datum=MLLW&station=${b.station}&time_zone=lst_ldt&units=english&interval=hilo&format=json`;
+    const j = await (await fetch(u)).json();
+    const now = new Date();
+    let nextMarked = false;
+    $('tide-' + b.key).innerHTML = j.predictions.map(p => {
+      const t = new Date(p.t.replace(' ', 'T'));
+      const isNext = !nextMarked && t > now && isoDay(today) === isoDay(now);
+      if (isNext) nextMarked = true;
+      return `<tr class="${isNext ? 'next' : ''}"><td>${p.type === 'H' ? '🌊 High tide' : '🐚 Low tide'}${isNext ? ' (next)' : ''}</td><td>${fmtTime(p.t)}</td><td>${parseFloat(p.v).toFixed(1)} ft</td></tr>`;
+    }).join('');
+  } catch (e) { $('tide-' + b.key).innerHTML = '<tr><td class="muted">Tides unavailable right now.</td></tr>'; }
+});
+
+/* ---------- Calendar ---------- */
+(function calendar() {
+  const nth = (y, m, dow, n) => { const d = new Date(y, m, 1); const off = (dow - d.getDay() + 7) % 7; return 1 + off + (n - 1) * 7; };
+  const lastDow = (y, m, dow) => { const d = new Date(y, m + 1, 0); return d.getDate() - ((d.getDay() - dow + 7) % 7); };
+  function eventsFor(y, m) {
+    const ev = {}; const add = (day, name, emoji) => (ev[day] = ev[day] || []).push({ name, emoji });
+    BIRTHDAYS.forEach(b => { if (b.month - 1 === m) add(b.day, b.name, '🎂'); });
+    COUNTDOWNS.forEach(c => {
+      if (c.yearly) { if (c.month - 1 === m) add(c.day, c.name, '🎄'); }
+      else { const d = new Date(c.date + 'T00:00:00'); if (d.getFullYear() === y && d.getMonth() === m) add(d.getDate(), c.name, '⏳'); }
+    });
+    IMPORTANT_DAYS.forEach(i => {
+      if (i.date) { const d = new Date(i.date + 'T00:00:00'); if (d.getFullYear() === y && d.getMonth() === m) add(d.getDate(), i.name, i.emoji || '⭐'); }
+      else if (i.month - 1 === m) add(i.day, i.name, i.emoji || '⭐');
+    });
+    const H = [
+      [0, 1, "New Year's Day", '🎆'], [1, 14, "Valentine's Day", '❤️'], [2, 17, "St. Patrick's Day", '☘️'],
+      [6, 4, 'Fourth of July', '🎇'], [9, 31, 'Halloween', '🎃'], [11, 24, 'Christmas Eve', '🎁'], [11, 31, "New Year's Eve", '🥂'],
+      [4, nth(y, 4, 0, 2), "Mother's Day", '💐'], [5, nth(y, 5, 0, 3), "Father's Day", '👔'],
+      [4, lastDow(y, 4, 1), 'Memorial Day', '🇺🇸'], [8, nth(y, 8, 1, 1), 'Labor Day', '🏖️'], [10, nth(y, 10, 4, 4), 'Thanksgiving', '🦃'],
+    ];
+    H.forEach(([hm, d, n, e]) => { if (hm === m && !(ev[d] || []).some(x => x.name === n)) add(d, n, e); });
+    return ev;
+  }
+  let viewY = today.getFullYear(), viewM = today.getMonth(), selDay = today.getDate();
+  function draw() {
+    const ev = eventsFor(viewY, viewM);
+    $('calTitle').textContent = new Date(viewY, viewM, 1).toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
+    let html = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].map(d => `<div class="cal-dow">${d}</div>`).join('');
+    const first = new Date(viewY, viewM, 1).getDay(), days = new Date(viewY, viewM + 1, 0).getDate();
+    for (let i = 0; i < first; i++) html += '<div class="cal-day empty"></div>';
+    for (let d = 1; d <= days; d++) {
+      const isToday = viewY === today.getFullYear() && viewM === today.getMonth() && d === today.getDate();
+      const list = ev[d] || [];
+      html += `<button type="button" class="cal-day${isToday ? ' today' : ''}${d === selDay ? ' sel' : ''}${list.length ? ' has' : ''}" data-d="${d}">
+        <span class="num">${d}</span>${list.map(e => `<span class="cal-ev">${e.emoji} ${esc(e.name.replace(/'s birthday$/, ''))}</span>`).join('')}</button>`;
+    }
+    $('calGrid').innerHTML = html;
+    $('calGrid').querySelectorAll('.cal-day[data-d]').forEach(b => b.addEventListener('click', () => { selDay = +b.dataset.d; draw(); }));
+    const sel = ev[selDay] || [];
+    const label = new Date(viewY, viewM, selDay).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+    $('calDetail').innerHTML = `<strong>${label}</strong>` + (sel.length
+      ? `<ul style="list-style:none;padding:0;margin:4px 0 0">${sel.map(e => `<li>${e.emoji} ${esc(e.name)}</li>`).join('')}</ul>`
+      : `<p class="muted" style="margin:4px 0 0">Nothing on the calendar. A good day to craft!</p>`);
+  }
+  const move = n => { viewM += n; if (viewM < 0) { viewM = 11; viewY--; } if (viewM > 11) { viewM = 0; viewY++; } selDay = 1; draw(); };
+  $('calPrev').addEventListener('click', () => move(-1));
+  $('calNext').addEventListener('click', () => move(1));
+  $('calToday').addEventListener('click', () => { viewY = today.getFullYear(); viewM = today.getMonth(); selDay = today.getDate(); draw(); });
+  draw();
+})();
+
+/* ---------- Patriots ---------- */
+(async function renderPats() {
+  const el = $('pats');
+  try {
+    const team = await (await fetch('https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ne')).json();
+    const sched = await (await fetch('https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ne/schedule')).json();
+    const record = team.team?.record?.items?.[0]?.summary;
+    const scoreOf = c => (c.score && typeof c.score === 'object') ? (c.score.displayValue ?? c.score.value) : c.score;
+    const sides = comp => {
+      const us = comp.competitors.find(c => c.team?.abbreviation === 'NE');
+      const them = comp.competitors.find(c => c !== us);
+      return { us, them };
+    };
+    let html = '';
+    if (record) html += `<p style="margin-top:0"><strong>Record:</strong> ${esc(record)}</p>`;
+
+    const done = (sched.events || []).filter(e => e.competitions?.[0]?.status?.type?.completed);
+    const last = done[done.length - 1];
+    if (last) {
+      const comp = last.competitions[0]; const { us, them } = sides(comp);
+      const won = us.winner === true;
+      html += `<h3>Last Game</h3><p class="pats-score">${won ? '✅ Win' : us.winner === false && them.winner === false ? 'Tie' : '❌ Loss'} ${esc(scoreOf(us))}–${esc(scoreOf(them))}
+        ${us.homeAway === 'home' ? 'vs.' : 'at'} ${esc(them.team.displayName)}</p>
+        <p class="muted" style="margin-top:-8px">${new Date(last.date).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' })}</p>`;
+    }
+
+    const upcoming = (sched.events || []).find(e => !e.competitions?.[0]?.status?.type?.completed && new Date(e.date) > new Date(Date.now() - 4 * 3600000));
+    const nextEv = upcoming || team.team?.nextEvent?.[0];
+    if (nextEv && !nextEv.competitions?.[0]?.status?.type?.completed) {
+      const comp = nextEv.competitions[0]; const { us, them } = sides(comp);
+      const d = new Date(nextEv.date);
+      const home = us.homeAway === 'home';
+      const tv = comp.broadcasts?.[0]?.media?.shortName || comp.broadcasts?.[0]?.names?.[0];
+      const venue = comp.venue?.fullName;
+      const days = Math.round((new Date(d.getFullYear(), d.getMonth(), d.getDate()) - today) / DAY);
+      html += `<h3>Next Game</h3>
+        <p class="pats-score" style="margin-bottom:4px">${home ? '🏠 vs.' : '✈️ at'} ${esc(them.team.displayName)}</p>
+        <p style="margin:0">${d.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' })} · Kickoff ${d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZoneName: 'short' })}</p>
+        <p class="muted" style="margin:4px 0 0">${home ? 'Home game' : 'Away game'}${venue ? ' · ' + esc(venue) : ''}${tv ? ' · On ' + esc(tv) : ''}${days === 0 ? ' · <strong>Game day!</strong>' : days > 0 ? ` · in ${days} day${days === 1 ? '' : 's'}` : ''}</p>`;
+    } else {
+      html += `<h3>Next Game</h3><p>The season's over. See you in September, Pats! 🏈</p>`;
+    }
+    el.innerHTML = html;
+  } catch (e) {
+    el.innerHTML = '<p class="muted">Patriots info is in the locker room. Check back later.</p>';
+  }
+})();
+
+/* ---------- Wordle ---------- */
+(function wordle() {
+  const start = new Date(WORDLE_START + 'T00:00:00');
+  const wIdx = Math.max(0, Math.round((today - start) / DAY));
+  const answer = pick(WORDLE_WORDS, wIdx).toUpperCase();
+  const key = 'dailygale-wordle-' + isoDay(today);
+  const state = store.get(key) || { guesses: [], done: false };
+  let current = '';
+  const board = $('board'), kb = $('keyboard'), msg = $('wmsg');
+
+  function score(g) {
+    const res = Array(5).fill('absent'), counts = {};
+    for (let i = 0; i < 5; i++) { if (g[i] === answer[i]) res[i] = 'correct'; else counts[answer[i]] = (counts[answer[i]] || 0) + 1; }
+    for (let i = 0; i < 5; i++) { if (res[i] !== 'correct' && counts[g[i]] > 0) { res[i] = 'present'; counts[g[i]]--; } }
+    return res;
+  }
+  function draw() {
+    board.innerHTML = '';
+    for (let r = 0; r < 6; r++) {
+      const row = document.createElement('div'); row.className = 'row';
+      const g = state.guesses[r]; const s = g ? score(g) : null;
+      const text = g || (r === state.guesses.length && !state.done ? current : '');
+      for (let c = 0; c < 5; c++) {
+        const t = document.createElement('div');
+        t.className = 'tile' + (s ? ' ' + s[c] : text[c] ? ' filled' : '');
+        t.textContent = text[c] || '';
+        row.appendChild(t);
+      }
+      board.appendChild(row);
+    }
+    const best = {}; const rank = { absent: 1, present: 2, correct: 3 };
+    state.guesses.forEach(g => score(g).forEach((s, i) => { if (!best[g[i]] || rank[s] > rank[best[g[i]]]) best[g[i]] = s; }));
+    kb.querySelectorAll('.key').forEach(k => { const L = k.dataset.k; k.className = 'key' + (L.length > 1 ? ' wide' : '') + (best[L] ? ' ' + best[L] : ''); });
+    if (state.done) {
+      const won = state.guesses[state.guesses.length - 1] === answer;
+      msg.textContent = won ? `🎉 You got it in ${state.guesses.length}! See you tomorrow.` : `Today's word was ${answer}. New puzzle tomorrow!`;
+    }
+  }
+  const rows = ['QWERTYUIOP', 'ASDFGHJKL', 'ENTER ZXCVBNM DEL'];
+  rows.forEach(r => {
+    const div = document.createElement('div'); div.className = 'krow';
+    (r.includes(' ') ? r.split(' ').flatMap((p, i) => i === 1 ? p.split('') : [p]) : r.split('')).forEach(L => {
+      const b = document.createElement('button'); b.className = 'key'; b.dataset.k = L;
+      b.textContent = L === 'DEL' ? '⌫' : L; b.type = 'button';
+      b.addEventListener('click', () => press(L));
+      div.appendChild(b);
+    });
+    kb.appendChild(div);
+  });
+  function press(L) {
+    if (state.done) return;
+    msg.textContent = '';
+    if (L === 'ENTER') {
+      if (current.length < 5) { msg.textContent = 'Need 5 letters'; return; }
+      state.guesses.push(current); current = '';
+      if (state.guesses[state.guesses.length - 1] === answer || state.guesses.length === 6) state.done = true;
+      store.set(key, state);
+    } else if (L === 'DEL') current = current.slice(0, -1);
+    else if (current.length < 5) current += L;
+    draw();
+  }
+  document.addEventListener('keydown', e => {
+    if (e.metaKey || e.ctrlKey) return;
+    if (e.key === 'Enter') press('ENTER');
+    else if (e.key === 'Backspace') press('DEL');
+    else if (/^[a-z]$/i.test(e.key)) press(e.key.toUpperCase());
+  });
+  draw();
+})();
+</script>
+</body>
+</html>
