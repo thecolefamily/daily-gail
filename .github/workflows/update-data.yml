@@ -37,6 +37,7 @@ jobs:
               "flLocal":    [gnews('"New Smyrna Beach" when:7d'), gnews("New Smyrna Beach"), gnews("Volusia County Florida"), gnews("Daytona Beach")],
               "maine":      [gnews("Maine when:2d"), gnews("Maine news")],
               "florida":    [gnews("Florida when:2d"), gnews("Florida news")],
+              "denver":     [gnews("Denver when:2d"), gnews("Denver Colorado")],
               "national":   ["https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en", gnews("US news")],
           }
           os.makedirs("data", exist_ok=True)
