@@ -20,7 +20,9 @@ jobs:
           import json, os, urllib.request, urllib.parse, datetime
           import xml.etree.ElementTree as ET
 
-          UA = {"User-Agent": "Mozilla/5.0 (The Daily Gail)"}
+          UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+                "Accept": "application/json, application/rss+xml, text/xml, */*",
+                "Referer": "https://www.espn.com/"}
           def get(url):
               req = urllib.request.Request(url, headers=UA)
               with urllib.request.urlopen(req, timeout=30) as r:
@@ -29,32 +31,54 @@ jobs:
           def gnews(q):
               return "https://news.google.com/rss/search?q=" + urllib.parse.quote(q) + "&hl=en-US&gl=US&ceid=US:en"
 
+          # Each section tries its searches in order and keeps the first one that finds stories
           FEEDS = {
-              "maineLocal": gnews('"Old Orchard Beach" OR Saco OR Biddeford when:7d'),
-              "flLocal":    gnews('"New Smyrna Beach" OR "Volusia County" when:7d'),
-              "maine":      gnews("Maine when:2d"),
-              "florida":    gnews("Florida when:2d"),
-              "national":   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en",
+              "maineLocal": [gnews('"Old Orchard Beach" when:7d'), gnews("Old Orchard Beach Maine"), gnews("Saco OR Biddeford Maine")],
+              "flLocal":    [gnews('"New Smyrna Beach" when:7d'), gnews("New Smyrna Beach"), gnews("Volusia County Florida"), gnews("Daytona Beach")],
+              "maine":      [gnews("Maine when:2d"), gnews("Maine news")],
+              "florida":    [gnews("Florida when:2d"), gnews("Florida news")],
+              "national":   ["https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en", gnews("US news")],
           }
           os.makedirs("data", exist_ok=True)
           now = datetime.datetime.utcnow().isoformat() + "Z"
 
-          news = {"updated": now, "feeds": {}}
-          for key, url in FEEDS.items():
-              try:
-                  root = ET.fromstring(get(url))
-                  items = []
-                  for it in list(root.iter("item"))[:12]:
-                      title = (it.findtext("title") or "").strip()
-                      src = (it.findtext("source") or "").strip()
-                      if src and title.endswith(" - " + src):
-                          title = title[: -(len(src) + 3)]
+          def read_feed(url):
+              root = ET.fromstring(get(url))
+              items = []
+              for it in list(root.iter("item"))[:12]:
+                  title = (it.findtext("title") or "").strip()
+                  src = (it.findtext("source") or "").strip()
+                  if src and title.endswith(" - " + src):
+                      title = title[: -(len(src) + 3)]
+                  if title:
                       items.append({"title": title, "source": src, "link": it.findtext("link") or "#"})
-                  news["feeds"][key] = items
-              except Exception as e:
-                  print("news error", key, e)
-                  news["feeds"][key] = []
+              return items
+
+          news = {"updated": now, "feeds": {}}
+          for key, urls in FEEDS.items():
+              items = []
+              for url in urls:
+                  try:
+                      items = read_feed(url)
+                  except Exception as e:
+                      print("news error", key, url, e)
+                  if items:
+                      break
+              print("news", key, len(items), "stories")
+              news["feeds"][key] = items
           json.dump(news, open("data/news.json", "w"), indent=1)
+
+          # ---------- Patriots ----------
+          HOSTS = ["https://site.api.espn.com", "https://site.web.api.espn.com"]
+          def espn(path):
+              last_err = None
+              for h in HOSTS:
+                  try:
+                      return json.loads(get(h + path))
+                  except Exception as e:
+                      last_err = e
+                      print("espn error", h + path, e)
+              raise last_err
 
           def score(c):
               s = c.get("score")
@@ -62,18 +86,74 @@ jobs:
                   return s.get("displayValue") or s.get("value")
               return s
 
+          def is_us(c):
+              t = c.get("team", {})
+              return t.get("abbreviation") == "NE" or str(t.get("id")) == "17"
+
           def sides(comp):
-              us = next(c for c in comp["competitors"] if c.get("team", {}).get("abbreviation") == "NE")
+              us = next(c for c in comp["competitors"] if is_us(c))
               them = next(c for c in comp["competitors"] if c is not us)
               return us, them
 
+          def done(e):
+              return bool(((e.get("competitions") or [{}])[0].get("status") or {}).get("type", {}).get("completed"))
+
+          def tv_of(comp):
+              b = comp.get("broadcasts") or []
+              if not b:
+                  return None
+              return (b[0].get("media") or {}).get("shortName") or (b[0].get("names") or [None])[0]
+
           pats = {"updated": now, "record": None, "last": None, "next": None}
+          team = sched = None
           try:
-              team = json.loads(get("https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ne"))
-              sched = json.loads(get("https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ne/schedule"))
-              try:
-                  pats["record"] = team["team"]["record"]["items"][0]["summary"]
-              except Exception:
-                  pass
-              events = sched.get("events", [])
-              done = [e for e in events if e["competitions"][0]["status"]["type"].get("
+              team = espn("/apis/site/v2/sports/football/nfl/teams/ne")
+          except Exception as e:
+              print("patriots team error", e)
+          try:
+              sched = espn("/apis/site/v2/sports/football/nfl/teams/ne/schedule")
+          except Exception as e:
+              print("patriots schedule error", e)
+
+          try:
+              pats["record"] = team["team"]["record"]["items"][0]["summary"]
+          except Exception as e:
+              print("record not found", e)
+
+          events = (sched or {}).get("events", [])
+          try:
+              finished = [e for e in events if done(e)]
+              if finished:
+                  e = finished[-1]; us, them = sides(e["competitions"][0])
+                  pats["last"] = {"date": e["date"], "home": us.get("homeAway") == "home",
+                                  "opp": them["team"].get("displayName") or them["team"].get("name"),
+                                  "us": score(us), "them": score(them),
+                                  "won": us.get("winner") is True,
+                                  "tie": us.get("winner") is not True and them.get("winner") is not True}
+          except Exception as e:
+              print("last game error", e)
+
+          try:
+              cutoff = datetime.datetime.utcnow() - datetime.timedelta(hours=4)
+              upcoming = [e for e in events if not done(e)
+                          and datetime.datetime.strptime(e["date"][:16], "%Y-%m-%dT%H:%M") > cutoff]
+              nxt = upcoming[0] if upcoming else ((team or {}).get("team", {}).get("nextEvent") or [None])[0]
+              if nxt and not done(nxt):
+                  comp = nxt["competitions"][0]; us, them = sides(comp)
+                  pats["next"] = {"date": nxt["date"], "home": us.get("homeAway") == "home",
+                                  "opp": them["team"].get("displayName") or them["team"].get("name"),
+                                  "venue": (comp.get("venue") or {}).get("fullName"), "tv": tv_of(comp)}
+          except Exception as e:
+              print("next game error", e)
+
+          print("patriots", json.dumps(pats))
+          json.dump(pats, open("data/pats.json", "w"), indent=1)
+          print("done")
+          PY
+
+      - name: Save if anything changed
+        run: |
+          git config user.name "daily-gail-bot"
+          git config user.email "daily-gail-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || (git commit -m "Update news and Patriots" && git push)
