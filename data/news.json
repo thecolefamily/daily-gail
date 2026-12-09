@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:00:15.803947Z",
+ "updated": "2026-12-09T10:17:51.567219Z",
  "feeds": {
   "maineLocal": [
    {
@@ -43,9 +43,9 @@
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNalJCblNVaE1NYmxKRzV4WlFucmtGS045Z3ZENmc4N04wbXhpaTN5elItQ241dW82TWo3OVJzUmNPTktxVE42YVFBRzYzbnl1TkluRG5JSlh5UkFsSHh4SnBmRGxHUlB4NHZ1Z1h6UGxHTEN0YldaUThQYVNFNXc4QUZ0VnloV3NETXZVWnBlYnQyMXlNeUItM3lta0tjR1M1QzBNY1JRX1JrZzdhVVJGRTUzbzZfNXJNYmRkcFliMA?oc=5"
    },
    {
-    "title": "Police Say Missing Old Orchard Beach Man Found Dead",
-    "source": "Newsradio WGAN |",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLWl3ejZjSUQ5M0ZJRHlCblFZcUpuNTU0ODYyU1JCbXdYUzROdlNuaWQ5b0RYZnl4b0V5TUNLRlZuLW5GZkVJQWhlX1VpR24zUmJhdnZPUnRRcjB0SHNrOVMzNFc1RFNERFBGWG8zZGktb0ZLMENiaFRJU2hiVGxLOHVkM0duWlh0?oc=5"
+    "title": "Multiple black bear sightings reported in Old Orchard Beach",
+    "source": "fox23maine.com",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ0dBSjdhTEhSS3dsR0VLRElXVVBaY3FCV0x4bEU0WVRhTUJYWEdzSEQtY1g1ZTVvOGw3RFkwdEw4UTgzWlpGYlNJcUhDLWE0MHhXTnJNQlZPcFN6ZFpIaGljQjhGeGphVWVVSTdyRVdoQkp4dFlpQXR2WkZzUE5iVldOOGlNMllEV3dUelFsN0FOMW14XzVrUUJHRW84QTZP?oc=5"
    },
    {
     "title": "Multiple black bear sightings reported in Old Orchard Beach",
@@ -53,14 +53,14 @@
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ3lGdEFGUVpoWE1mcm05Zmt5OGhia1N2NVdHOWhndW5yU1RoR2tXYWRqRnJhR2YxeWlsSGs3ZXV0MldkYlNYNDFnbHpoektycHFPNDBCVThRTklmQVNmRWRielpGVXMyNGVDcW5QRlhLM1NsR3JDaUxUSE1qcDViSnc0bWFyLW5Rckh3WWd5QWc?oc=5"
    },
    {
+    "title": "Police report black bears rummaging through Old Orchard Beach dumpsters",
+    "source": "newscentermaine.com",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQTzRlYVJud1R4a01oSWZsSG42S0toSlltazFZdFZ2eDBnOUNxVG1lMTYyVlFTT0lHUVJvRk5CcURycmh1LVlEQVhxTWxjTnhNeWozZkptSEZBV2RPNE16ZGhxSVJIUFhJRFoxNm9GT3JzdkZWZFFsNHd4cEs0Y1d5U094VGgxdDlOSDl5VzhGcWctZ0lUejRKQ0xqWmx4akhHYnJZYW4yLXpfaXFabjFJSmU0ZDBXVFNNWWxWU1VRMzFfWVAxMFBIR1l4N3kyRlg4V0EzcWptUTAyUHo3SnRWa3BSelFUOXpEWHMydUNPbGJ5TFBETXZ6NmdBSDZjN25rcUZpZUlWTk4wcVE?oc=5"
+   },
+   {
     "title": "Old Orchard Beach baseball team brings back Raging Tide name, unveils mascot",
     "source": "WMTW",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdHF4YUtvYVZNZGpkRDBlQzBZNkJYa2Nvb0EwMGo4MnV0MlRmdmUtMERxamozQXpLLW02ZENSU2oyU3RWVGs4c1M5bmN1LWczOUJjU09fWWRNNkNwUjlWRm8waS0wM0lBTDc2Rk9wNHZKOGFMRU5vVVkwdFhVVXhDZmFR?oc=5"
-   },
-   {
-    "title": "Missing Old Orchard Beach man found dead",
-    "source": "The Portland Press Herald",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVTJXS3FkY09tZmNKdnhtT0QxY040UEZpNzNtYmRQNGFkRFI4WTVPMzJ2aWRmcXJJVEU2dFp4TjFteU5rck1ZWm80NVdKTFFrRW4wdUx4OU9fdl8xWURxM1RnQ1dxVnVoSlRNWE9VMnRiMWZoUEVRdWhuQ29YR1F0MnA1V0ZlYjg?oc=5"
    }
   ],
   "flLocal": [
@@ -78,11 +78,6 @@
     "title": "New Smyrna Beach Surf Report, Surf Forecast and Surf Cams",
     "source": "Surfline",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQREFOZXd3V0lzb3g0Y0ZzTTItM0lwSFpjVERMZ1ZfcFA2Q3BycHBLTXVmM3BhcFlxYURCaGU3Rmd0NmFxbGZpUkhaU2k2OGQ1a3VodjJ0Qk5oUGhnT09GUExlb0lQYlRsbUNLckNvT1pTbGxuWHpGUGZlR05nbHVGc21LeUEwazdsMEtmYnFFUTdUREk3V3lVc1RnNkM0azNzcGJlVzh0Zm9ubXRMSmJiWUI4dWtWVlByYzE4YTgwUW9zZjhHTlM5SXhjNHRaS0RkTHpuaml2QQ?oc=5"
-   },
-   {
-    "title": "New Smyrna Beach police chief involved in crash with suspected drunk driver",
-    "source": "WESH",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN0ptSmR2THlKZXdTaWpaZFA3cHpBQmZfY0w4RkF6SFpVMTMxZVhCVkJKVVBoTmpkb0N3WkNJMnFtMmdkdFpGNXJBenlrY20xQWlzZ3JaTFAyYm1zYkZUY3lsU2ZqR09aVWRGYkNEWEF3UG9Qb25rd00yY3hHczhXR1RUUl9iTGE3azBMVXdiQQ?oc=5"
    },
    {
     "title": "New Smyrna Beach police chief injured in crash; driver arrested for DUI",
@@ -110,6 +105,11 @@
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX0t6NEJudXZSWTVqOU9iazY3bjBwZzZyTTBxbTZOWGJPM3pzNTJYWXdsZm5tX21WaFgxVzFYcldXODZvaXNpLWlxZXItSGFpVVdJUUJERjFLMXpZVE5LN2FGRFpJMmVFS0E1bERkYlFTYW5RbEJHQmd2cF9GOEdRQ29wcVBJSU9keXZJ?oc=5"
    },
    {
+    "title": "New Smyrna Beach police chief involved in crash with suspected drunk driver",
+    "source": "WESH",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN0ptSmR2THlKZXdTaWpaZFA3cHpBQmZfY0w4RkF6SFpVMTMxZVhCVkJKVVBoTmpkb0N3WkNJMnFtMmdkdFpGNXJBenlrY20xQWlzZ3JaTFAyYm1zYkZUY3lsU2ZqR09aVWRGYkNEWEF3UG9Qb25rd00yY3hHczhXR1RUUl9iTGE3azBMVXdiQQ?oc=5"
+   },
+   {
     "title": "New Smyrna Beach student a finalist in national speech contest",
     "source": "Bradenton Herald",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtZldDd2t1VU5WdDI0dzRiU1dmX3VUOEhkMlNWSGtTYzJBb0I4MTgwSFRabXJSY045bHoyNlNQVW9vb3MyYUJFcl9MQmttMl9NQmMyanhSckxCRDZLdW5jNW1sUFlWSVkwMC1CVUpGendSeUJs?oc=5"
@@ -127,39 +127,9 @@
   ],
   "maine": [
    {
-    "title": "Maine high court reverses ruling that found public defense system unconstitutional",
-    "source": "Maine Morning Star",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV2ZfOHg1Y3RuRnR5SkQzVkJiRVZPTlljWmNfb3U0WEdQZ1ZIWU1rSXhaVXhHclF6UWl5TWZwaU9EWF8tbVA5cWMxZHZ3TVpUS2kwMkZBYmxRYmF0eWtUY2dGekIyT3JkNjVFaklidDdNdlQtZHNWMG1OYVBXM3dtUDNRMWpodlFkaWpMbHBJYjJlS1ktN2NOTGViZ3lSX0hMenVjeWNnZGlRd0tlZFRodVpIWDY2MWd3Um5HVFI2Vno?oc=5"
-   },
-   {
-    "title": "Driver killed when tree falls on car in Newcastle during storm",
-    "source": "WMTW",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLU5rZkpMV1FYa05uSk5nOVlvSkRldnoxVl9iUmQxS1FZQlZPTW10T0ZYVnRtT19RVno2VFdNOUlEcTdYcUZveE9hZzFCUGg1TlV3UU5teURYMHRrUjFDeXQ5TlU2cHNJT1ZJLW04QlE2RXhkUVdiVlM3ZzlvSTVhUl93RG0xRFNMbDRqY2ZfVjI?oc=5"
-   },
-   {
-    "title": "Maine State Library reopens in Augusta after more than 6 years",
-    "source": "WABI",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSVE1MHF0b0VJajZELVJWSmY4NVJ2Vi1NWXZ0WGdmdUxsVHdna2xTZndxTXplNEtQS2dBWi1wRmw4VDFocU9SY0xHQS1oS3NEeVJpSG9TWFRCdmZ0VWFHSmFOTnoyaVFlOEFMLXFwTHJrQVhKWUt2eVhTUFhFZjRCcGxqakY3UkpQTkVlUDhuMFM4NnEzT2fSAaoBQVVfeXFMT1ZFNmJlaGVFUnJlNEtHSDZxS1BQOXpUYU1kWlNRNGxScXZJcno4UHZKajhQNUFqZm5tUmJyOWtPMElGUVMyU2tza0FYNHZfYVdtYklSeHpGRUcyZmRpcUxDbjVfZGo0UHp5RkdzY2Y1MF94ZEViV1JSbEtOMzdVOGhsMWVkU2J2dXhSeTRqcGNISl9JRmpkV25IRVUzTEdDOHppWjBvZkI5eVE?oc=5"
-   },
-   {
-    "title": "Maine advocates urge SNAP cuts delay as spending deadline approaches",
-    "source": "Maine Beacon",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbkZyMUdMUG9nN2JnRkFUWFhyenZmMkpVeThpV0JBaHpRTklRN2c2LXZzLWo4V2dEYi13aHNWdnYzaHc0V2xLZXlkeDQ0V3owY09xSU5pcHNROTFJM05CRGJob0FjbXoxbHUtbVNnT0swYzVpOU9IT2pOejE1Q3diN0xPWnozTFYwdVo2c3F0aW9IM0NwSzBqag?oc=5"
-   },
-   {
-    "title": "Varsity Maine girls basketball poll opens with Cheverus in top spot",
-    "source": "The Portland Press Herald",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMW1VanpzUUZQYXJpNzdDcVlCdllDTk4xVXhXTDR2MGo4YXItcjl4VUFsZi1oYlFuWTJpRW1TdVNfVXpjT3NvemxFTnh3dDU0UWRfTDJlTVJ6Q0VWX3pwOWNGcU5wR3gxdmtzWk1NMkRiTVRCWWRRSnlPbU10T3ZMdXFwcjladTVuODhONzdDTVQwTUlSLUtPRFhmMnFQeDhFbTlkc1E3MGdoVVk?oc=5"
-   },
-   {
-    "title": "Maine Supreme Court blocks automatic release of defendants left waiting for an attorney",
-    "source": "Maine Public",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNllHMEUwYTFGMkJ6ZjA0ZFBYN1VrUGgzMVYwNlk4aFZqWlpVV2l6Z1AwMWlraE5kSzkzdkZRVUVscE5obDc1LUpwYjBjdjZ0MHdLejhQeDVlY0tscHZHV3FEMnlSTlhCM2MyS1FDcVoyLU9uaUhIU2UwX1BmRHRKR1didXFuOEd0VFlpVkN6R1lNcUcxQ2pLcjF5a19mMGY1cGJpeVR6ZVl2NUdndWtsMVYxN1dBaVE1cGZVYkFLNzJQZDQtU1c1NjBSQ21RbnVyV0laRnJ2ekhILXM?oc=5"
-   },
-   {
-    "title": "Meet 8 western Maine boys swimmers to watch in 2026-27",
-    "source": "\u200b\u200bLewiston Sun Journal\u200b\u200b \u200b\u200b\u200b \u200b\u200b\u200b",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN3JiczZIcUhUZWxYT1BSM05pYV9iOGJyTU1WbVdnZ1RaSlhTaWxmRk1KNTNWbTBxTzRGVGRNRGpkNkhlamtFQlZEOHBmMUo5aEdnd2VwNlFtd25UdGVGbkJFMEtWenVocjZZN2phbk53Z1VIdlJXYkxSTERkRnpzMDQzc3poaEt4bGVxVnVIWWN2ZGQwdnNmVA?oc=5"
+    "title": "House passes Golden-backed bill to help Maine\u2019s rural hospitals stay open",
+    "source": "Representative Jared Golden (.gov)",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZU1PMVo5SGh3WGtBT0RHQjBjLUhwMjg5MGVrbjZvOGRCYzdYZmQwcWx6LWhFVERERVplQmlrelZmSkVveG9TSlBkbW43ZUxSamE3U2VhYUtuY0JWVG1QU2lPNlc5M0JsOGJoSVhVZ0J0MkkwOTQ0cm05bmVybUllaVhNZi1ZZ2hmc0tNVlhFQ2hNTWd3cU9wOHliY2g2TndUX3k2MDlwNy10VVFCNE51VWE5LTR6ekRtenc?oc=5"
    },
    {
     "title": "Community Health Options to stop offering health insurance plans in Maine in 2027",
@@ -167,148 +137,240 @@
     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPWjZIQ0hLUDJ0RFFnS1JTM1RnT3JlQlcwd0U2dU4xdGVBRDgzUXF2dHJwd3JKOGUxbGVTX3pEa3RJZDV5azc5OHN0NllCSUh5S0FNTEVyazVzNkRSVmhGVzU1aDBzR2thaW9kRE5xelF3bFh0Y2EtVFp6Wk05ZlRIay1mTmJZMDJpSEw3OTJvYW1tSnJHLXB2NWFyZVNLdTNHNy1TNlNfV3M3MVpFUjFTYWxrLUM4QzRDaUxvZ2x3amY2RGYzS2V6TDlQcl9scS1mN1dSQllHQWRpd1pSVUxBTFlFNE45MGpQbC1lMnpJVDV5NnlyN3AtVk92dDlWQWVYeFJ2N3BpaWYzYUk?oc=5"
    },
    {
-    "title": "NEWS CENTER Maine at 6:00 p.m.",
-    "source": "newscentermaine.com",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbk5Oa3R5ZlRFSGJCR3R6SUNwNU1iSkd1eERFSVZsSTM2WmZuMXlZclRXdGNTR29mQ3FvRGdCWnBFVHRqcVFLLURQcGlndW83eHNxVnRyYlBCR2V5STRNU2pDNkdWMDlrbU11a0NnMEwzZi1uZHpNYzByb2hHclhaXy1ScWFHb2oyV2owVmN1WmN1WWN6dDdfLURYRVJYaFhSSmx1bU9EMGRoNy1ONDBBellobjA5ejdpVjJfNllUOA?oc=5"
+    "title": "U of Maine Presque Isle President Dies Suddenly",
+    "source": "Inside Higher Ed",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRURoTllsQ2lRMzZuTDhFSnlrVUVtS3hfZFZIVmJXdjNtZ0ZpeGxocnRyc0t2cVV4UmNyRWN6cTRXZEVsM0pMUUxsVDdudGtrUHFTdlNES1VwbU4wdUp0VVBnWWN4MUhZR2dLeTNYNEswLTQzcnZZQkE5UUlWN3loZmxSMjNwb1dXQy1xUXY4U19wcEs1S1E4RFVJdkVjdEp3Ul94Uk13?oc=5"
    },
    {
-    "title": "Chaos behind Class A duo in 1st Varsity Maine boys basketball poll of 2026-27",
-    "source": "Centralmaine.com",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUkU4NXZxMUItTWdZRHBMbGduSlZpM2hHczVyOU42Wmt5aHIzd1RYU0lzck5wVDl0eE1Wb2lvdXRrMjRlbmhRb08tYmtJNzdGbG9ScVZ4STJKUXk1VTFVcDNLLXJ2UnNad2F6RXROVE0xdHU0ZmFfUzhFR2M5cmhoMlhYVlpOWDFabjJKSmxSLVA4ZGR5WGZ2R0ZZSERPc3N6QWcxM2ZxcXg5UWk4dVVVLVE2SThJSGVXQUE?oc=5"
+    "title": "Banning flavored tobacco was a top issue in Maine. What happened?",
+    "source": "The Portland Press Herald",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZEJNMWpBYWVhVGZmSHBhSG5GbDZQNlFxb3o5ZTk4SWsybEVtdG92SGpWdW1VLW9keUkyeE9STUZjbmc2NmViczV3b29YN19hcFJsQzJTNjZhZlN0NjU0aFF3dmh5bEpibnFhRGJhczVlV1RncDFLQl9pNGFGWThVUW1qLXB0UGFFV3ltcE53dkR4cWJGQldIMVkySjNfTVo1NHFSUW5n?oc=5"
    },
    {
-    "title": "Crustaceans on the Course: How the University of Maine is Changing the Environmental Impact of Golf",
-    "source": "The Bates Student",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVUVmUW1IaUg4d1U4eXlFLWVMbG13MV91cXlGbllUeGxpWjBvOFY3U2tvYnRTcmF1YVFjc0hEUURBTF9sbFI1RXJINTliRVFGR3lLUDh5TEY5ZTNwazJZLU12TlkzNHN5VHNVUUJ3TlBNNFVnSFExdDJYdFZRMnNaaHJTdDk4YVVRY0VrdVViVDFHZzA5d0ljWlV5QVQzUk1KWndaeVVUM2lEQUdkbF9TZDY0VFFtNmN4U002c3hjcXdVMVdtMXVxb3pYYS14cGlrQVdSOE95SQ?oc=5"
-   },
-   {
-    "title": "Maine health insurance provider can no longer offer marketplace plans, court rules",
+    "title": "Maine high court reverses ruling that found public defense system unconstitutional",
     "source": "Maine Morning Star",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY1VObzA0azMzMVZfUDlBeFlFVjhtQ1FZQ0ptYXBsR24zVWJNZ3JaY2RoSktVWVBwbldTQ1dPbk9qZ082czVaZ195dFRiZko3N2lVYTdEZ25PdS05VXcyM2F4bHBUbWdTWXlrWXJqYWw2R1FmcE9iSkYtbnhicVFWaDR1NDh4QlFaM1NUWnQ1Q1pudDZ5SzNLZzc2OWlUWnpCNWIwOUx1UmFRcHYxX0hwZVYzZEFLMEdBWnJIb1FWcw?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV2ZfOHg1Y3RuRnR5SkQzVkJiRVZPTlljWmNfb3U0WEdQZ1ZIWU1rSXhaVXhHclF6UWl5TWZwaU9EWF8tbVA5cWMxZHZ3TVpUS2kwMkZBYmxRYmF0eWtUY2dGekIyT3JkNjVFaklidDdNdlQtZHNWMG1OYVBXM3dtUDNRMWpodlFkaWpMbHBJYjJlS1ktN2NOTGViZ3lSX0hMenVjeWNnZGlRd0tlZFRodVpIWDY2MWd3Um5HVFI2Vno?oc=5"
+   },
+   {
+    "title": "Theo Pierre-Justin sparks DePaul's second-half rally past Maine",
+    "source": "CBS Sports",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdElrTnVBY09seHA2cHBIM3hHMjlySk52T3hWZ1huOWZGUmY5Yk0yWjQ3Z004bDFfN3BtTlg5UGN4MGp5cnFNX2Jra24yeWM1OFRaNWpxNFRnREwtTzgwaXRmQjA0dk40S3BrelI5dXpaVXNwX0s1Z0Z6SU4wbzU5UDRZbzNaNzA3aTkyX1pEOTZQUVhFakZZOFptWUg2WElLdlNKR0ZZandhUXlkTDBMSFVrcw?oc=5"
+   },
+   {
+    "title": "DePaul shakes off slow start to pull away from Maine",
+    "source": "Field Level Media",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcHpIUjBKWENpd0lKdFBtUWcteVE2al80Nlk2emhuME9KM2tQTFFzQU5HdmZJa0d6cThjNlVrU1VwM0RkR1Z0S2lzZV9ZRmloa0traHV4a1dHZGt3VmVyUnZHVmNlYTlsYVdubmgwMngzNW11OU1qT19HZGNHbC1VNDQ0NTV3MzVVd0RHOVVNY1Q?oc=5"
+   },
+   {
+    "title": "Citizens Provides $51MM Financing Package to Maine Oxy",
+    "source": "ABF Journal",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPazU5OG50NUZnMWZhNzF3SDlGUDBNcHl0ZHZ5bC1tc2xXam5XbEVWb2ZmSWdRbjhRdDQ1c3NLM1JYUE94dERUejc1aS1mbEpQbUV3S0N2ZUlkTXhIdjJrTUVkSGVMVHBEQU5pLVVJY2xIdUxlUWx0VzU4OHItVTdrWi1PekpxeDZN?oc=5"
+   },
+   {
+    "title": "Maine advocates urge SNAP cuts delay as spending deadline approaches",
+    "source": "Maine Beacon",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbkZyMUdMUG9nN2JnRkFUWFhyenZmMkpVeThpV0JBaHpRTklRN2c2LXZzLWo4V2dEYi13aHNWdnYzaHc0V2xLZXlkeDQ0V3owY09xSU5pcHNROTFJM05CRGJob0FjbXoxbHUtbVNnT0swYzVpOU9IT2pOejE1Q3diN0xPWnozTFYwdVo2c3F0aW9IM0NwSzBqag?oc=5"
+   },
+   {
+    "title": "Meet 8 western Maine boys swimmers to watch in 2026-27",
+    "source": "\u200b\u200bLewiston Sun Journal\u200b\u200b \u200b\u200b\u200b \u200b\u200b\u200b",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN3JiczZIcUhUZWxYT1BSM05pYV9iOGJyTU1WbVdnZ1RaSlhTaWxmRk1KNTNWbTBxTzRGVGRNRGpkNkhlamtFQlZEOHBmMUo5aEdnd2VwNlFtd25UdGVGbkJFMEtWenVocjZZN2phbk53Z1VIdlJXYkxSTERkRnpzMDQzc3poaEt4bGVxVnVIWWN2ZGQwdnNmVA?oc=5"
+   },
+   {
+    "title": "Driver killed when tree falls on car in Newcastle during storm",
+    "source": "WMTW",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLU5rZkpMV1FYa05uSk5nOVlvSkRldnoxVl9iUmQxS1FZQlZPTW10T0ZYVnRtT19RVno2VFdNOUlEcTdYcUZveE9hZzFCUGg1TlV3UU5teURYMHRrUjFDeXQ5TlU2cHNJT1ZJLW04QlE2RXhkUVdiVlM3ZzlvSTVhUl93RG0xRFNMbDRqY2ZfVjI?oc=5"
+   },
+   {
+    "title": "Maine Democrats must not be afraid of new taxes | Letter",
+    "source": "The Portland Press Herald",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMHo2S0o3R2lMOW9jVE54aHNLUXdiR2hBY3ljejlzbEVkZVpSa2xDZEREVHlOcGdOZUVRQjhtUTFOMUdxeTNncTBFekVtWG9sTF9xT3hWRUljSnpwY3JBa00yMjlyNnAxczY3RVYwYjBPUVczT05NXzBmT0NBSGYxRW1Ra2lHTUxnOXp3ZVI4cDlxMG5OSE1ITEhB?oc=5"
    }
   ],
   "florida": [
    {
-    "title": "Exclusive | Trump to Spend 23 Days in Florida, Longest Stretch of His Presidency",
-    "source": "WSJ",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQVFQSFl1YUtTSzFJNXByMU10cGQ2OEJFSlFsd0IxcTFPVEtYcF9VMVFfSnBhNjl3bGpVeTkweGZ3cm5VbTZEWE1JQzlrV2J4TTFqN2FBN3lwYkVIYzRvMzdVTk92bG9Va0k4ZXNsbDl0RWZIVmhFTWp1SGZVWlMxclpaMmplNl9HMWY0bFY4UU5aejZSLVdRYVlMS0pvclR3MXlsZVNmN0gzb3ctOF9naDNn?oc=5"
+    "title": "2026 Florida Midterm Election Results",
+    "source": "AP News",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VNEhSb2JEUkpoOFdOVlNlNEJhcE5wS2drSmZvYzhhMXBwSEFGWTN0bDF2d2NKLUhKUjA2OXJaN3NsNkJReTdaU2V6cVczeTVjSkg3cnAtNklka1A1X09oV2dwdFhjN1RoTWxZ?oc=5"
+   },
+   {
+    "title": "Trump headed to Florida for longest stretch of his tenure",
+    "source": "The Washington Post",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZjVFV1JDOWF0Um1LNjJRUkh1U09nTUhUTDJjLVhNdDJTRWVkN05LQmRuZDh2V1hYcl94d05qS2F1MWJmN2JuVDFlMGRxc2d6OFk5VkRhLTI5cFRrYm42MnNCR1EzNnF6ZnlXeHdCTWtibTFvaW52S283R0NOdm9yYXFZeWVneFlBWUNiZ2VKS3JtNU82cS11a1Nsdl9qNE12?oc=5"
+   },
+   {
+    "title": "Jon Sumrall reportedly letting assistant coach go from Florida staff",
+    "source": "FootballScoop.com",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRWU1Mi1pbHFVVU5kS2N1NWRDSGhOMWRPNExnUWdpUEpOaFkyZWxpb0htUGE2Z1BkQXMtOWpURmJXVzZucG11SUYwQzB0SkpMeHpGVGVNODRDWVNLZ3JLVkt2ZkhEQmdRdE9RaTFYSzF1SmNfaWJ3YjQ3OGZkVnlIcmR1VndpYUh6ZXBvUVhqYndYeTFmRTFpbTFuWWV5NzVuUGhFV0pPbThwS19MSHc?oc=5"
+   },
+   {
+    "title": "Commentary: Voters punish DeSantis, GOP for brazen election rigging ploy",
+    "source": "Florida Phoenix",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSmMzSEpJRHNCa2tZUlhTTElmYkx3S01MdU9IdWIzTnFiOGRZVU1jUkwtcjR3a2xQRGI2NEZ0Z2Z6TndfRk1pMnpkYlV0RHV5eFlKRFdYZHdBN2JaanktRldaOHZoNjVJYzIxRlI1TFVKN1ZQdzQ4SURUdXgwbklrVVRYNUlJVG52dV81OUpfWXVKQjFfUVFVN2lvRjNRbjg?oc=5"
+   },
+   {
+    "title": "Florida State WR Duce Robinson Awarded 2026 NFF William V. Campbell Trophy\u00ae",
+    "source": "National Football Foundation",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUE91ZWdhaVVPVkpPR1owblQtZ1VrdlFLUWhsVnVpbW5zRUJSTmg1cUxGeTVzMU9YU09ERFJUOXpBN0JWQmFYajcxY2dVYzdMd2NuWmpzVmJzeFNuLUg5OEFlTmZGY3ZQSFBZSGFZMDAtZG02ZFlUcjBxRTZMT1dFaWZ3dWNzNDhmaXcyaTBuZHFpSDJRc1ZYSm9HeTVuYVJIX1h3aDM3aFFyaTgyUU5VVEQzSFhxM0Nwa18zS2dxNnlCcjJhZWdxaW9sYVhIQQ?oc=5"
+   },
+   {
+    "title": "Sunburn \u2014 The morning read of what\u2019s hot in Florida politics \u2014 12.9.26",
+    "source": "Florida Politics",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcDJUcEoxNkhYc1J1Y0o1S2RDNERyX1UxaUtFQ2laQV9NMnZMQm1fZ1NGTUFMZnZsNnZNZkdrVU1JVnNZZkFNUWx5MWlvaGZlQ2RHdWNyXzFvMkFFaktmal90T2x2LV94bEtVblo4bnljYVdlOXJBdTZ1RDVBMFh0bzNyZjZKNnE4TXprLU5JdmFOdjA5M3hlVTNWQjdGUExBNEpyUEJ4SnpSVkFhVVVR?oc=5"
+   },
+   {
+    "title": "Here\u2019s what\u2019s happening in Central Florida on Wednesday, Dec. 9",
+    "source": "WKMG",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYURuV2ZDenFiOXZtMTdQUVNVQ3VtQXhhbTVqU3AwSHZKTUJqemFkN1QyU1NvVWs4aVY1a09VTVJwZzhwQTZ0dFhLaEpxWUQzMHIxcXBhbGFUNm15am9pRU81bWcxSHVUTGszTGNpcXRPSE1jSkh1bVNVV3BhSDdfNjE2UVBvNzd2cGdkZnVKbTBGZ0Jidk9UdlZhT3RSbDhRTENqOGotbG9fZU5TUTBDWA?oc=5"
+   },
+   {
+    "title": "Blind vendors question agency consolidation by state education chief",
+    "source": "Tallahassee Democrat",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdlhCV3V3blNGQmhUUFl4d1Zndko4cE5xa0NmV1dFQXpwSHlHY3ZQT21weHJWbEQ2QXp3S1VualVVV3RuWkhTeGIzenlVSzU0ZFFDbklMWTBGLVV1Nk4teFJGaHFCTDRQdzBwdzNNU19sVmxTRFRhT3RYZVVITFczTFhKRURic1NQYlo2NE9yeEs3alJlTFdIcktWNkdTd1hiMWRmOXM2Mm9XeVdvVjRYS1dHV3JHNm8?oc=5"
+   },
+   {
+    "title": "Florida's dry season is already off script. What's next?",
+    "source": "https://www.fpren.org/",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZTVOQnpuWDJWczIzOFVtbkh1aGNsaVBBNnQ4V1FiVWNiZ3hyWWdGYW5VSW4xTVF0cmFMcWZFQmFGcXpBNU8wQVp5MHBVYmlmNU4yNmttQ3BfdEFuNzhHV25wNnVqeFM4eWNVWWFUSkhLZUdiWS1Cd0NrNUcxMmJkVGxIRzVzNkZ0Y1d0bmFn?oc=5"
+   },
+   {
+    "title": "Possible bomb threat at Trump resort in South Florida prompts police response, authorities say",
+    "source": "NBC 6 South Florida",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNFRWZXlTd0hVT09YVExNTHFyUVJBM2hrZFdQazdISVB1Ym1LRU9sVHYyeDdnZ3pUR0lhRXlnSlZSOUQ3N1BNSDNRZk1sREFQS2d4ckhaUVNJMEVFWHFnSHJQWHZFMExPQVRjdjNvYk4yQnRSWnRGdkJSN0JQdzBRMUo5T2dJMGpCTWppbVRCNVd3T1R5UndHQ1VYSU9BV2t5N3YwejVCVTBmN2ZudHdPdFVneFh4cTVMcHdhZEZDbjVLSUFhdC1mWGdPQWNyZTBQWTRFT9IB3AFBVV95cUxPUVhLOVZkTG1MNDVZSTdqLWd1ZW5Va2ZhZFFaWmg1VlUzd3Fjc3RzOXpCRV83OU8xcmRxUVdLS0Z2cWFMWWpJcTJhc3RxdDFSeTN3b1RhVzJJZ0plY2poMVJGbGZGSjU2b01ONFc5Nzc3Vzc0XzJSbDREVXJ4amxzYkxzdDZwWkw4bzdhSlRzZUpwZ2xXc1dwTklKNmdtVEdTbi1jdDNaWGY0V29wdlJTTVRYVFRQenVKZnVBWHIzODFuQ2s3SnZrUC1rYTRCU2xvNjdyTzI1bnU4S0dZ?oc=5"
+   },
+   {
+    "title": "Florida Gators Move on from Defensive Coach",
+    "source": "Sports Illustrated",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYVNjMjJ5R2tYQ2RCLU5vU1ZmYUxEc1l5bmJicmVvN0tvM2J6czVqRlVTdXZCaERqRS1uVF95YVU3TXh4dWNXVndiNmxqcFhrdTNLV3FSMmdhSGxYM3A3SC15c3lFUmZmbkc4YzBUSUpBTGQ2YlUzcVd4WEQ1RDBrc0lrVFoteXBMenh1bVFkdzM?oc=5"
    },
    {
     "title": "Fleet of Waymos line up on South Florida street overnight",
     "source": "ABC News - Breaking News, Latest News and Videos",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZm1zUWNWTmt4WnVKRVl4SHFDMmJTMm5TazJudFBGd1ZsSW1UVk5tbkpxTnlZR2E4dEZ0LWhqeDQtdVlGaG84cnV1NTJqU3lmRDhlUFpkenRwdkJkR3kxRjhua2JDMnZYU2tTbE91NFJQNGVfcnVZOXhLLXRCYnlDR1lHWUdCUGRabEZlRkNuTDFyY0ts0gGaAUFVX3lxTE9OWUJkTjVDWG5YQjlPMDRTNF9GOXVRd25NLVFZbERLMnNoQkQ3bC1KcDVrSXhtSTNnbnJybmJXdV9HRUktLThZQkczOW9NMndWY25hbExxQmVyMzhoYXNVVXVBX29IR0ItMnhsT09IakhRT0tXSjVqaXotTDZvNTdUbTN0M1ZWVlVsQTdHaWtRUTNYLXV5UnZkUXc?oc=5"
+   }
+  ],
+  "denver": [
+   {
+    "title": "Denver Makes Key Plays Down the Stretch in 77-74 Win at Kansas City",
+    "source": "University of Denver Athletics",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ3k2NGFRaTNfZ1AyV3V1YnFyOFlnMkwwMm96ME5Gd0RNazU3c2VlWHN6M3RyWnNkSk1mbDc3R2ZOTlBBYXJOVGZ5Y3YwUWFubUZUdjktSXlqeW43S19RVXdkN3ZBZnBiTHlveUdla21lWFJndVRIaVVwdDJmUVQzWmViVjhYc1BBalVzZ3JlVWtES2lIRGlNcW1tNGZjSGt4UkRlVVBPY1hyVmFVOF80cWZOWUxvWFZic2J0LXphVjZlMmM?oc=5"
    },
    {
-    "title": "Could legislation clarify confusion about Florida cities\u2019 adherence to 287(g) agreements?",
-    "source": "Florida Phoenix",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd1lnU1Z4VEhJV0V4SmZ6ZllFMUFvWThEbUhaZEc2NzM2Y25pc18yeWZHRXJQVGI3aklKODVHbkNMUGtkN3RZRExxcEhTV0YyUVE0NVpNN2M3WlE2ZG5nNkNNVHhRR3RFUFBRRXh4TkIxdWtNeDRHUzhRRGxhdURXMC01eU1WRm9HZF83TkVVZml4XzhHdWtvY25aVzIydUlHN1d0QjhYdDg2YnN1VXpWM29Fa2NGM2NDWHVOVjIzZGY4UQ?oc=5"
+    "title": "Kansas City Falls to Denver Late in Close Contest",
+    "source": "Kansas City Roos",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UbzhRbUhCRWFCOGFtWDNxUEFVWnExbzNmT0FVOTQ3VXJNSnJ2cF9Eb1JCaVEyUndfSlVqcUpHdlNDb3U3ZktSQ2dLNlhId0t0eEhrOHlBb0RnZmw3?oc=5"
    },
    {
-    "title": "South Florida braces for 'one of the strongest El Ni\u00f1o on records' as winter shifts",
-    "source": "WPBF",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNFhHWWIwNl9Rd05hY2FpS2pjand3TDIzMFJsZ3ZCZXNVOW5RT3JUcXBpNDM0TTZ0VU9lQTRYWXFxZXlWUjdyS3NOdDNydzNxZEowc3dxc2F4clJQdVZXLUk1d0RvRFBZVHYwSDQwOU1vQ1VabzVPUzJ3MkREbWwwZm9kT0xyZE93VndnRElPZFBGRGR2a3c?oc=5"
+    "title": "Holy Family vs. Denver North: Colorado High School Girls Basketball, Dec. 9, 2026",
+    "source": "CHSAA",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVG04c2liSlItYWI0M2tSX01qNWcwaU04NS0xaU9BM2RnamJvNFVqeWFlTy1SOGlIYmdBVkRoNDNvWTlkR0h4b3Zua1BNSVBGdGEyVnZXa2dka3d6Tkt4cHVjT2VKSFM5YXprMDl1LWRNZmNXSi1xS2RBRXA2QndYM0R5YXBGRERWOVdkSUp6NUtHYkU?oc=5"
    },
    {
-    "title": "Meta turns to Florida Supreme Court in dispute over teen access to platforms",
-    "source": "WLRN",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMnkwcnk5T2RrSnRIRVpscGdnaDlpX2lPWFBXTFA4VFhZX2MtSlBhVnY3OWVGaUlrWjNKTkdoV2dfMmkyQjVucjZJZ2MwanhXWlU4MjREM0F4MmFRN3dmaERUVk9ta1V5NTFxQ3lYNlFsZE55VklET0k3dkVzNnBJdkxMejRoRUlESFFUOVJEWjVKM3BadVNIN2N6SW1YV1ZuMG0wczBuR3lUTnkxbGg2YXN3LTV6NVZucWxKag?oc=5"
+    "title": "Broncos Snap Counts Point to a New WR1 in Denver",
+    "source": "Sports Illustrated",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd0lFN1g2VDh0RVhuemFPRzltRUl0ZDVTSDNILWVHTXRRQlZJQnpnaUJnVC1TY3dfZDJJWUdrQXVKZVlkeXRmdjMtY1E0aWc5dVA4RkZiclVmNVRkd2xkejJ4ckpmaFExejFqTlExRnZ0TWttcWFfUmhmb055ZndmRU5yNG45NDVPeXFjeA?oc=5"
    },
    {
-    "title": "TIMELINE: Coldest air of the season, strong storms possible in Central Florida",
-    "source": "WKMG",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTmRPaFlsb2tpT2w4dnlIZDE5WVZzd0JBR3BHRDJ2RWZYYWtuVGlvbXZNZ0NDN1lYUHkzOHBqN2JzS1JDV21Hd29YNkxhMXNmeFMySUFCMENudnowNTVJQjQ3Tlo0aUtrX09XNnFwMkZjUEh3YWtDNTdwSFJrSlV6dUtHLU00X1FydjdSalNmWHd5cEd0dnJ5RzBlX19ZUE04T0pGZ3BxdVByOEV0T1AzeHNHelZWRXZmWGM0Z3BCdlFYbEU?oc=5"
+    "title": "Broncos\u2019 playoff picture: Breaking down path to AFC\u2019s No. 1 seed, division title",
+    "source": "The Denver Post",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMy1jVkhINGlLV0RlMXI2ZzNXc0s3Y3oxSEZVNGdWaWxINHpNVTlQRVRGNzVsaDlBRGpiTWRDTE9kYWtwS0xxVl9YZXEteFUzOEpLQnczTEZVbDh2WDdZWHJkNktjOVlyX3JvNEhuOVJPZDlyWUp6Y2owbGJVMnVPTkJOT1llSm5WX2JCSFR3?oc=5"
    },
    {
-    "title": "Governor Ron DeSantis announces strategic partnership between Polk State College and Florida State Guard",
-    "source": "Polk State College",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU2w3YVJsdzdsZDFvamhlX2IxVkJIYm1aZDZZVkhwZVBmMTZBT1RYMTNTSHlmdjVfTlhsRTQ1emduN0VYWlNuaUtQOUcyMWo5LU1lXzRUUFFPU3J4N2NPQ2lxbGgySzJVNUhsMlB4Z2FuTXg2ZVJlbEhHWUliT2RGUkpWbjNvdTdZb1ozMGEzaGRUS0x3dk16d0hlSElYSTlNcE1KVjl3WWhDRUJueG1JTEZ4XzN0LXhfQUFDZC1HcGxNYWF3d3QtamlaZw?oc=5"
+    "title": "Denver area events for Dec. 9",
+    "source": "Denver Gazette",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOYS1WTTRkdHFtVXVBeXNDVjhQMEZkRDhVY0NtaVg3cVhWaFNhWkJfZkxfQVZicEpnX3ZTTHR4M1BtSmdDSVNUSlEyX2h3R1Q4S3l6aWR1VE82Z1pBNm1SN3BBZlB2YzY3RG1BYTkxSDFhbmhKR0RvQ2hmUW4?oc=5"
    },
    {
-    "title": "Florida State Seminoles Football Transfer Portal Tracker",
-    "source": "247Sports",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdWZyRlFkemx4SjN0bjVxOTJ3QUJDemFYOXJoQnhFTXpENmVSdkwydkNVR182SFRFb2NyOGhDVmZiXzZwa1M1X1RERzJzZlhnNkc2UlRSSlFrNEh0bE9BWjlEYnFLV0VIdVJZUXpvcGM0SkdkVTBGN19aamdkVlRVRjJDWWlsN1BBVFpxWnBXVGw0Mk9SQmxMUW5LREFHWV9Xck52Qy16VDluMzRZd2ttdW9tdjBYZ1BycTNmYjdiTHoteV9TRkE?oc=5"
+    "title": "Tech outage disrupted access to local government records across U.S.",
+    "source": "Axios",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVJBU0plZ1pkYXNteExvbGxYWnJEVU9SSkZla0x6N0hJdUhTSWNqcDlFQ2w3Q2VzN3FjckZtYVFCWG9mRzBlbmNvLWk0VUE5M1NwLVVsdHBKWjdZM0dabVBqaTBWTHV3aWdpMW1CU2RPLUxfVWwyUmt3RFVMdTFmM09GejRyT2VtNmVxX2RoZlE4aXg4SjF4TTZ4Y3E?oc=5"
    },
    {
-    "title": "Florida\u2019s new property tax break: Who qualifies and who has to wait?",
-    "source": "WUSF",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORWFvNU0zaVFfQ3h0WGwwTWcyOXJyQW8tR3FLczNUV0JDV25ycjVDVVhhaF9CNDR3S0NuQ0hzTzlKTUNiSUIxRkdHUlRaZEl0M1ZzZllCTmo1SnY1bEd5Q2lHNFVBazhLRDMzaV9CVmxXUHp3eG0tdk5WbVJ1OW16QzlwcW1mTHUxcV9IcWM0M201eTJ2OVRnTXM0dEJIbk5vZUQ3RXJULV95cHBnMVY4QW9QTEpsemtla1Vv?oc=5"
+    "title": "12/8 PHI @ WPG Postgame: Denver Barkey",
+    "source": "NHL.com",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGRva2JFVVNZeFNBX1F0TjdLLTdXaDNFMVcwaHZpSFN6TGhMbWExcjRvV2wxd2VteVduak5qMDYxeEsxNGN3QlVheTZ6UmFaV3dWNHhZTnpIRXYtSHVhWkgxWVlCSGt1QUZQQ0V5ZnFYZmVoUmMwMUg3ZmR2aWJOaHg3MTAwdlZiNWc?oc=5"
    },
    {
-    "title": "South Florida roads set for major closures ahead of G-20 summit",
-    "source": "WPBF",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZUhpUVdSMklGT3dQdlpzZ3kxVEo1NzBSc2ZEeDJoQzlHTmROQUttdEx5WWdWd2ZMU2FWNjJuell1QllnVWYwWFhLZWU3a1lvRDRvY0N0VTMyMkFLSWY4ZDJxN2lXenRBX2hiYUpTS0x5Y2g2d0lPWUtLYV9lYWxPT3JNWUVPTGQxcUNN?oc=5"
+    "title": "Denver vs. Kansas City (Dec 8, 2026) Live Score",
+    "source": "ESPN",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vVWZ4MFFwb1FOaW5QN3FsVXVROHdZY2VQZm12LWE4SldYNnZPNll5NVlqOC1nbjVKNWN3ZVBXRUV4YzRUUGtjb3Z4OTNUb3dfblFQd0t0djhrSzNOSWpPXzNJX2I2ekU4cXBsRHluSi0zcUdLYVRz?oc=5"
    },
    {
-    "title": "Florida officials announce homeowner insurance rate decreases",
-    "source": "NBC 6 South Florida",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNREVBemQyaUppVW5OUWQteGk1TVIzSmp6UmtJbzIwUFlJdmdkaHB4UUZzazNBYjkxZnY0MWlSQnpSMGQzcml2QkVjaGpKcTRfTlB4b3hFUnB3RURiYkl5UHN5bkpBU3pSdy1GSTRPTmh2d1VpbVB1b29TaXR3MS1ZWjFkSEozSmM2VnRlZElEUWdXMjVsemZtc1RMSXhXQzIySHdJbDNFMnYwQdIBsgFBVV95cUxPZW5oM3FJakNzUVJGRnN1TGtfZ1VQVG8xTkJGaFpsXzQzQmljaUQ2LVRIc2YxQzE3dnJfRWxfNGRuOHRqTlExREFkLVhndm4xZldJa3h6amFlcURpTmZZSEdaWVlZNjBjR0ZrM21MZmh3M2Y5RGc4dW1lZS10T2NtZ0M3VExwYlM1ZU1qSE5lb3lfTUhsMzFKOGp0UWZzbVdaYnR6M2JfYmx2Sjg4MXpYcmF3?oc=5"
+    "title": "Denver\u2019s Ultimate Holiday Shopping Tradition Returns: Firefly Handmade Takes Over the Denver Design District, December 12\u201313",
+    "source": "Yellow Scene Magazine",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQd3VFcHBUMVZ1ZmVIV2swQ3hRMk9PU3BpUGk1dUs2TjZUNmhoajBVMURidzdleWxyTnpNVGF0UWJFaVBpUFdaUk1CSjJGZ3pBT2FwUTZfdlExb09XMGM5VGhHUVo5ZXZoTjFyZnpOcDJDQmlhV1BzaFgtMUFZN0czd3lYSlZBRkxIUHZtV2w1NGVzU3ZnTGJteldpZWQ5NHppYy12UElQUkNwa0FORWdwTHJwYVRtQXZheUh5RzcyWFkyTVJtRUFQVkprenBjMzhBaVNiYVFTT2RDX2hPdHh5cjVZS0Jjdktick44SXB3?oc=5"
    },
    {
-    "title": "Ranking Florida State's priority offensive positions to add in the transfer portal",
-    "source": "247Sports",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUk53UnRnNU0wVVBTSGFSS3lqR3J6STV0cmlLYUs4dklpSDI1QTN0LTVtV0ZJdVlVQ1hKZmdZM0Njdi1VQXJIZlhRelM3QnB5Qk4xdWUxMlJTT09UTlhtNmM2M1p2eEtkUGhJSDZmbDNjb3NRckhHSkh3NVl4eF9XaUdVcy0xMXpQSEZoa25nNHFzTlFFWXpwRTktNTlKRjJ4UGdfVGRhSXNaM2ppNHFybUYtbVBOLTlnRV80SUNabzh2SDZTT1h6RTloMTl2cURMWnN0TTVxM2ZVOHpGMzJRcVRwanhDZTA?oc=5"
+    "title": "Metro Denver EDC study: Broncos stadium, mixed-use district at Burnham Yard could generate estimated $14.8 billion in net economic impact",
+    "source": "Denver Broncos",
+    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYkg4alpIYTB5VVlCYVFCdDF2dTNwcXpkcTdTY1ZmdHB5WHJ0bzZKcUdONVdrUllVT1V3Z3FIb3d1akhnYWdaX0RCM1BuWDNaTUY5RE13LUVkSjJlaTlfMl8tLWZXSnlVSVNhNzhjRUpnMXdPei1Cb3ItbHl4RElxeUxwbkwtRkVKR3pKRzFVVkx5bFNXazQtNmtZbmVCRE44YXp1S29WeDJ3UnVLRW9DT1BTXy0waGwwS0RVeTZFZjRLZHRmRmthSW9FODRueW5IN0VsNjFhUWF0YjBYWGxXaTZmclMyeERPeHhqZjd0dVJUUk1VRUdieDJIRnR4Zw?oc=5"
+   },
+   {
+    "title": "Windy Wednesday across Denver metro; light mountain snow",
+    "source": "Denver7",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZndiRTVzYlV2eFA2TXhYZngyQzZoTUE4dlFlMDNOYzlReGkxU2UwMk1CUzhXT0M3YVhINUV1TGwyZV9FUHJSVmN6d3N3Uy00cGtGZjhTRGY1aFlMWWU4YWxZTS1jLWhCb2dPT0MyNy1WN2R1bno3Y3JOWEtDRURUVldVaWFMZGdKRmUtd1U1NFZYd3ZU?oc=5"
    }
   ],
   "national": [
    {
-    "title": "Ocasio-Cortez\u2019s Senate bid threatens to fracture the left\u2019s path to 2028",
-    "source": "The Washington Post",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV2czdzhwV1BpdE5SZW0tcGktNEFtWWs5RUpmb29BdEFkWGZlblhOQjBzeVZCOHBabWdkNzZ3aTk0bmF6UTBJNldhVlVjYzBMRWZFakgwVXhiWEx5N2VJcVl0cmU1TGZkQmF0b2ZoNGhPdDFOUXZXTTBVQTh5b0pld214RmN0WnRFa1FOdzBmaXpfZzhfS09qYTdqVTVjTVVyM2VGcEtrS3A2N0o0NDhhWUk5U1YtTk03UU8zYlh4c2hnZktFU0Q2bA?oc=5"
+    "title": "Without Ocasio-Cortez, US progressives scramble to find a 2028 presidential candidate",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYnFjV3NYQW1scFBKR0RTRlI1SDBzRWJZVk5jTi1KTHY1c3V6S2JXOEsta2RaREUxUXdVaUk4VEg5OUgwSUdLZmFyeEE0eWVGWG9LbnZPTW5ZUHEtMFZwU0JUQm13dUdqbml4clU1ZURXenJ4MWdXTUF1QlNIMGkyY3hqVFhtRnE3cU5TLV8xUHRWSThRdTY4OThnbGpBdTJQdjFzbkJVVXRyTHR0bW9jX3hKZnhKUWxQcEE4YU9rb01TUQ?oc=5"
    },
    {
-    "title": "House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal",
-    "source": "CBS News",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuNE9HdEVUVm5TSldBNG5zWkFmdUthb25LUXM3UDRVbTY4QWFVVWhjMlEzd09FRGdfZkozVlZ3RmVIVEdkbnpVR2lITENGQmx5Q2hGYTdjdW43em03N1YzdGo5c05kTWwxNHhvd2ZhV1BLXzYtT09HSi1VWjA?oc=5"
+    "title": "Mamdani\u2019s NYC Tax Plan Pushes Muni Yields to 11% for City\u2019s Rich",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUnh2cnJtX2Z0VjBqRGhReTZPTE9DbUZrblZCOFRMYXdOWUpoWmV2NFhmVzktMHhSNTVfRk1WM0pPcktTU3FzZUhLOGQzMk9TRlA4RFVLcHVoa25BVHc5dXh5VHJYdV9ULUVvbzZhemZQbzVVNE5aaGRtNl8yWWYyX1pPaVVzZXBZZm5OZTNnN2tldlU2VEgwQmVRUE5Cb3M2Smp4T0RsZGlZVlFMaHNFQ1RrOEI?oc=5"
    },
    {
-    "title": "Steven Cheung to step down as Trump's White House communications director",
+    "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+    "source": "The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOWpOc0lTZXh0b19zQ2Zmb1VMRjFjaFhkQk9JYkthN29aZUk5SFZwQ1RxYzRuSkpOTUYyWmV3RUtxWFBaUlkxSm5pb1E2YnVJbWpMdDZhVkFQTG82dUdEUUgtU0p3M2JGYXNpeUFBMW1xQ1ZGY1lXT2o0QV9BQ0NESk5seFNrQXhp?oc=5"
+   },
+   {
+    "title": "Why two teens charged with murder in NY subway beating may face very different fates",
     "source": "BBC",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIRUJmUlNaZVRWTExMMDVFaWVIS1E2V0txVE9OV0x3UmhlUEZpRVVHYjRMR2syZWFSTUhUeFpMb1U3YkN2U2hfS0xHV0tXVkg0dmtpeUlZZEx2cjg?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nVXltWXdnZFFPOUlWS2ZlcDVqVzlXanZvUVlHMEpLVDFDN25vT3I5cDIzY3lJTFZ4djlULWJSV2EzWHJObXhMM0ZYXzJvSkZ5QjhGaHR5UmRkWTA?oc=5"
    },
    {
-    "title": "NYPD deploying 100 more officers into subway after beating death of Jacky Liang",
-    "source": "ABC7 New York",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVWVIZlhSVFIwQWRWTmNNQmJpNWNZdVdYbXJGUUhIQ3NuMnFuZzFxRnl3SEF6SUdlWURJaU1fLTBsV21tdmJqd0dJVWNnVklZdUk5QW1qUXlvQ01qTm1qbHZCTEZwTnFrZUNzU0ZVcXZRdUVlR1g1U3Z5X000dnhOaGdueElucWhPNGJlQWloRWRFX3U5WHRpUjBEYlg1VlNGRVhwU3BhNHEwTlBJ?oc=5"
-   },
-   {
-    "title": "Supreme Court looks set to expand states\u2019 ability to purge voter rolls",
+    "title": "GOP in disarray as defense bill deal unravels",
     "source": "Politico",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc3U1MHY4RVlneHlMVzVxWEJkRUViVU4xTjgta09OdExnWWZfSWxZTDRUMkxzUnVCU2N2clJmWVRlX2Q1Rk0zMzcyRnJzREU4LWhQSnpFOHFMYk9GMFd0R3B1YWM0UW8yOUJXVzI5Tl9WRE94ZDUzREZ0V3ppRGhwek9uN0VNazNYVkxIdURxOUZOTE5vdkt3U1NiT2pLWGsxUlVJSWlRZXJja0dmYUdn?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdTJRa21xVE1aRUFUVER5RnZzRUxoUjBTcUFUeU9UZVRwVkhMV2R6RXVLSkFjd0loUHlxaDRuVkVNQmI3LTZsTHhfR1pfT2JGaG5NVy15ekxvOEZOVkliVFEteE9XdFQ2em9aVG1RaHVPMHVIVjRBZzhFWUc2elEyX1B1bmkyc0FqOWw3ODBmem5wU2dvN3RSZXJNM2Y3endxb3hhSWh1bHBWR0dIYnlhUWNQTQ?oc=5"
    },
    {
-    "title": "Tillis: Trump Ukraine post \u2018disgusting, dangerous and deadly\u2019",
-    "source": "The Hill",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZEdPTmNOcmJUYWczRkFEaWlDTXdTeXJpcnVKb2d1cG9JWUFsRk1Db1FucjdYbjQ1V2hyeW1uWVNvM2owZy0zdmpyU3FHYzdyQXFsdjhqM1ExX2g4WkgxT1VGcFFRUHo3RERnY1dnLU54cXl3MmIybHdPd0ZHZGF0Q1oxSGnSAYoBQVVfeXFMUDlVWEVrOTM3ZGJDa0dLcTdVcFlRaTJ0Z0hJb3VHLVFtVGJnUmk1MVlEdVhuNWI5aS1acWo1UEIwZDhfMW0xLUV0WE9ualE5S3k3RGdHaXBmR18xbDlCTUZpaTZ3YkwwNVE5QnBwWUlOWmN6ajVRQnRpcm5QMmY0SkpUd3F1Z1RlOHNn?oc=5"
+    "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
+    "source": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVbEVuWEVVenZLUUU3bE4tQnE0aUdKYkFnTEZuNDFPY0tYVkRMTmJFUjNXbl9jYTFuaTZCQlpYS2ZSbXZQZUVOQzdZOEg0QmNJQ29iRllyUG9sX0pOdkk4ZS1tcExOQzh2eV9lZVU2WXhNTEEzaXJrUnljRzLSAYIBQVVfeXFMUGdvU2VUNTAwV3Q3emlNZnVlVFdPOUxpM2RCdGlmSmxKRTRoaGpzd2RyaWlrTWJyNENwMTU0UHFJbGkxWmJsSjgxTlV2bVVHTE9XU05KZ1F1LUp6bU9TWnVrbzZidkg1SzVyZHplV1RsVXE4TzgycU5qQjBzUGZIcHJTZw?oc=5"
    },
    {
-    "title": "NYC Mayor Zohran Mamdani wants to \u2018tax the rich.\u2019 Here\u2019s how he would do it",
+    "title": "Woman fatally shoots 2 girls who were fighting near a school in Ohio, police say",
+    "source": "NBC News",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYXp0MldaWDFXb1JwYzlCOXFGTVA3YlQzc1hvOTlwQmxUcEU1VjUzQnFidi0zdDFVRjZSTnZDNy1pWmdVZnNZbmJQTHlQSXo5dExGRWppaHViLVFwRXE1dlVNbnFKalhrUzJIaWNMeU1mdGNFSlczSVplN0VDMjluNF96cjRlSkpLUW9Wa1N5dURuMGEtSjVjS3cySQ?oc=5"
+   },
+   {
+    "title": "Senate GOP debuts funding patch to scuttle House \u2018jam\u2019 - Live Updates",
+    "source": "Politico",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNUtvS1JkbkQ3OGdXQkFoM3M2QWJrY0ktQ0x2RzVBTXloTXpHYUJIejB0cUFWRWtfWFFxazVZdGU5Tl82UmtzUGNYNEVVNjh6a2oyb0lRR29Yb1ItSWVRZmR6enlxaldQaUhzeV9tLWZRdnhQS0tSOUF6bHM4ZVdsZnFmTTkxZnJESWZyZktmMllnRThxZW94NjlLT3hZbGhEeUlwY0s5WnJsOFpobVNpZjJpWGdqb2JXWl80?oc=5"
+   },
+   {
+    "title": "ICE faces scrutiny from Texas Democrats after witnesses say an officer shot a fleeing man",
     "source": "AP News",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORFpaT2pSZDZBeGp0NjVLQ2pIRUFJOHdpMmsyRzhIeXF3T05Ya3k4TGw2VXN1SmF3TDdiY3hGTEJMbU1iVEg5S0tYNDhmSV9lcVZVWGdRYko3RGxfY0lzUk5qck5xYkZUWTI4cUdNRlpncS01amtqQnBSMWV1ZTR2MENlYWttUzdReDQ0SngyRjdvZk0?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOU5wbk1uVGJLV2xGZVBFV3lDS2ExVWdZTmRCTURWUHUyNFdJWnNvWnplT0liSFNSSncwWVdXYW1SOF9ra21KOHp0ZHVJQlJnM01zemZlX1hyb3lSanZaUVFSQjRVUmdRWGJsVkF3WkFtRmRhcHNrYzV6SkNTWmtxY3UxY1ZtN25MMWVuLTgzRDFJc28wTFN1bkZscDdnRHlXMTlTVTRR?oc=5"
    },
    {
-    "title": "What an ICE Shooting Shows About Texas Democrats\u2019 Approach on Immigration",
-    "source": "The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT0lhbXotTDhxM2E1MnJCMFA1UWRUWUpFdVpoX2Z6MGhTRGo5elQ0b1pwOWRZQlJpVjRTWThjOXg3V002UmdnZ1VvdkhDei1PZkdwODZNcXA2YVctaXlTLXlfa2RPTW5ZeDc0Ymo4ZGVEaXRTeWdmbU5jaFpVOG0xbFhRZmFJWEhsTkJr?oc=5"
+    "title": "China secretly tries seismologist ahead of Trump, Xi meeting: Reuters",
+    "source": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQUNEVnN0ZU1yZ2VPb2lzVjNDX2FidDZ3cXhyU2daRVZmenNWN3hZMTNrN1QyOGphVlY4Sjl2ZXp1TjQ3QU96U04tU1NGR0hMWFA0NEF3V01vcFE3Mm5RaWE3VmhXM3dmSzlRM2ZLZTRnTzNJS2F6dXZLcjJRQWx6dVhB0gGHAUFVX3lxTFBtNUVPd2tIUHhuT0NXeS1XZHNQODJidGF2eF91RzlIUlVJSEpyR2xqS193RkY3dWtPdnJ3NlE3VDJtNzJLa3d5SFVHR1lscVJGdElmdDllR3hYcDRhYkdFdmlrbmljaGxmdWVuODE4WEI0TU9wMTl5UG1oWk9ubDlfZU5LNnRxbw?oc=5"
    },
    {
-    "title": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
-    "source": "Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRFpxc0RNbFNMcDZEdUpiMUUzX1FTbVlRZ0dzcFBzTGVWTFpZQ2lPZ044VUVmMy1iVGJuRURhbDRaRF9PVkhJUmJOaGxIcWxUQU55SEZYZ1RYejhiVHUxbEJrZ0xwbnY2VlVpN09XWEtQbzhGTnpkWWZIS2drZWpZUHlTWWlNNG9FNTQzaFpMTUQwMUN5ZTkxbncwbjlNS2lSbmotbTdTdEtlRXRjejZpY3A5TTExU0NSeWNDQzlmcGJiTUluUW02S081bEw4ajg?oc=5"
-   },
-   {
-    "title": "Trump administration says DC golf course will close for 4 years as part of redevelopment",
-    "source": "WTOP News",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVHVYMmN3d3NlbEM4R2ZVcnNJZkE1R2JwV2F5RDc3VmRrN2tadndsbVVHM0UtM1NuZUxHSFdpZ2sxdnU1aVAxNjIwc1V1TVlvSTVHTU5fZVNKdzRicFQxVkNmVVc5bGZCMlB4Q0ZtTi1VZk1ZZGE4dEF0YlE2Yko4UktmUGRkWkdyYlRfNll6MHdqelpjNHFHVlRKeU90dTdQ?oc=5"
+    "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5"
    },
    {
     "title": "Syrians brave winter cold to celebrate two years since Assad's fall",
     "source": "Reuters",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOXVOdkVTVFBJU3NTUGJ6bkFIZmR2Q2t2ZjVzSHRhaFg4NGIyWEw2elpRamJRdUtYREZVdGR4NXJ3OTBBXzJEajhPTFNBc0RWaWc4NmVxV205bzdZRUtNNGtJdF9wR0JhYlJVaXVlc0QwR1NYckRpSTZNclBRQ05EcUlMVjNBX3dZSEVoZVNPYXV3QVJjcDF6VldINXk0SjhLaU9GZkhoQnl5R0NVcUxKQjk2RWlQSW1a?oc=5"
-   },
-   {
-    "title": "Afghanistan claims retaliatory raids in Pakistan after border strikes",
-    "source": "Al Jazeera",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZU9lYkE1SVhrUXB4ME1ydjVMYUx5amJmU2VzVlNNR0lGY25yLWM2V1hGM21DRTZRbk00V0tnMVdPVFdQbjlQbFhHczRDRjduSDVSMVQydmpIS1Y4LVh0VUt3RlJkNlZ0UFZkWkhkR3JpXzFXYkJPbTBIR3pTdlhzQTdfVVc4UVNuYk9uMnpxQXVQUDhuWkktNjd6YVdvNk9aWk9HaklGTGJJNmlCMjZucVhhd9IBuAFBVV95cUxOZXF6SlZJWERFaXdpZU42VHpMUnpPWld3T01WN1ZwcDRzbVMxXzdIVmplSHhjMkNuWHUwRlFRZEdJNlkxV2pMVnk5XzN0WmN5VU04a1RGdnBqTGJ2dWRKQWo4bWpQUHFSYlJ6cUZNSEZ0UXl2bWNjLXIxejlSd2RDM08xa3l4WWt1anNXSm9rVy0wZ3BNZWhsYlRaVW9WbHZyZFVXTGkyMXNLQXZoTjllamliTmdqNXVV?oc=5"
    }
   ]
  }
