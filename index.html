@@ -191,6 +191,8 @@ body.grinch .nb-name{font-weight:700}
 .cal-today{background:none; border:none; color:var(--accent); font-family:inherit; font-size:16px; text-decoration:underline; cursor:pointer}
 @media (max-width:620px){ .cal-ev{display:none} .cal-day{min-height:52px} .cal-day.has::after{content:'•'; color:var(--accent2); font-size:22px; display:block; line-height:.6} }
 
+.skip-btn{background:var(--paper2); border:1px solid var(--rule); border-radius:20px; padding:8px 14px; font-family:inherit; font-size:15px; color:var(--ink); cursor:pointer}
+
 /* ---------- Snow (December only) ---------- */
 .snow{position:absolute; inset:0; pointer-events:none; z-index:0; overflow:hidden}
 .flake{position:absolute; top:-20px; color:#fff; text-shadow:0 0 3px rgba(0,0,0,.25); animation:fall linear infinite; opacity:.9}
@@ -393,7 +395,34 @@ const NOTES = [
 
 // Book of the week — one per week, in order. Leave empty for the placeholder.
 const BOOKS = [
-  // { title: "Book Title", author: "Author Name", why: "Because you loved ___, I think you'll like this one." },
+  { title: "West with Giraffes", author: "Lynda Rutledge", why: "In 1938 a teenage boy drives two giraffes across the country to the San Diego Zoo. Big-hearted and funny, a great pick if you loved Remarkably Bright Creatures." },
+  { title: "The Frozen River", author: "Ariel Lawhon", why: "A real 1789 Maine midwife investigates a death in her frozen town. Historical fiction with a mystery at its center. There's a serious crime in the story, but it isn't graphic." },
+  { title: "The Mystery Guest", author: "Nita Prose", why: "Molly the maid is back! A famous author dies at the hotel, and Molly has to untangle what happened. The follow-up to The Maid." },
+  { title: "Olive Kitteridge", author: "Elizabeth Strout", why: "Linked stories set in a small coastal Maine town, centered on one prickly, unforgettable woman. Perfect for a Maine summer." },
+  { title: "Lilac Girls", author: "Martha Hall Kelly", why: "Three women's lives cross during WWII, based on a true story. For when you're missing Kristin Hannah's The Nightingale." },
+  { title: "The Thursday Murder Club", author: "Richard Osman", why: "Four retirees in a peaceful village meet weekly to solve cold cases, until a real murder lands on their doorstep. Clever, cozy and very funny." },
+  { title: "Orphan Train", author: "Christina Baker Kline", why: "An elderly woman in Maine and a teen in foster care discover they have more in common than they thought. Historical fiction with a Maine connection." },
+  { title: "The Mother-in-Law", author: "Sally Hepworth", why: "A family drama wrapped around a mystery: why did the difficult mother-in-law die? Very much in the Big Little Lies spirit." },
+  { title: "News of the World", author: "Paulette Jiles", why: "After the Civil War, an old traveling newsreader agrees to bring a young girl home across Texas. Short, gentle and moving." },
+  { title: "Eleanor Oliphant Is Completely Fine", author: "Gail Honeyman", why: "A lonely, very literal woman's life opens up thanks to an unlikely friendship. Funny and touching, a lot like Backman." },
+  { title: "The 100-Year-Old Man Who Climbed Out the Window and Disappeared", author: "Jonas Jonasson", why: "On his 100th birthday, Allan skips his party and stumbles into a ridiculous caper. Swedish humor in the same spirit as Backman." },
+  { title: "The Personal Librarian", author: "Marie Benedict & Victoria Christopher Murray", why: "The true story of Belle da Costa Greene, J.P. Morgan's librarian, who hid a huge secret to build her career. Fascinating historical fiction." },
+  { title: "The Dutch House", author: "Ann Patchett", why: "Two siblings, a grand house they lose, and the decades they spend circling back to it. Rich family storytelling." },
+  { title: "The Lost Apothecary", author: "Sarah Penner", why: "A hidden 1700s London shop that secretly sold poisons, and a modern woman who uncovers it. Historical fiction with a little suspense." },
+  { title: "The Rose Code", author: "Kate Quinn", why: "Three women codebreakers at Bletchley Park during WWII reunite years later to crack one last mystery. A little romance, but mostly friendship and suspense." },
+  { title: "The Invention of Wings", author: "Sue Monk Kidd", why: "A Charleston heiress and the enslaved girl given to her as a gift, based on the real Grimk\u00e9 sisters. Powerful historical fiction." },
+  { title: "Mr. Penumbra's 24-Hour Bookstore", author: "Robin Sloan", why: "A night clerk at a strange bookshop stumbles onto a centuries-old puzzle. Light, fun and a little magical." },
+  { title: "The Kitchen Front", author: "Jennifer Ryan", why: "Four women compete in a WWII radio cooking contest for a job that could change their lives. Light and cozy historical fiction." },
+  { title: "The Nature of Fragile Things", author: "Susan Meissner", why: "A mail-order bride in 1906 San Francisco is caught up in the great earthquake, and in her husband's secrets. Historical fiction with a suspenseful twist." },
+  { title: "The Housekeeper and the Professor", author: "Yoko Ogawa", why: "A housekeeper cares for a math professor whose memory lasts only 80 minutes. Short, quiet and lovely." },
+  { title: "The Light Between Oceans", author: "M.L. Stedman", why: "A lighthouse keeper and his wife on a remote island keep a baby that washes ashore, with heartbreaking consequences." },
+  { title: "The Good Sister", author: "Sally Hepworth", why: "Twin sisters, one protective secret, and a family drama that keeps you guessing. Another great one if you love Moriarty." },
+  { title: "The Paris Library", author: "Janet Skeslien Charles", why: "Librarians in Nazi-occupied Paris who kept books in readers' hands, plus a modern Montana friendship. Book-lover's historical fiction." },
+  { title: "The Lincoln Highway", author: "Amor Towles", why: "Two brothers set out on a 1954 road trip that keeps detouring in unexpected directions. A big, warm adventure." },
+  { title: "The Ocean at the End of the Lane", author: "Neil Gaiman", why: "A man revisits his childhood home and remembers the magical, slightly spooky girl down the lane. Short, gentle fantasy." },
+  { title: "The Storied Life of A.J. Fikry", author: "Gabrielle Zevin", why: "A grumpy island bookseller's life changes when a toddler is left in his shop. Sweet and bookish." },
+  { title: "The Covenant of Water", author: "Abraham Verghese", why: "Three generations of a family in South India, bound by a mysterious condition. A long but beautiful family saga." },
+  { title: "Mrs. Harris Goes to Paris", author: "Paul Gallico", why: "A London cleaning lady saves up to buy a real Dior dress. Short, charming and pure delight." },
 ];
 
 // Which beach shows first. Florida months listed here; Maine the rest.
@@ -679,13 +708,26 @@ $('fact').textContent = pick(FACTS, dayIdx);
     $('video').innerHTML = `<p style="font-weight:700;font-size:22px;margin:0">${esc(v.title)}</p>
       <a class="big-btn" href="https://www.youtube.com/results?search_query=${encodeURIComponent(v.search)}" target="_blank" rel="noopener">▶ Watch on YouTube</a>`;
   }
-  if (BOOKS.length) {
-    const b = pick(BOOKS, weekIdx);
-    $('book').innerHTML = `<h3 style="border:none;margin-top:0">${esc(b.title)}</h3><p class="muted" style="margin:0">by ${esc(b.author)}</p><p>${esc(b.why || '')}</p>`;
-  } else {
-    $('book').innerHTML = `<p class="placeholder">Jenna is picking out this week's book. Check back soon! 📚</p>`;
-  }
+  renderBook();
 })();
+
+/* ---------- Book of the week (with "Already read it" skip) ---------- */
+function renderBook() {
+  const key = 'dailygale-books-skipped';
+  const skipped = store.get(key) || [];
+  if (!BOOKS.length) { $('book').innerHTML = `<p class="placeholder">Jenna is picking out this week's book. Check back soon! 📚</p>`; return; }
+  let b = null;
+  for (let k = 0; k < BOOKS.length; k++) { const c = pick(BOOKS, weekIdx + k); if (!skipped.includes(c.title)) { b = c; break; } }
+  if (!b) {
+    $('book').innerHTML = `<p class="placeholder">You've read them all! Ask Jenna for more. 📚</p><button class="skip-btn" id="bookReset" type="button">Start the list over</button>`;
+    $('bookReset').addEventListener('click', () => { store.set(key, []); renderBook(); });
+    return;
+  }
+  $('book').innerHTML = `<h3 style="border:none;margin:0">${esc(b.title)}</h3><p class="muted" style="margin:0">by ${esc(b.author)}</p>
+    <p style="margin:8px 0">${esc(b.why)}</p>
+    <button class="skip-btn" id="bookSkip" type="button">📖 Already read it, show me another</button>`;
+  $('bookSkip').addEventListener('click', () => { skipped.push(b.title); store.set(key, skipped); renderBook(); });
+}
 
 /* ---------- News ---------- */
 // First choice: data/news.json, refreshed every hour by the GitHub Action.
