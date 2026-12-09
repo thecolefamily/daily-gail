@@ -1,0 +1,20 @@
+{
+ "updated": "2026-12-09T01:00:15.803947Z",
+ "record": "7-5",
+ "last": {
+  "date": "2026-12-06T21:25Z",
+  "home": true,
+  "opp": "Buffalo Bills",
+  "us": "26",
+  "them": "24",
+  "won": true,
+  "tie": false
+ },
+ "next": {
+  "date": "2026-12-11T01:15Z",
+  "home": true,
+  "opp": "Minnesota Vikings",
+  "venue": "Gillette Stadium",
+  "tv": "Prime Video"
+ }
+}
