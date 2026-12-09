@@ -244,14 +244,9 @@ body.grinch .nb-name{font-weight:700}
         <p class="fact" id="fact"></p>
       </section>
       <section class="card">
-        <div class="kicker">Society Pages</div>
-        <h2>Next Birthday</h2>
-        <div id="bdays"></div>
-      </section>
-      <section class="card">
-        <div class="kicker">Mark Your Calendar</div>
-        <h2>Countdowns</h2>
-        <ul class="count-list" id="countdowns"></ul>
+        <div class="kicker">Sports</div>
+        <h2>Patriots Corner</h2>
+        <div id="pats"><p class="muted">Loading…</p></div>
       </section>
     </div>
 
@@ -325,9 +320,9 @@ body.grinch .nb-name{font-weight:700}
     </section>
     <div class="stack s4">
       <section class="card">
-        <div class="kicker">Sports</div>
-        <h2>Patriots Corner</h2>
-        <div id="pats"><p class="muted">Loading…</p></div>
+        <div class="kicker">Society Pages</div>
+        <h2>Next Birthday</h2>
+        <div id="bdays"></div>
       </section>
       <section class="card">
         <div class="kicker">Book Nook</div>
@@ -647,21 +642,10 @@ function nextOccurrence(month, day) {
     $('bdays').innerHTML = `<div style="font-size:44px;line-height:1">🎂</div>
       ${group.map(b => `<div class="nb-name">${esc(b.name)}</div>`).join('')}
       <p style="margin:4px 0 0">${group[0].date.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' })} · <strong>${when}</strong></p>
-      <p class="muted" style="margin-top:10px">See everyone's birthdays on the calendar below.</p>`;
+      <p class="muted" style="margin-top:10px">See everyone's birthdays on the calendar.</p>`;
   }
 })();
 
-/* ---------- Countdowns ---------- */
-(function renderCountdowns() {
-  const items = COUNTDOWNS.map(c => {
-    const d = c.yearly ? nextOccurrence(c.month, c.day) : new Date(c.date + 'T00:00:00');
-    return { ...c, date: d, days: Math.round((d - today) / DAY) };
-  }).filter(c => c.days >= 0).sort((a, b) => a.days - b.days);
-  $('countdowns').innerHTML = items.map(c => {
-    if (c.days === 0) return `<li><span style="font-size:24px;font-weight:700">🎄 ${esc(c.todayText || 'Today: ' + c.name)}</span></li>`;
-    return `<li><span><span class="big-num">${c.days}</span><br>${c.days === 1 ? 'day' : 'days'} until ${esc(c.name)}</span><span class="pill">${c.date.toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}</span></li>`;
-  }).join('') || '<li class="placeholder">No countdowns yet.</li>';
-})();
 
 /* ---------- Note from Jenna ---------- */
 if (NOTES.length) { $('noteCard').style.display = ''; $('noteText').textContent = pick(NOTES, dayIdx); }
@@ -872,7 +856,8 @@ async function patsLive() {
 (async function renderPats() {
   const el = $('pats');
   let p = await loadJSON('data/pats.json');
-  if (!p || (!p.last && !p.next)) { try { p = await patsLive(); } catch (e) { p = null; } }
+  if (!p || (!p.last && !p.next)) { try { const live = await patsLive(); if (live) p = live; } catch (e) {} }
+  if (p && !p.record && !p.last && !p.next) p = null;
   if (!p) { el.innerHTML = '<p class="muted">Patriots info is in the locker room. Check back later.</p>'; return; }
   let html = p.record ? `<p style="margin:0 0 4px"><strong>Record:</strong> ${esc(p.record)}</p>` : '';
   if (p.next && new Date(p.next.date) > new Date(Date.now() - 4 * 3600000)) {
