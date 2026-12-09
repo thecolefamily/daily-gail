@@ -1,0 +1,79 @@
+name: Update news and Patriots
+
+on:
+  schedule:
+    - cron: "30 8 * * *"   # daily, 3:30am Eastern in winter (4:30am in summer); GitHub often starts a little late
+  workflow_dispatch:        # adds a "Run workflow" button
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch news and Patriots info
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.parse, datetime
+          import xml.etree.ElementTree as ET
+
+          UA = {"User-Agent": "Mozilla/5.0 (The Daily Gail)"}
+          def get(url):
+              req = urllib.request.Request(url, headers=UA)
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  return r.read()
+
+          def gnews(q):
+              return "https://news.google.com/rss/search?q=" + urllib.parse.quote(q) + "&hl=en-US&gl=US&ceid=US:en"
+
+          FEEDS = {
+              "maineLocal": gnews('"Old Orchard Beach" OR Saco OR Biddeford when:7d'),
+              "flLocal":    gnews('"New Smyrna Beach" OR "Volusia County" when:7d'),
+              "maine":      gnews("Maine when:2d"),
+              "florida":    gnews("Florida when:2d"),
+              "national":   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en",
+          }
+          os.makedirs("data", exist_ok=True)
+          now = datetime.datetime.utcnow().isoformat() + "Z"
+
+          news = {"updated": now, "feeds": {}}
+          for key, url in FEEDS.items():
+              try:
+                  root = ET.fromstring(get(url))
+                  items = []
+                  for it in list(root.iter("item"))[:12]:
+                      title = (it.findtext("title") or "").strip()
+                      src = (it.findtext("source") or "").strip()
+                      if src and title.endswith(" - " + src):
+                          title = title[: -(len(src) + 3)]
+                      items.append({"title": title, "source": src, "link": it.findtext("link") or "#"})
+                  news["feeds"][key] = items
+              except Exception as e:
+                  print("news error", key, e)
+                  news["feeds"][key] = []
+          json.dump(news, open("data/news.json", "w"), indent=1)
+
+          def score(c):
+              s = c.get("score")
+              if isinstance(s, dict):
+                  return s.get("displayValue") or s.get("value")
+              return s
+
+          def sides(comp):
+              us = next(c for c in comp["competitors"] if c.get("team", {}).get("abbreviation") == "NE")
+              them = next(c for c in comp["competitors"] if c is not us)
+              return us, them
+
+          pats = {"updated": now, "record": None, "last": None, "next": None}
+          try:
+              team = json.loads(get("https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ne"))
+              sched = json.loads(get("https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ne/schedule"))
+              try:
+                  pats["record"] = team["team"]["record"]["items"][0]["summary"]
+              except Exception:
+                  pass
+              events = sched.get("events", [])
+              done = [e for e in events if e["competitions"][0]["status"]["type"].get("
