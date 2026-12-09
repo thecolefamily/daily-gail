@@ -24,6 +24,20 @@
   --hand-font:'Caveat', cursive;
   --w-correct:#4a8f5c; --w-present:#d9a93b; --w-absent:#8b8f96;
 }
+body.beachy{
+  --paper:#fffaf0; --paper2:#f1e2c0; --ink:#16344b; --muted:#5b6b78;
+  --accent:#167a8b; --accent2:#e2734d; --rule:#e2cfa3; --card:#fffdf8;
+  --w-correct:#2a9d8f; --w-present:#e9b44c; --w-absent:#9aa5ad;
+}
+body.beachy{background-color:#efdcb4; background-image:radial-gradient(rgba(140,100,40,.10) 1px, transparent 1.3px), radial-gradient(rgba(255,255,255,.5) 1px, transparent 1.3px); background-size:7px 7px, 11px 11px}
+body.beachy .masthead h1{color:#16344b; text-shadow:3px 3px 0 rgba(22,122,139,.18)}
+body.beachy .masthead{border-bottom:none; padding-bottom:26px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='16' viewBox='0 0 120 16'%3E%3Cpath d='M0 8 Q15 0 30 8 T60 8 T90 8 T120 8' fill='none' stroke='%23167a8b' stroke-width='3'/%3E%3C/svg%3E") repeat-x bottom left}
+body.beachy section.card::before{border-top-color:var(--accent)}
+body.beachy h2{color:#16344b}
+body.beachy .kicker{color:var(--accent2)}
+body.beachy .dateline{border-color:var(--accent)}
+body.beachy .big-btn{background:var(--accent)}
 body.grinch{
   --paper:#f4f8ec; --paper2:#e4efd3; --ink:#1d2b14; --muted:#51613f;
   --accent:#3f8a24; --accent2:#c8202f; --rule:#a9c08a; --card:#fbfdf6;
@@ -191,6 +205,15 @@ body.grinch .nb-name{font-weight:700}
 .cal-today{background:none; border:none; color:var(--accent); font-family:inherit; font-size:16px; text-decoration:underline; cursor:pointer}
 @media (max-width:620px){ .cal-ev{display:none} .cal-day{min-height:52px} .cal-day.has::after{content:'•'; color:var(--accent2); font-size:22px; display:block; line-height:.6} }
 
+.book-row{display:flex; gap:14px; align-items:center}
+.book-cover{flex:0 0 96px; height:144px; border-radius:4px; background:linear-gradient(135deg,var(--accent),var(--accent2)); color:#fff; display:flex; align-items:center; justify-content:center; text-align:center; padding:8px; font-size:13px; font-weight:700; box-shadow:2px 3px 8px rgba(0,0,0,.25); overflow:hidden}
+.book-cover.has-img{background:none; padding:0}
+.book-cover img{width:100%; height:100%; object-fit:cover; display:block}
+.buy-row{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px}
+.buy-btn{background:var(--accent); color:#fff; text-decoration:none; border-radius:20px; padding:8px 14px; font-weight:700; font-size:15px}
+.ringo-frame{border-radius:6px; overflow:hidden; background:var(--paper2); aspect-ratio:4/5; box-shadow:2px 3px 10px rgba(0,0,0,.15); border:6px solid #fff}
+.ringo-frame img{width:100%; height:100%; object-fit:cover; display:block}
+.ringo-cap{font-family:var(--hand-font); font-size:26px; text-align:center; margin:8px 0 0}
 .skip-btn{background:var(--paper2); border:1px solid var(--rule); border-radius:20px; padding:8px 14px; font-family:inherit; font-size:15px; color:var(--ink); cursor:pointer}
 
 /* ---------- Snow (December only) ---------- */
@@ -270,6 +293,31 @@ body.grinch .nb-name{font-weight:700}
       <div class="kicker">Beach Report</div>
       <h2>Tides, Sun &amp; Sky</h2>
       <div class="beach-cards" id="beachCards"></div>
+    </section>
+
+    <!-- JENNA'S CORNER: Ringo, Denver, Game -->
+    <section class="card s4">
+      <div class="kicker">Ringo Report</div>
+      <h2>Ringo Photo of the Day</h2>
+      <div id="ringo"><p class="muted">Fetching Ringo… 🐾</p></div>
+    </section>
+    <div class="stack s4">
+      <section class="card">
+        <div class="kicker">Jenna's Neck of the Woods</div>
+        <h2>Denver News</h2>
+        <div class="news-col"><ul id="denverNews"><li class="muted">Loading…</li></ul></div>
+      </section>
+      <section class="card">
+        <div class="kicker">Jenna's Neck of the Woods</div>
+        <h2>Denver Weather</h2>
+        <div id="denverWx" class="bline">Checking the sky…</div>
+        <div class="fc" id="denverFc"></div>
+      </section>
+    </div>
+    <section class="card s4">
+      <div class="kicker">Game Table</div>
+      <h2>Game of the Week</h2>
+      <div id="game"></div>
     </section>
 
     <!-- CRAFT ROW -->
@@ -488,6 +536,38 @@ const CRAFT_IDEAS = [
 ];
 
 // Weekly crochet patterns (free versions available — links go to the pattern pages)
+// Ringo Photo of the Day: a public GitHub repository holding only Ringo photos (JPG or PNG).
+// Name files like "ringo-at-the-beach.jpg" and the caption will read "Ringo at the beach".
+const RINGO_REPO = "thecolefamily/ringo-photos";
+const RINGO_FOLDER = "";   // leave empty if the photos sit at the top of the repository
+
+const GAMES = [
+  { name: "Patchwork", info: "2 players \u00b7 about 30 min", why: "A two-player game where you piece together a quilt from fabric-shaped tiles. Made for a crafter, and quick to learn." },
+  { name: "Qwirkle", info: "2\u20134 players \u00b7 about 45 min", why: "Match colors and shapes with chunky wooden tiles. If you love Rummikub, this will feel like home." },
+  { name: "Hues and Cues", info: "3\u201310 players \u00b7 about 30 min", why: "Give one-word clues to get everyone to find a color on a big board of 480 shades. A party game for an artist's eye." },
+  { name: "Qwixx", info: "2\u20135 players \u00b7 about 15 min", why: "A fast dice game where everyone marks numbers on their own sheet, even on other players' turns." },
+  { name: "Just One", info: "3\u20137 players \u00b7 about 20 min", why: "A cooperative word game: everyone writes a one-word clue, but matching clues get erased. Great for Codenames fans." },
+  { name: "Five Crowns", info: "1\u20137 players \u00b7 about 45 min", why: "A rummy-style card game with five suits and a wild card that changes every round." },
+  { name: "Azul", info: "2\u20134 players \u00b7 about 40 min", why: "Pick pretty tiles to decorate a palace wall. It looks fancy but it's easy to learn." },
+  { name: "Flip 7", info: "3+ players \u00b7 about 20 min", why: "A push-your-luck card game: keep flipping cards for points, but a duplicate number busts you. Skyjo fans love it." },
+  { name: "Calico", info: "1\u20134 players \u00b7 about 45 min", why: "Sew a quilt from patterned patches to attract cute cats. Puzzly and cozy, with a quilting theme." },
+  { name: "Ticket to Ride", info: "2\u20135 players \u00b7 about 45 min", why: "Collect train cards and claim railway routes across a map of the U.S. A modern family classic." },
+  { name: "Quiddler", info: "1\u20138 players \u00b7 about 45 min", why: "A word game played with cards. Make words from your hand each round. For the Bananagrams lover." },
+  { name: "Sequence", info: "2\u201312 players \u00b7 about 30 min", why: "Play cards to place chips on the board and try to get five in a row. Easy to play in teams." },
+  { name: "Cascadia", info: "1\u20134 players \u00b7 about 40 min", why: "Build a Pacific Northwest landscape and fill it with wildlife. Relaxing tile-matching with no conflict." },
+  { name: "SET", info: "1+ players \u00b7 about 20 min", why: "Race to spot three cards that make a set by color, shape, number and shading. Quick and addictive." },
+  { name: "Dutch Blitz", info: "2\u20134 players \u00b7 about 20 min", why: "A fast, noisy card game where everyone plays at the same time. Pure chaos in the best way." },
+  { name: "Sushi Go!", info: "2\u20135 players \u00b7 about 15 min", why: "Pass hands of adorable sushi cards around the table and collect the best combos. Fun and quick." },
+  { name: "Kingdomino", info: "2\u20134 players \u00b7 about 15 min", why: "Like dominoes, but you're building a little kingdom of fields, lakes and forests. Super simple." },
+  { name: "Telestrations", info: "4\u20138 players \u00b7 about 30 min", why: "Telephone meets drawing: sketch a word, guess the sketch, and watch it go off the rails." },
+  { name: "Cabo", info: "2\u20134 players \u00b7 about 30 min", why: "A memory card game where you try to have the lowest total by peeking and swapping. Very Skyjo-like." },
+  { name: "Wavelength", info: "2\u201312 players \u00b7 about 40 min", why: "Guess where a clue falls between two opposites, like \"hot\" and \"cold.\" Gets everyone talking." },
+  { name: "Hand and Foot", info: "4\u20136 players \u00b7 about 1 hr", why: "A canasta-style card game played with several decks. A favorite at card clubs." },
+  { name: "Tenzi", info: "2\u20134 players \u00b7 about 5 min a round", why: "Everyone gets ten dice and races to roll all the same number. Silly and fast." },
+  { name: "Spot It!", info: "2\u20138 players \u00b7 about 15 min", why: "Every pair of cards shares exactly one picture. Be the first to spot it!" },
+  { name: "Golf", info: "2\u20136 players \u00b7 about 30 min", why: "Skyjo's ancestor! Played with a regular deck of cards. Look up the rules and play tonight for free." },
+];
+
 const PATTERNS = [
   { name: "Christmas Tree Ornament", by: "Larysa Shakhrai", level: "Beginner", note: "A quick little tree using only chain, slip stitch and single crochet. It's free on Ravelry.", url: "https://ravelry.com/patterns/library/christmas-tree-ornament-71" },
   { name: "Christmas Gift Ornament", by: "Cilla Richards", level: "Easy", note: "A tiny 2-inch present ornament, great for using up yarn scraps. A free version is available.", url: "https://www.ravelry.com/patterns/library/christmas-gift-ornament-3" },
@@ -627,9 +707,11 @@ const store = {
 };
 
 /* ---------- Theme ---------- */
-const isDecember = today.getMonth() === 11;
+// Grinch season: Nov 15 through Jan 15. Beach theme the rest of the year.
+const M = today.getMonth(), D = today.getDate();
+const isGrinch = (M === 10 && D >= 15) || M === 11 || (M === 0 && D <= 15);
 const inFlorida = FLORIDA_MONTHS.includes(today.getMonth() + 1);
-if (isDecember) {
+if (isGrinch) {
   document.body.classList.add('grinch');
   $('tagline').textContent = "Even Grinches read the morning paper";
   $('earLeft').textContent = "Grinch Season Edition";
@@ -644,6 +726,11 @@ if (isDecember) {
     f.style.animationDelay = (-Math.random() * 20) + 's';
     snow.appendChild(f);
   }
+}
+else {
+  document.body.classList.add('beachy');
+  $('tagline').textContent = "Coastal news for a crafty snowbird";
+  $('earLeft').textContent = "🐚 Beach Edition";
 }
 $('dateText').textContent = NOW.toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
 $('editionText').textContent = inFlorida ? "New Smyrna Beach Edition" : "Old Orchard Beach Edition";
@@ -712,6 +799,20 @@ $('fact').textContent = pick(FACTS, dayIdx);
 })();
 
 /* ---------- Book of the week (with "Already read it" skip) ---------- */
+async function loadCover(b) {
+  const cacheKey = 'dailygale-cover-' + b.title;
+  let url = store.get(cacheKey);
+  if (!url) {
+    try {
+      const r = await fetch(`https://openlibrary.org/search.json?title=${encodeURIComponent(b.title)}&author=${encodeURIComponent(b.author.split('&')[0].trim())}&limit=5&fields=cover_i`);
+      const j = await r.json();
+      const hit = (j.docs || []).find(d => d.cover_i);
+      if (hit) { url = `https://covers.openlibrary.org/b/id/${hit.cover_i}-M.jpg`; store.set(cacheKey, url); }
+    } catch (e) {}
+  }
+  const el = $('bookCover');
+  if (url && el) { const img = new Image(); img.alt = b.title + ' cover'; img.onload = () => { el.innerHTML = ''; el.appendChild(img); el.classList.add('has-img'); }; img.src = url; }
+}
 function renderBook() {
   const key = 'dailygale-books-skipped';
   const skipped = store.get(key) || [];
@@ -723,9 +824,18 @@ function renderBook() {
     $('bookReset').addEventListener('click', () => { store.set(key, []); renderBook(); });
     return;
   }
-  $('book').innerHTML = `<h3 style="border:none;margin:0">${esc(b.title)}</h3><p class="muted" style="margin:0">by ${esc(b.author)}</p>
-    <p style="margin:8px 0">${esc(b.why)}</p>
+  const q = encodeURIComponent(b.title + ' ' + b.author.split('&')[0].trim());
+  $('book').innerHTML = `<div class="book-row">
+      <div class="book-cover" id="bookCover"><span>${esc(b.title)}</span></div>
+      <div><h3 style="border:none;margin:0;padding:0">${esc(b.title)}</h3><p class="muted" style="margin:0">by ${esc(b.author)}</p></div>
+    </div>
+    <p style="margin:10px 0">${esc(b.why)}</p>
+    <div class="buy-row">
+      <a class="buy-btn" href="https://www.amazon.com/s?k=${q}&i=stripbooks" target="_blank" rel="noopener">🛒 Amazon</a>
+      <a class="buy-btn" href="https://www.thriftbooks.com/browse/?b.search=${q}" target="_blank" rel="noopener">📚 ThriftBooks</a>
+    </div>
     <button class="skip-btn" id="bookSkip" type="button">📖 Already read it, show me another</button>`;
+  loadCover(b);
   $('bookSkip').addEventListener('click', () => { skipped.push(b.title); store.set(key, skipped); renderBook(); });
 }
 
@@ -738,6 +848,7 @@ const FEEDS = {
   flLocal:    { title: "New Smyrna Beach",  url: gnews('"New Smyrna Beach" OR "Volusia County" when:7d') },
   maine:      { title: "Around Maine",      url: gnews('Maine when:2d') },
   florida:    { title: "Around Florida",    url: gnews('Florida when:2d') },
+  denver:     { title: "Denver",            url: gnews('Denver when:2d') },
   national:   { title: "National",          url: 'https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en' },
 };
 const loadJSON = async path => { try { const r = await fetch(path + '?t=' + Date.now()); if (r.ok) return await r.json(); } catch (e) {} return null; };
@@ -777,6 +888,67 @@ renderNews('localB', 'localB-h', locB, 4);
 renderNews('regionA', 'regionA-h', regA, 4);
 renderNews('regionB', 'regionB-h', regB, 4);
 renderNews('national', null, 'national', 6);
+renderNews('denverNews', null, 'denver', 4);
+
+/* ---------- Denver weather ---------- */
+(async function denverWeather() {
+  try {
+    const u = 'https://api.open-meteo.com/v1/forecast?latitude=39.7392&longitude=-104.9903&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min&temperature_unit=fahrenheit&timezone=America%2FDenver&forecast_days=6';
+    const j = await (await fetch(u)).json();
+    const w = WX[j.current.weather_code] || ['🌡️', ''];
+    $('denverWx').innerHTML = `<span class="btemp">${w[0]} ${Math.round(j.current.temperature_2m)}°</span> ${w[1]} · High ${Math.round(j.daily.temperature_2m_max[0])}° · Low ${Math.round(j.daily.temperature_2m_min[0])}°`;
+    $('denverFc').innerHTML = j.daily.time.slice(1, 6).map((t, i) => {
+      const d = new Date(t + 'T12:00:00'); const e = WX[j.daily.weather_code[i + 1]] || ['🌡️', ''];
+      return `<div><b>${d.toLocaleDateString('en-US', { weekday: 'short' })}</b><span class="e">${e[0]}</span>${Math.round(j.daily.temperature_2m_max[i + 1])}° / ${Math.round(j.daily.temperature_2m_min[i + 1])}°</div>`;
+    }).join('');
+  } catch (e) { $('denverWx').textContent = 'Denver weather is napping. Try again later.'; }
+})();
+
+/* ---------- Ringo Photo of the Day ---------- */
+(async function ringo() {
+  const el = $('ringo');
+  const cacheKey = 'dailygale-ringo-list';
+  let cached = store.get(cacheKey);
+  let files = cached && cached.day === isoDay(today) ? cached.files : null;
+  if (!files) {
+    try {
+      const r = await fetch(`https://api.github.com/repos/${RINGO_REPO}/contents/${RINGO_FOLDER}`);
+      const j = await r.json();
+      files = (Array.isArray(j) ? j : []).filter(f => f.type === 'file' && /\.(jpe?g|png|gif|webp)$/i.test(f.name))
+        .sort((a, b) => a.name.localeCompare(b.name)).map(f => ({ name: f.name, url: f.download_url }));
+      if (files.length) store.set(cacheKey, { day: isoDay(today), files });
+    } catch (e) { files = cached ? cached.files : []; }
+  }
+  if (!files || !files.length) { el.innerHTML = '<p class="placeholder">Ringo is getting his photo taken. Check back soon! 🐾</p>'; return; }
+  const f = pick(files, dayIdx);
+  const base = f.name.replace(/\.[^.]+$/, '');
+  const caption = /^(img|dsc|pxl|photo|image)[_-]?\d/i.test(base) || /^\d+$/.test(base) ? '' : base.replace(/[-_]+/g, ' ').replace(/^./, c => c.toUpperCase());
+  el.innerHTML = `<div class="ringo-frame"><img src="${esc(f.url)}" alt="Ringo" loading="lazy"></div>${caption ? `<p class="ringo-cap">${esc(caption)}</p>` : ''}`;
+})();
+
+/* ---------- Game of the Week (with "Already have it" skip) ---------- */
+function renderGame() {
+  const key = 'dailygale-games-skipped';
+  const skipped = store.get(key) || [];
+  let g = null;
+  for (let k = 0; k < GAMES.length; k++) { const c = pick(GAMES, weekIdx + k); if (!skipped.includes(c.name)) { g = c; break; } }
+  if (!g) {
+    $('game').innerHTML = `<p class="placeholder">You've got them all! Ask Jenna for more. 🎲</p><button class="skip-btn" id="gameReset" type="button">Start the list over</button>`;
+    $('gameReset').addEventListener('click', () => { store.set(key, []); renderGame(); });
+    return;
+  }
+  const q = encodeURIComponent(g.name + ' game');
+  $('game').innerHTML = `<h3 style="border:none;margin:0;padding:0;font-size:24px">🎲 ${esc(g.name)}</h3>
+    <p class="muted" style="margin:2px 0 8px">${esc(g.info)}</p>
+    <p style="margin:0 0 10px">${esc(g.why)}</p>
+    <div class="buy-row">
+      <a class="buy-btn" href="https://www.youtube.com/results?search_query=${encodeURIComponent('how to play ' + g.name)}" target="_blank" rel="noopener">▶ How to play</a>
+      <a class="buy-btn" href="https://www.amazon.com/s?k=${q}" target="_blank" rel="noopener">🛒 Amazon</a>
+    </div>
+    <button class="skip-btn" id="gameSkip" type="button">Already have it, show me another</button>`;
+  $('gameSkip').addEventListener('click', () => { skipped.push(g.name); store.set(key, skipped); renderGame(); });
+}
+renderGame();
 
 /* ---------- Beach: weather, sun, tides, week ahead ---------- */
 const BEACHES = [
