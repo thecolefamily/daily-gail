@@ -32,21 +32,24 @@ body.beachy{
 body.beachy{background-color:#efdcb4; background-image:radial-gradient(rgba(140,100,40,.10) 1px, transparent 1.3px), radial-gradient(rgba(255,255,255,.5) 1px, transparent 1.3px); background-size:7px 7px, 11px 11px}
 /* ---------- Shoreline background (beach theme) ---------- */
 .shore{position:fixed; inset:0; z-index:0; pointer-events:none; overflow:hidden}
-.shore .sea{position:absolute; top:0; bottom:0; left:0; width:26vw; background:linear-gradient(90deg,#155f7a 0%,#1f86a0 55%,#49b3c2 100%)}
-.shore .wetsand,.shore .swash,.shore .foam{position:absolute; top:-240px; bottom:-240px; left:calc(26vw - 100px); width:220px; background-repeat:repeat-y; background-size:220px 240px}
-.shore .wetsand{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='240' viewBox='0 0 160 240' preserveAspectRatio='none'%3E%3Cpath d='M0 0 H90 Q120 30 92 60 T94 120 T90 180 T92 240 H0 Z' fill='%23e3c995'/%3E%3C/svg%3E"); animation:wash 9s ease-in-out infinite alternate, drift 40s linear infinite}
-.shore .swash.s1{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='240' viewBox='0 0 160 240' preserveAspectRatio='none'%3E%3Cpath d='M0 0 H90 Q120 30 92 60 T94 120 T90 180 T92 240 H0 Z' fill='%2387cfd8'/%3E%3C/svg%3E"); animation:wash 9s ease-in-out -2s infinite alternate, drift 40s linear infinite}
-.shore .swash.s2{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='240' viewBox='0 0 160 240' preserveAspectRatio='none'%3E%3Cpath d='M0 0 H90 Q120 30 92 60 T94 120 T90 180 T92 240 H0 Z' fill='%23b4e3e6'/%3E%3C/svg%3E"); animation:wash 9s ease-in-out -4s infinite alternate, drift 55s linear infinite reverse}
-.shore .foam{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='240' viewBox='0 0 160 240' preserveAspectRatio='none'%3E%3Cpath d='M90 0 Q120 30 92 60 T94 120 T90 180 T92 240' fill='none' stroke='white' stroke-width='5' stroke-linecap='round' opacity='.9'/%3E%3Cpath d='M80 10 Q104 36 82 64 T84 124 T80 184 T84 236' fill='none' stroke='white' stroke-width='2' stroke-dasharray='6 10' opacity='.7'/%3E%3C/svg%3E"); animation:wash 9s ease-in-out -3s infinite alternate, drift 40s linear infinite}
-@keyframes wash{from{transform:translateX(-46px)} to{transform:translateX(34px)}}
-@keyframes drift{from{background-position-y:0} to{background-position-y:240px}}
+.shore .sea{position:absolute; top:0; bottom:0; left:0; width:calc(26vw - 60px); z-index:2; background:linear-gradient(90deg,#155f7a 0,#1f7f99 calc(26vw - 270px),#2a8fa8 calc(26vw - 215px),#2a8fa8 100%)}
+.shore .wetsand,.shore .swash,.shore .foam{position:absolute; top:0; bottom:0; left:calc(26vw - 160px); width:320px; background-repeat:repeat-y; background-size:320px 600px; will-change:transform}
+.shore .wetsand{z-index:1; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='600' viewBox='0 0 320 600' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1'%3E%3Cstop offset='0' stop-color='%23d9bd86'/%3E%3Cstop offset='1' stop-color='%23e2c792'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 0 L222.0 0.0 C221.3 23.3 210.0 36.7 212.0 60.0 C214.0 83.3 233.3 115.0 234.0 140.0 C234.7 165.0 216.5 185.0 216.0 210.0 C215.5 235.0 232.0 265.0 231.0 290.0 C230.0 315.0 210.2 336.7 210.0 360.0 C209.8 383.3 229.0 403.3 230.0 430.0 C231.0 456.7 217.3 491.7 216.0 520.0 C214.7 548.3 222.7 576.7 222.0 600.0  L0 600 Z' fill='url%28%23g%29'/%3E%3C/svg%3E"); animation:wash 10s ease-in-out -1.6s infinite alternate, drift 70s linear infinite}
+.shore .swash.s1{z-index:3; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='600' viewBox='0 0 320 600' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1'%3E%3Cstop offset='0' stop-color='%232a8fa8'/%3E%3Cstop offset='.45' stop-color='%232a8fa8'/%3E%3Cstop offset='.8' stop-color='%235bbccb'/%3E%3Cstop offset='1' stop-color='%2398dade'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 0 L200.0 0.0 C201.3 25.0 215.3 50.0 214.0 75.0 C212.7 100.0 192.7 124.2 192.0 150.0 C191.3 175.8 209.3 205.0 210.0 230.0 C210.7 255.0 195.7 275.0 196.0 300.0 C196.3 325.0 213.0 355.0 212.0 380.0 C211.0 405.0 191.0 425.8 190.0 450.0 C189.0 474.2 204.3 500.0 206.0 525.0 C207.7 550.0 198.7 575.0 200.0 600.0  L0 600 Z' fill='url%28%23g%29'/%3E%3C/svg%3E"); animation:wash 10s ease-in-out infinite alternate, drift 60s linear infinite}
+.shore .swash.s2{z-index:4; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='600' viewBox='0 0 320 600' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1'%3E%3Cstop offset='0' stop-color='%23bfeaea' stop-opacity='0'/%3E%3Cstop offset='.6' stop-color='%23bfeaea' stop-opacity='0'/%3E%3Cstop offset='.92' stop-color='%23c9eeee' stop-opacity='.55'/%3E%3Cstop offset='1' stop-color='%23e6f7f5' stop-opacity='.75'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 0 L212.0 0.0 C211.3 23.3 200.0 36.7 202.0 60.0 C204.0 83.3 223.3 115.0 224.0 140.0 C224.7 165.0 206.5 185.0 206.0 210.0 C205.5 235.0 222.0 265.0 221.0 290.0 C220.0 315.0 200.2 336.7 200.0 360.0 C199.8 383.3 219.0 403.3 220.0 430.0 C221.0 456.7 207.3 491.7 206.0 520.0 C204.7 548.3 212.7 576.7 212.0 600.0  L0 600 Z' fill='url%28%23g%29'/%3E%3C/svg%3E"); animation:wash2 12s ease-in-out -4s infinite alternate, drift 85s linear infinite reverse}
+.shore .foam{z-index:5; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='600' viewBox='0 0 320 600' preserveAspectRatio='none'%3E%3Cdefs%3E%3Cfilter id='b' x='-20%25' y='-5%25' width='140%25' height='110%25'%3E%3CfeGaussianBlur stdDeviation='2.5'/%3E%3C/filter%3E%3C/defs%3E%3Cpath d='M200 0 L200.0 0.0 C201.3 25.0 215.3 50.0 214.0 75.0 C212.7 100.0 192.7 124.2 192.0 150.0 C191.3 175.8 209.3 205.0 210.0 230.0 C210.7 255.0 195.7 275.0 196.0 300.0 C196.3 325.0 213.0 355.0 212.0 380.0 C211.0 405.0 191.0 425.8 190.0 450.0 C189.0 474.2 204.3 500.0 206.0 525.0 C207.7 550.0 198.7 575.0 200.0 600.0 ' fill='none' stroke='white' stroke-width='9' stroke-linecap='round' opacity='.35' filter='url%28%23b%29'/%3E%3Cpath d='M200 0 L200.0 0.0 C201.3 25.0 215.3 50.0 214.0 75.0 C212.7 100.0 192.7 124.2 192.0 150.0 C191.3 175.8 209.3 205.0 210.0 230.0 C210.7 255.0 195.7 275.0 196.0 300.0 C196.3 325.0 213.0 355.0 212.0 380.0 C211.0 405.0 191.0 425.8 190.0 450.0 C189.0 474.2 204.3 500.0 206.0 525.0 C207.7 550.0 198.7 575.0 200.0 600.0 ' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' opacity='.95'/%3E%3C/svg%3E"); animation:wash 10s ease-in-out infinite alternate, drift 60s linear infinite}
+.shell{z-index:6}
+@keyframes wash{from{transform:translateX(-42px)} to{transform:translateX(30px)}}
+@keyframes wash2{from{transform:translateX(-30px)} to{transform:translateX(38px)}}
+@keyframes drift{from{background-position-y:0} to{background-position-y:600px}}
 .shell{position:absolute; opacity:.85; filter:drop-shadow(1px 1px 1px rgba(120,90,50,.3))}
 .shell svg{width:100%; height:100%; display:block}
 body.beachy .paper{background:transparent; box-shadow:none; z-index:1}
-body.beachy section.card{background:rgba(255,253,248,.97)}
+body.beachy section.card{background:rgba(255,253,248,.86); -webkit-backdrop-filter:blur(3px); backdrop-filter:blur(3px)}
+body.beachy section.card.beach{background:linear-gradient(180deg, rgba(207,234,245,.88) 0, rgba(233,246,251,.88) 86px, rgba(159,211,226,.9) 86px, rgba(159,211,226,.9) 92px, rgba(251,244,226,.86) 92px, rgba(245,230,194,.86) 100%)}
 body.beachy .masthead{background:rgba(255,250,240,.9); border-radius:14px; padding:12px 18px 28px}
-body.beachy .dateline{background:rgba(255,250,240,.9); border-radius:6px}
-body.beachy .signoff{background:rgba(255,250,240,.9); border-radius:14px}
+body.beachy .dateline{background:rgba(255,250,240,.84); border-radius:6px}
+body.beachy .signoff{background:rgba(255,250,240,.84); border-radius:14px}
 body.beachy footer{background:rgba(255,250,240,.9); border-radius:8px; padding:6px; display:inline-block; margin-left:50%; transform:translateX(-50%)}
 .gull svg{animation:gullbob .5s ease-in-out infinite alternate !important}
 @keyframes gullbob{from{transform:translateY(0)} to{transform:translateY(-3px)}}
@@ -61,7 +64,7 @@ body.beachy .masthead h1{color:#16344b; text-shadow:3px 3px 0 rgba(22,122,139,.1
 body.beachy .masthead{border-bottom:none; padding-bottom:26px;
   background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='16' viewBox='0 0 120 16'%3E%3Cpath d='M0 8 Q15 0 30 8 T60 8 T90 8 T120 8' fill='none' stroke='%23167a8b' stroke-width='3'/%3E%3C/svg%3E") repeat-x bottom left}
 body.beachy section.card::before{border-top-color:var(--accent)}
-body.beachy .masthead{background-color:rgba(255,250,240,.92); border-radius:14px}
+body.beachy .masthead{background-color:rgba(255,250,240,.84); -webkit-backdrop-filter:blur(3px); backdrop-filter:blur(3px); border-radius:14px}
 body.beachy h2{color:#16344b}
 body.beachy .kicker{color:var(--accent2)}
 body.beachy .dateline{border-color:var(--accent)}
@@ -270,6 +273,40 @@ body.grinch .fj-big{font-weight:700}
 .present.open{opacity:0; transform:scale(.85); pointer-events:none}
 .confetti{position:absolute; top:40%; left:50%; font-size:22px; pointer-events:none; animation:pop 1.4s ease-out forwards}
 @keyframes pop{to{transform:translate(var(--dx), var(--dy)) rotate(var(--r)); opacity:0}}
+/* ---------- First-visit gift wrap ---------- */
+.wrap{position:fixed; inset:0; z-index:9999; overflow:hidden; font-family:var(--body-font)}
+.wrap-half{position:absolute; top:0; bottom:0; width:50.5%; transition:transform 1.1s cubic-bezier(.7,0,.3,1);
+  background-color:#b3172a;
+  background-image:
+    radial-gradient(circle at 25% 25%, rgba(255,255,255,.9) 0 3px, transparent 4px),
+    radial-gradient(circle at 75% 75%, rgba(255,214,102,.95) 0 3px, transparent 4px),
+    radial-gradient(circle at 75% 25%, rgba(255,255,255,.25) 0 10px, transparent 11px),
+    radial-gradient(circle at 25% 75%, rgba(255,255,255,.25) 0 10px, transparent 11px),
+    repeating-linear-gradient(45deg, rgba(0,0,0,.06) 0 6px, transparent 6px 24px);
+  background-size:72px 72px, 72px 72px, 72px 72px, 72px 72px, auto}
+.wrap-half.left{left:0} .wrap-half.right{right:0}
+.ribbon{position:absolute; background:linear-gradient(90deg,#d99a1e,#ffd86b 30%,#f2c14e 50%,#ffd86b 70%,#d99a1e); box-shadow:0 0 12px rgba(0,0,0,.25); transition:opacity .5s ease}
+.ribbon.v{top:0; bottom:0; left:50%; width:64px; margin-left:-32px}
+.ribbon.h{left:0; right:0; top:50%; height:64px; margin-top:-32px; background:linear-gradient(180deg,#d99a1e,#ffd86b 30%,#f2c14e 50%,#ffd86b 70%,#d99a1e)}
+.wrap-title{position:absolute; top:7vh; left:0; right:0; text-align:center; font-family:'Mountains of Christmas', var(--head-font); font-weight:700;
+  font-size:clamp(48px, 9vw, 96px); color:#fff; text-shadow:0 3px 0 #7a0f1c, 0 6px 18px rgba(0,0,0,.35); transition:opacity .4s ease}
+.wrap-center{position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); display:flex; flex-direction:column; align-items:center; transition:transform .8s ease, opacity .6s ease}
+.wrap-bow{width:min(340px, 70vw); margin-bottom:-38px; position:relative; z-index:2; filter:drop-shadow(0 6px 10px rgba(0,0,0,.3))}
+.wrap-bow svg{display:block; width:100%; height:auto}
+.gift-tag{position:relative; z-index:3; width:250px; padding:34px 22px 22px; border:none; cursor:pointer;
+  background:#fffaf0; border-radius:10px 10px 10px 10px; box-shadow:0 8px 20px rgba(0,0,0,.35);
+  clip-path:polygon(18% 0, 82% 0, 100% 16%, 100% 100%, 0 100%, 0 16%);
+  font-family:var(--hand-font); color:#7a0f1c; text-align:left; animation:tagswing 2.4s ease-in-out infinite; transform-origin:50% -10px}
+.tag-hole{position:absolute; top:10px; left:50%; width:14px; height:14px; margin-left:-7px; border-radius:50%; background:#b3172a; box-shadow:inset 0 0 0 3px #f2c14e}
+.tag-line{display:block; font-size:40px; line-height:1.25}
+.tag-line b{font-weight:600; color:#3f8a24}
+@keyframes tagswing{0%,100%{transform:rotate(-4deg)} 50%{transform:rotate(4deg)}}
+.wrap-hint{margin-top:16px; background:rgba(0,0,0,.35); color:#fff; padding:6px 16px; border-radius:20px; font-size:17px; animation:hintpulse 1.8s ease-in-out infinite}
+@keyframes hintpulse{0%,100%{opacity:.75} 50%{opacity:1}}
+.wrap.opening .wrap-half.left{transform:translateX(-102%)}
+.wrap.opening .wrap-half.right{transform:translateX(102%)}
+.wrap.opening .ribbon, .wrap.opening .wrap-title{opacity:0}
+.wrap.opening .wrap-center{transform:translate(-50%,-160%) scale(.6); opacity:0}
 .skip-btn{background:var(--paper2); border:1px solid var(--rule); border-radius:20px; padding:8px 14px; font-family:inherit; font-size:15px; color:var(--ink); cursor:pointer}
 
 /* ---------- Snow (December only) ---------- */
@@ -299,6 +336,30 @@ body.grinch .fj-big{font-weight:700}
 </style>
 </head>
 <body>
+<!-- FIRST-VISIT GIFT WRAP: shows once per device until the tag is tapped -->
+<div id="wrap" class="wrap" style="display:none">
+  <div class="wrap-half left"></div><div class="wrap-half right"></div>
+  <div class="ribbon v"></div><div class="ribbon h"></div>
+  <div class="wrap-title">Merry Christmas!</div>
+  <div class="wrap-center">
+    <div class="wrap-bow"><svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs><linearGradient id="bowg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#e2a92f"/></linearGradient></defs>
+        <path d="M150 95 C110 40 30 10 25 60 C20 110 100 115 150 100 Z" fill="url(#bowg)" stroke="#b8860b" stroke-width="3"/>
+        <path d="M150 95 C190 40 270 10 275 60 C280 110 200 115 150 100 Z" fill="url(#bowg)" stroke="#b8860b" stroke-width="3"/>
+        <path d="M60 60 C80 50 110 70 140 92" stroke="#c99520" stroke-width="3" fill="none" opacity=".6"/>
+        <path d="M240 60 C220 50 190 70 160 92" stroke="#c99520" stroke-width="3" fill="none" opacity=".6"/>
+        <path d="M140 104 L95 190 L118 178 L130 196 L150 108 Z" fill="url(#bowg)" stroke="#b8860b" stroke-width="3"/>
+        <path d="M160 104 L205 190 L182 178 L170 196 L150 108 Z" fill="url(#bowg)" stroke="#b8860b" stroke-width="3"/>
+        <ellipse cx="150" cy="98" rx="22" ry="18" fill="url(#bowg)" stroke="#b8860b" stroke-width="3"/>
+      </svg></div>
+    <button class="gift-tag" id="giftTag" type="button" aria-label="Open your present">
+      <span class="tag-hole"></span>
+      <span class="tag-line"><b>To:</b> Mom</span>
+      <span class="tag-line"><b>Love:</b> Jenna</span>
+    </button>
+    <div class="wrap-hint">Tap the tag to open</div>
+  </div>
+</div>
 <div class="paper">
   <div class="snow" id="snow"></div>
 
@@ -860,6 +921,20 @@ const store = {
   get(k){ try { return JSON.parse(localStorage.getItem(k)); } catch(e){ return null; } },
   set(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
 };
+
+/* ---------- First-visit gift wrap ---------- */
+(function giftWrap() {
+  const wrap = $('wrap');
+  const force = new URLSearchParams(location.search).has('wrap');   // add ?wrap to the address to see it again
+  if (!force && store.get('dailygale-unwrapped')) { wrap.remove(); return; }
+  wrap.style.display = '';
+  document.documentElement.style.overflow = 'hidden';
+  $('giftTag').addEventListener('click', () => {
+    store.set('dailygale-unwrapped', true);
+    wrap.classList.add('opening');
+    setTimeout(() => { wrap.remove(); document.documentElement.style.overflow = ''; }, 1200);
+  });
+})();
 
 /* ---------- Theme ---------- */
 // Grinch season: Nov 15 through Jan 15. Beach theme the rest of the year.
