@@ -17,7 +17,7 @@ jobs:
       - name: Fetch news and Patriots info
         run: |
           python3 - <<'PY'
-          import json, os, urllib.request, urllib.parse, datetime
+          import json, os, re, urllib.request, urllib.parse, datetime
           import xml.etree.ElementTree as ET
 
           UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
@@ -37,22 +37,63 @@ jobs:
               "flLocal":    [gnews('"New Smyrna Beach" when:7d'), gnews("New Smyrna Beach"), gnews("Volusia County Florida"), gnews("Daytona Beach")],
               "maine":      [gnews("Maine when:2d"), gnews("Maine news")],
               "florida":    [gnews("Florida when:2d"), gnews("Florida news")],
-              "denver":     [gnews("Denver when:2d"), gnews("Denver Colorado")],
+              "denver":     [gnews('Denver (snow OR ski OR mountains OR weather OR Broncos OR Nuggets OR Avalanche OR concert OR festival OR restaurant OR zoo OR "Red Rocks" OR "things to do") when:3d'),
+                             gnews("Denver Colorado when:3d"), gnews("Colorado")],
               "national":   ["https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en", gnews("US news")],
           }
           os.makedirs("data", exist_ok=True)
           now = datetime.datetime.utcnow().isoformat() + "Z"
 
+          # Skip politics and very local government stories
+          SKIP = re.compile(r"\b(" + "|".join([
+              "trump", "biden", "harris", "vance", "obama", "pelosi", "congress\\w*", "senate", "senators?", "house speaker",
+              "gop", "republicans?", "democrats?", "democratic", "elections?", "ballots?", "campaign\\w*", "white house",
+              "supreme court", "governor", "gov", "polis", "legislat\\w*", "lawmakers?", "impeach\\w*", "tariffs?", "partisan",
+              "politic\\w*", "administration", "pentagon", "immigration", "ice agents?", "deport\\w*", "shutdown",
+              "filibuster", "caucus", "maga", "voters?", "polls?", "mayor", "city council", "council\\w*", "commissioners?",
+              "zoning", "rezon\\w*", "ordinance", "school board", "mill levy", "bond measure", "referendum", "lawsuit",
+              "indict\\w*", "arraign\\w*", "rtd", "budget", "executive order", "secretary of", "cabinet", "nominee",
+              # schools
+              "high schools?", "middle schools?", "elementary", "school district", "superintendent", "varsity", "prep",
+              "jv", "class [a-d]", "students?", "teachers?", "graduat\\w*", "homecoming",
+              # police blotter / obituaries
+              "obituar\\w*", "charged with", "arrested", "arrest", "oui", "dui", "police log", "court", "sentenced",
+          ]) + r")\b", re.I)
+
+          # College stories are skipped when they're about sports (wins, games, scores)
+          COLLEGE = re.compile(r"\b(college|university|umaine|black bears|stetson|bethune|embry|daytona state|cu boulder|buffaloes|pioneers|du|msu denver|csu|ucf|gators|seminoles|ncaa)\b", re.I)
+          SPORTS = re.compile(r"\b(wins?|won|beats?|beat|defeats?|victory|score[sd]?|game|games|season|tournament|playoffs?|basketball|football|hockey|baseball|softball|soccer|volleyball|lacrosse|coach\\w*|roster|signs?|commit\\w*)\b", re.I)
+
+          # Duplicate detection: compare the important words in each headline, ignoring place names
+          STOP = set("""a an the of to in on for at by with from and or but is are was were be been as it its this that
+          after before over into out up down new says say said people old orchard beach smyrna maine
+          florida denver colorado volusia county saco biddeford daytona portland city town area local near amid could
+          will would may why how what who when where report reports""".split())
+          def words(t):
+              return {x for x in re.findall(r"[a-z0-9']+", t.lower()) if x not in STOP and len(x) > 2}
+          seen_titles = []
+          def is_dup(t):
+              a = words(t)
+              if not a:
+                  return False
+              for b in seen_titles:
+                  if b and len(a & b) / min(len(a), len(b)) >= 0.6 and len(a & b) >= 2:
+                      return True
+              return False
+
           def read_feed(url):
               root = ET.fromstring(get(url))
               items = []
-              for it in list(root.iter("item"))[:12]:
+              for it in list(root.iter("item"))[:40]:
                   title = (it.findtext("title") or "").strip()
                   src = (it.findtext("source") or "").strip()
                   if src and title.endswith(" - " + src):
                       title = title[: -(len(src) + 3)]
-                  if title:
-                      items.append({"title": title, "source": src, "link": it.findtext("link") or "#"})
+                  if not title or SKIP.search(title):
+                      continue
+                  if COLLEGE.search(title) and SPORTS.search(title):
+                      continue
+                  items.append({"title": title, "source": src, "link": it.findtext("link") or "#"})
               return items
 
           news = {"updated": now, "feeds": {}}
@@ -63,10 +104,18 @@ jobs:
                       items = read_feed(url)
                   except Exception as e:
                       print("news error", key, url, e)
+                  items = [i for i in items if not is_dup(i["title"])]
                   if items:
                       break
-              print("news", key, len(items), "stories")
-              news["feeds"][key] = items
+              unique = []
+              for it in items:
+                  if not is_dup(it["title"]):
+                      unique.append(it)
+                      seen_titles.append(words(it["title"]))
+                  if len(unique) >= 8:
+                      break
+              print("news", key, len(unique), "stories")
+              news["feeds"][key] = unique
           json.dump(news, open("data/news.json", "w"), indent=1)
 
           # ---------- Patriots ----------
