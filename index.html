@@ -1,1167 +1,910 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>The Daily Gail</title>
-<link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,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">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Tucker Times</title>
+<meta name="claude:search" content="A personal daily newspaper styled like a classic broadsheet front page, with a blackletter masthead, columns of hometown, regional, Boston sports, hockey, national and world headlines, a fact of the day, an American history column, a countdown to Jenna’s next visit, the distance to Jenna, a daily weather face-off, a Denver news, history and weather update, family birthdays, a boating forecast for the day and week, a dog photo of the day, a video of the day, a book of the week, Bruins standings, Boston sports history, a dad joke, tide times, a weekend cribbage discard puzzle, and a daily cribbage hand-counting puzzle with a tip of the day. Resembles a printed morning paper with a games page.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Daily Gail">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Tucker Times">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Mountains+of+Christmas:wght@700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@700&family=Playfair+Display:wght@700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <style>
-/* =========================================================
-   THEMES — coastal is the everyday look; "grinch" is December
-   ========================================================= */
-:root{
-  --paper:#fbf7ee; --paper2:#f3ecdc; --ink:#1f2a36; --muted:#5d6672;
-  --accent:#1f5f8b; --accent2:#e07a5f; --rule:#c9bfa8; --card:#fffdf7;
-  --head-font:'Abril Fatface', Georgia, serif;
-  --body-font:'Lora', Georgia, serif;
-  --hand-font:'Caveat', cursive;
-  --w-correct:#4a8f5c; --w-present:#d9a93b; --w-absent:#8b8f96;
-}
-body.beachy{
-  --paper:#fffaf0; --paper2:#f1e2c0; --ink:#16344b; --muted:#5b6b78;
-  --accent:#167a8b; --accent2:#e2734d; --rule:#e2cfa3; --card:#fffdf8;
-  --w-correct:#2a9d8f; --w-present:#e9b44c; --w-absent:#9aa5ad;
-}
-body.beachy{background-color:#efdcb4; background-image:radial-gradient(rgba(140,100,40,.10) 1px, transparent 1.3px), radial-gradient(rgba(255,255,255,.5) 1px, transparent 1.3px); background-size:7px 7px, 11px 11px}
-body.beachy .masthead h1{color:#16344b; text-shadow:3px 3px 0 rgba(22,122,139,.18)}
-body.beachy .masthead{border-bottom:none; padding-bottom:26px;
-  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='16' viewBox='0 0 120 16'%3E%3Cpath d='M0 8 Q15 0 30 8 T60 8 T90 8 T120 8' fill='none' stroke='%23167a8b' stroke-width='3'/%3E%3C/svg%3E") repeat-x bottom left}
-body.beachy section.card::before{border-top-color:var(--accent)}
-body.beachy h2{color:#16344b}
-body.beachy .kicker{color:var(--accent2)}
-body.beachy .dateline{border-color:var(--accent)}
-body.beachy .big-btn{background:var(--accent)}
-body.grinch{
-  --paper:#f4f8ec; --paper2:#e4efd3; --ink:#1d2b14; --muted:#51613f;
-  --accent:#3f8a24; --accent2:#c8202f; --rule:#a9c08a; --card:#fbfdf6;
-  --head-font:'Mountains of Christmas', 'Abril Fatface', Georgia, serif;
-  --w-correct:#3f8a24; --w-present:#c8202f; --w-absent:#7d8577;
-}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{
-  margin:0; background:var(--paper2); color:var(--ink);
-  font-family:var(--body-font); font-size:19px; line-height:1.55;
-  background-image:radial-gradient(rgba(0,0,0,.025) 1px, transparent 1px);
-  background-size:4px 4px;
-}
-a{color:var(--accent)}
-.paper{
-  max-width:1200px; margin:0 auto; background:var(--paper);
-  padding:28px 34px 60px; min-height:100vh;
-  box-shadow:0 0 40px rgba(0,0,0,.08);
-  position:relative; overflow:hidden;
-}
-
-/* ---------- Masthead ---------- */
-.masthead{text-align:center; border-bottom:4px double var(--ink); padding-bottom:12px; margin-bottom:6px; position:relative; z-index:1}
-.ears{display:flex; justify-content:space-between; font-size:14px; color:var(--muted); font-style:italic}
-.masthead h1{
-  font-family:var(--head-font); font-weight:400; margin:4px 0 0;
-  font-size:clamp(54px, 10vw, 96px); line-height:1; letter-spacing:1px;
-}
-body.grinch .masthead h1{color:var(--accent); font-weight:700; text-shadow:2px 2px 0 rgba(200,32,47,.25)}
-.tagline{font-family:var(--hand-font); font-size:28px; color:var(--accent2); margin-top:4px}
-.dateline{
-  display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px;
-  border-top:1px solid var(--ink); border-bottom:1px solid var(--ink);
-  padding:6px 4px; font-size:15px; text-transform:uppercase; letter-spacing:1.5px; margin-bottom:22px;
-}
-.banner{
-  text-align:center; font-family:var(--head-font); font-size:32px; padding:14px;
-  border:3px solid var(--accent2); background:var(--card); margin-bottom:22px; border-radius:6px;
-}
-body.grinch .banner{font-weight:700}
-
-/* ---------- Layout: newspaper tiles ---------- */
-.tiles{display:grid; grid-template-columns:1fr; gap:18px; position:relative; z-index:1}
-.stack{display:flex; flex-direction:column; gap:18px}
-.stack > .card{flex:1 1 auto}
-@media (min-width:760px){
-  .tiles{grid-template-columns:repeat(12, minmax(0,1fr))}
-  .s4{grid-column:span 4} .s5{grid-column:span 5} .s6{grid-column:span 6}
-  .s7{grid-column:span 7} .s8{grid-column:span 8} .s12{grid-column:span 12}
-}
-section.card{
-  background:var(--card); border:1px solid var(--rule); border-radius:4px;
-  padding:16px 18px; position:relative; min-width:0;
-}
-section.card::before{content:''; position:absolute; left:18px; right:18px; top:0; border-top:3px solid var(--ink); opacity:.85}
-.kicker{
-  font-size:12px; letter-spacing:2.5px; text-transform:uppercase; color:var(--accent2);
-  font-weight:700; margin:4px 0 2px;
-}
-h2{font-family:var(--head-font); font-weight:400; font-size:29px; line-height:1.1; margin:0 0 10px}
-body.grinch h2{font-weight:700; color:var(--accent)}
-h3{font-size:18px; margin:12px 0 4px; border-bottom:1px solid var(--rule); padding-bottom:3px}
-.muted{color:var(--muted); font-size:16px}
-.big-btn{
-  display:inline-block; background:var(--accent); color:#fff; text-decoration:none;
-  padding:11px 20px; border-radius:30px; font-weight:700; font-size:17px; margin-top:6px;
-}
-.placeholder{font-style:italic; color:var(--muted)}
-.fact{font-size:19px; line-height:1.5; margin:0}
-.fact::first-letter{font-family:var(--head-font); font-size:46px; float:left; line-height:.9; margin:4px 6px 0 0; color:var(--accent2)}
-
-/* ---------- News ---------- */
-.news-grid{display:grid; grid-template-columns:1fr; gap:4px 22px}
-@media (min-width:1000px){ .news-grid{grid-template-columns:1fr 1fr} .news-grid > div + div:nth-child(even){border-left:1px solid var(--rule); padding-left:22px} }
-.news-col ul{list-style:none; padding:0; margin:0}
-.news-col li{padding:7px 0; border-bottom:1px dotted var(--rule); font-size:17px; line-height:1.4}
-.news-col li:last-child{border-bottom:none}
-.news-col a{color:var(--ink); text-decoration:none; font-weight:600}
-.news-col .src{display:block; font-size:13px; color:var(--muted); font-weight:400}
-.national ul{columns:2 260px; column-gap:22px; column-rule:1px solid var(--rule)}
-.national li{break-inside:avoid}
-
-/* ---------- Wordle ---------- */
-.wordle{display:flex; flex-direction:column; align-items:center}
-.board{display:grid; grid-template-rows:repeat(6, 1fr); gap:7px; margin:6px 0 16px}
-.row{display:grid; grid-template-columns:repeat(5, 56px); gap:6px}
-.tile{
-  width:56px; height:56px; border:2px solid var(--rule); display:flex; align-items:center; justify-content:center;
-  font-size:32px; font-weight:700; text-transform:uppercase; background:#fff; border-radius:4px;
-}
-.tile.filled{border-color:var(--muted)}
-.tile.correct{background:var(--w-correct); border-color:var(--w-correct); color:#fff}
-.tile.present{background:var(--w-present); border-color:var(--w-present); color:#fff}
-.tile.absent{background:var(--w-absent); border-color:var(--w-absent); color:#fff}
-.keyboard{width:100%; max-width:640px}
-.krow{display:flex; justify-content:center; gap:5px; margin-bottom:6px}
-.key{
-  flex:1; max-width:48px; height:54px; border:none; border-radius:6px; background:#d8dbd2; color:#1b1b1b;
-  font-size:20px; font-weight:700; font-family:inherit; cursor:pointer; touch-action:manipulation;
-}
-.key.wide{max-width:72px; font-size:13px}
-.key.correct{background:var(--w-correct); color:#fff}
-.key.present{background:var(--w-present); color:#fff}
-.key.absent{background:var(--w-absent); color:#fff}
-.wmsg{min-height:30px; font-weight:700; font-size:20px; text-align:center; color:var(--accent)}
-
-/* ---------- Beach (compact) ---------- */
-section.card.beach{
-  background:linear-gradient(180deg, #cfeaf5 0, #e9f6fb 86px, #9fd3e2 86px, #9fd3e2 92px, #fbf4e2 92px, #f5e6c2 100%);
-}
-.beach h2{color:#14394d; position:relative}
-.beach .kicker{color:#c4552f}
-.beach-sun{position:absolute; top:16px; right:20px; width:46px; height:46px; border-radius:50%; background:radial-gradient(#ffe8a3,#ffc94d); box-shadow:0 0 26px #ffd76a}
-.beach-cards{display:grid; grid-template-columns:1fr; gap:12px; margin-top:22px}
-.bcard{background:rgba(255,253,245,.9); border-radius:12px; padding:12px 14px; box-shadow:0 2px 8px rgba(0,0,0,.07)}
-.bhead{display:flex; justify-content:space-between; align-items:baseline; gap:8px}
-.bcard h3{border:none; margin:0; padding:0; font-family:var(--head-font); font-weight:400; font-size:22px}
-body.grinch .bcard h3{font-weight:700}
-.btemp{font-size:30px; font-weight:700; white-space:nowrap}
-.bline{font-size:15px; color:var(--muted); margin:2px 0}
-.chips{display:flex; flex-wrap:wrap; gap:5px; margin:6px 0}
-.chip{font-size:14px; background:#e3f2f7; border-radius:14px; padding:2px 9px; white-space:nowrap}
-.chip.next{background:#14394d; color:#fff}
-.fc{display:grid; grid-template-columns:repeat(5,1fr); gap:4px; border-top:1px dashed #d8c79e; padding-top:6px; margin-top:6px; text-align:center}
-.fc div{font-size:13px; line-height:1.25}
-.fc b{display:block; font-size:13px}
-.fc .e{font-size:20px; display:block}
-
-/* ---------- Lists / misc ---------- */
-.bday-list, .count-list{list-style:none; padding:0; margin:0}
-.bday-list li, .count-list li{display:flex; justify-content:space-between; padding:9px 0; border-bottom:1px dotted var(--rule); gap:10px}
-.bday-list li:last-child, .count-list li:last-child{border-bottom:none}
-.pill{background:var(--paper2); border-radius:20px; padding:2px 12px; font-size:15px; white-space:nowrap; align-self:center; height:fit-content}
-.big-num{font-family:var(--head-font); font-size:64px; line-height:1; color:var(--accent2)}
-body.grinch .big-num{font-weight:700}
-.pats-score{font-size:20px; font-weight:700}
-.note{font-family:var(--hand-font); font-size:30px; line-height:1.3}
-footer{text-align:center; margin-top:40px; font-size:14px; color:var(--muted); font-style:italic}
-
-/* ---------- Video thumbnail ---------- */
-.vthumb{position:relative; cursor:pointer; border-radius:8px; overflow:hidden; background:#000; aspect-ratio:16/9}
-.vthumb img{width:100%; height:100%; object-fit:cover; display:block}
-.vplay{position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:84px; height:84px; border-radius:50%;
-  background:rgba(200,32,47,.92); color:#fff; font-size:38px; display:flex; align-items:center; justify-content:center; padding-left:6px;
-  box-shadow:0 4px 18px rgba(0,0,0,.35)}
-
-/* ---------- Next birthday ---------- */
-.nb-name{font-family:var(--head-font); font-size:34px; line-height:1.15; margin:4px 0}
-body.grinch .nb-name{font-weight:700}
-
-/* ---------- Calendar ---------- */
-.cal-head{display:flex; align-items:center; justify-content:space-between; margin:4px 0 12px}
-.cal-nav{width:54px; height:54px; border-radius:50%; border:2px solid var(--rule); background:var(--paper); font-size:32px; line-height:1; color:var(--ink); cursor:pointer}
-.cal-grid{display:grid; grid-template-columns:repeat(7, 1fr); gap:5px}
-.cal-dow{text-align:center; font-size:13px; letter-spacing:1.5px; text-transform:uppercase; color:var(--muted); font-weight:700; padding-bottom:4px}
-.cal-day{min-height:86px; border:1px solid var(--rule); border-radius:6px; padding:4px 5px; background:var(--paper); cursor:pointer; overflow:hidden; text-align:left; font-family:inherit; color:var(--ink)}
-.cal-day.empty{background:transparent; border:none; cursor:default}
-.cal-day .num{font-weight:700; font-size:17px}
-.cal-day.today{border:3px solid var(--accent2)}
-.cal-day.sel{background:var(--paper2)}
-.cal-ev{display:block; font-size:12px; line-height:1.25; margin-top:2px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
-.cal-detail{margin-top:14px; min-height:30px}
-.cal-detail li{padding:4px 0}
-.cal-today{background:none; border:none; color:var(--accent); font-family:inherit; font-size:16px; text-decoration:underline; cursor:pointer}
-@media (max-width:620px){ .cal-ev{display:none} .cal-day{min-height:52px} .cal-day.has::after{content:'•'; color:var(--accent2); font-size:22px; display:block; line-height:.6} }
-
-.book-row{display:flex; gap:14px; align-items:center}
-.book-cover{flex:0 0 96px; height:144px; border-radius:4px; background:linear-gradient(135deg,var(--accent),var(--accent2)); color:#fff; display:flex; align-items:center; justify-content:center; text-align:center; padding:8px; font-size:13px; font-weight:700; box-shadow:2px 3px 8px rgba(0,0,0,.25); overflow:hidden}
-.book-cover.has-img{background:none; padding:0}
-.book-cover img{width:100%; height:100%; object-fit:cover; display:block}
-.buy-row{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px}
-.buy-btn{background:var(--accent); color:#fff; text-decoration:none; border-radius:20px; padding:8px 14px; font-weight:700; font-size:15px}
-.ringo-frame{border-radius:6px; overflow:hidden; background:var(--paper2); aspect-ratio:4/5; box-shadow:2px 3px 10px rgba(0,0,0,.15); border:6px solid #fff}
-.ringo-frame img{width:100%; height:100%; object-fit:cover; display:block}
-.ringo-cap{font-family:var(--hand-font); font-size:26px; text-align:center; margin:8px 0 0}
-.jenna-btn{display:block; text-align:center; margin-top:12px; background:var(--accent2)}
-.skip-btn{background:var(--paper2); border:1px solid var(--rule); border-radius:20px; padding:8px 14px; font-family:inherit; font-size:15px; color:var(--ink); cursor:pointer}
-
-/* ---------- Snow (December only) ---------- */
-.snow{position:absolute; inset:0; pointer-events:none; z-index:0; overflow:hidden}
-.flake{position:absolute; top:-20px; color:#fff; text-shadow:0 0 3px rgba(0,0,0,.25); animation:fall linear infinite; opacity:.9}
-@keyframes fall{to{transform:translateY(110vh)}}
-@media (prefers-reduced-motion:reduce){ .flake{display:none} }
-
-@media (max-width:520px){
-  .paper{padding:18px 14px 40px}
-  .row{grid-template-columns:repeat(5, 52px)} .tile{width:52px; height:52px; font-size:26px}
-}
+/* VOICE: a proud small-town morning paper, warm and a little wry, made for one reader.
+   IDEA: the front page of a real broadsheet: masthead, ears, rules, columns, boxed features, a games page.
+   PICTURE: the masthead and ruled column grid; the cribbage hand is the one thing you touch.
+   COLOUR and TYPE: newsprint grey-white, true black ink, Red Sox red as the single accent; Grenze Gotisch blackletter masthead, Playfair heads, Source Serif text.
+   LAYOUT: masthead, dateline, lead + sidebar, Home Ports, Sports, Nation & World, Games; one column on phones. */
+:root{color-scheme:light dark;--bg:light-dark(#f3f2ee,#17160f);--ink:light-dark(#141414,#ebe7dc);--soft:light-dark(#4a4844,#b3aea2);--rule:light-dark(#141414,#ebe7dc);--hair:light-dark(#c9c6bd,#3c3a32);--red:light-dark(#b3202f,#ff6b6b);--box:light-dark(#e8e6df,#212017);--card:light-dark(#fff,#2a2920)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Serif 4",Georgia,serif;overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--hair);text-underline-offset:3px}a:hover{text-decoration-color:var(--red)}
+.paper{max-width:1240px;margin:0 auto;padding:0 max(3vw,14px) 48px}
+h2,h3,h4{font-family:"Playfair Display",Georgia,serif;margin:0;line-height:1.1;text-wrap:balance}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <div class="paper">
-  <div class="snow" id="snow"></div>
 
-  <header class="masthead">
-    <div class="ears"><span id="earLeft">Est. 2026</span><span id="earRight">Price: one hug</span></div>
-    <h1>The Daily Gail</h1>
-    <div class="tagline" id="tagline">All the news that's fit to crochet</div>
-  </header>
-  <div class="dateline"><span id="dateText"></span><span id="editionText"></span></div>
-
-  <div id="bdayBanner"></div>
-
-  <!-- NOTE FROM JENNA (hidden until notes are added) -->
-  <section class="card" id="noteCard" style="display:none; margin-bottom:18px">
-    <div class="kicker">Letters to the Editor</div>
-    <h2>A Note from Jenna</h2>
-    <div class="note" id="noteText"></div>
-  </section>
-
-  <div class="tiles">
-    <!-- NEWS -->
-    <section class="card s8">
-      <div class="kicker">Front Page</div>
-      <h2>The News</h2>
-      <div class="news-grid">
-        <div class="news-col"><h3 id="localA-h"></h3><ul id="localA"><li class="muted">Loading…</li></ul></div>
-        <div class="news-col"><h3 id="localB-h"></h3><ul id="localB"><li class="muted">Loading…</li></ul></div>
-        <div class="news-col"><h3 id="regionA-h"></h3><ul id="regionA"><li class="muted">Loading…</li></ul></div>
-        <div class="news-col"><h3 id="regionB-h"></h3><ul id="regionB"><li class="muted">Loading…</li></ul></div>
-      </div>
-      <div class="news-col national"><h3>National</h3><ul id="national"><li class="muted">Loading…</li></ul></div>
-    </section>
-
-    <div class="stack s4">
-      <section class="card">
-        <div class="kicker">Did You Know?</div>
-        <h2>Fact of the Day</h2>
-        <p class="fact" id="fact"></p>
-      </section>
-      <section class="card">
-        <div class="kicker">Sports</div>
-        <h2>Patriots Corner</h2>
-        <div id="pats"><p class="muted">Loading…</p></div>
-      </section>
-    </div>
-
-    <!-- WORDLE -->
-    <section class="card s7">
-      <div class="kicker">Puzzle Page</div>
-      <h2>Gail's Wordle</h2>
-      <p class="muted" style="margin-top:-6px">Guess today's 5-letter word in 6 tries. Green = right spot, <span id="presentColorName">gold</span> = in the word, gray = not in it.</p>
-      <div class="wordle">
-        <div class="board" id="board"></div>
-        <div class="wmsg" id="wmsg"></div>
-        <div class="keyboard" id="keyboard"></div>
-      </div>
-    </section>
-
-    <!-- BEACH -->
-    <section class="card beach s5">
-      <div class="beach-sun"></div>
-      <div class="kicker">Beach Report</div>
-      <h2>Tides, Sun &amp; Sky</h2>
-      <div class="beach-cards" id="beachCards"></div>
-    </section>
-
-    <!-- JENNA'S CORNER: Ringo, Denver, Game -->
-    <section class="card s4">
-      <div class="kicker">Ringo Report</div>
-      <h2>Ringo Photo of the Day</h2>
-      <div id="ringo"><p class="muted">Fetching Ringo… 🐾</p></div>
-    </section>
-    <div class="stack s4">
-      <section class="card">
-        <div class="kicker">Jenna's Neck of the Woods</div>
-        <h2>Denver News</h2>
-        <div class="news-col"><ul id="denverNews"><li class="muted">Loading…</li></ul></div>
-      </section>
-      <section class="card">
-        <div class="kicker">Jenna's Neck of the Woods</div>
-        <h2>Denver Weather</h2>
-        <div id="denverWx" class="bline">Checking the sky…</div>
-        <div class="fc" id="denverFc"></div>
-      </section>
-    </div>
-    <section class="card s4">
-      <div class="kicker">Game Table</div>
-      <h2>Game of the Week</h2>
-      <div id="game"></div>
-    </section>
-
-    <!-- CRAFT ROW -->
-    <section class="card s4">
-      <div class="kicker">Craft Corner</div>
-      <h2>Tip of the Day</h2>
-      <p id="craftTip" style="margin:0"></p>
-    </section>
-    <section class="card s4">
-      <div class="kicker">Craft Corner</div>
-      <h2>Today's Inspiration</h2>
-      <p id="craftIdea" style="margin:0"></p>
-    </section>
-    <section class="card s4">
-      <div class="kicker">Game Table</div>
-      <h2>Mahjong Tip</h2>
-      <p id="mahjong" style="margin:0"></p>
-    </section>
-
-    <!-- VIDEO -->
-    <section class="card s7">
-      <div class="kicker">Watch &amp; Make</div>
-      <h2>Video of the Day</h2>
-      <div id="video"></div>
-    </section>
-    <div class="stack s5">
-      <section class="card">
-        <div class="kicker">Hook of the Week</div>
-        <h2>Crochet Pattern of the Week</h2>
-        <div id="pattern"></div>
-      </section>
-      <section class="card">
-        <div class="kicker">The Flip Side</div>
-        <h2>Thrift Flip Challenge</h2>
-        <div id="flip"></div>
-      </section>
-    </div>
-
-    <!-- CALENDAR -->
-    <section class="card s8">
-      <div class="kicker">Mark Your Calendar</div>
-      <div class="cal-head">
-        <button class="cal-nav" id="calPrev" type="button" aria-label="Previous month">‹</button>
-        <h2 id="calTitle" style="margin:0"></h2>
-        <button class="cal-nav" id="calNext" type="button" aria-label="Next month">›</button>
-      </div>
-      <div class="cal-grid" id="calGrid"></div>
-      <div id="calDetail" class="cal-detail"></div>
-      <p style="text-align:center;margin:10px 0 0"><button class="cal-today" id="calToday" type="button">Back to this month</button></p>
-    </section>
-    <div class="stack s4">
-      <section class="card">
-        <div class="kicker">Society Pages</div>
-        <h2>Next Birthday</h2>
-        <div id="bdays"></div>
-      </section>
-      <section class="card">
-        <div class="kicker">Book Nook</div>
-        <h2>Book of the Week</h2>
-        <div id="book"></div>
-        <a class="buy-btn jenna-btn" href="https://www.goodreads.com/user/show/10040945-jenna" target="_blank" rel="noopener">📖 What's Jenna Reading?</a>
-      </section>
-    </div>
+<style>
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:16px;padding-top:22px}
+.ear{border:1px solid var(--rule);padding:8px 10px;font-size:13px;line-height:1.35;max-width:210px}
+.ear b{display:block;font-family:"Playfair Display",serif;font-size:15px}
+.ear.r{justify-self:end;text-align:right}
+.mast{font-family:"Grenze Gotisch","UnifrakturMaguntia",serif;font-size:clamp(46px,9vw,104px);line-height:1;margin:0;text-align:center;font-weight:700}
+.motto{text-align:center;font-style:italic;font-size:15px;margin:6px 0 10px;color:var(--soft)}
+.dateline{border-top:3px double var(--rule);border-bottom:1px solid var(--rule);display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;padding:7px 0;font-size:14px}
+.note{font-size:13px;color:var(--soft);text-align:center;margin:8px 0 0}
+@media(max-width:720px){.top{grid-template-columns:1fr}.ear{display:none}.dateline{justify-content:center;text-align:center}}
+</style>
+<header>
+  <div class="top">
+    <div class="ear"><b>Home Ports</b>New Smyrna Beach, Fla. &amp; Old Orchard Beach, Me.</div>
+    <h1 class="mast">The Tucker Times</h1>
+    <div class="ear r"><b>Today's Game</b>Count the cribbage hand on the back page.</div>
   </div>
+  <p class="motto">All the News That's Fit for Tucker</p>
+  <div class="dateline"><span id="vol">Vol. I · No. 1</span><strong id="today"></strong><span id="upd">Morning edition</span></div>
+  <p class="note" id="previewNote">Preview edition: stories marked "sample" show where live headlines will appear once the paper is hosted.</p>
+</header>
 
-  <footer>Printed with love by Jenna · The Daily Gail</footer>
+<style>
+.week{margin-top:16px;border:1px solid var(--rule);background:var(--box)}
+.week h2{font-size:20px;padding:8px 14px;border-bottom:1px solid var(--rule);display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.week h2 small{font:italic 400 13px "Source Serif 4",serif;color:var(--soft)}
+.teams{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.tm{padding:10px 14px 12px;border-left:1px solid var(--hair)}.tm:first-child{border-left:0}
+.tm h3{font-size:18px;margin-bottom:6px}
+.last{font-size:14.5px;margin:0 0 6px;padding-bottom:6px;border-bottom:1px dotted var(--hair)}
+.wl{font-weight:700;color:var(--red)}.wl.w{color:inherit}
+.gm{font-size:14px;line-height:1.35;padding:3px 0}
+.gm b{font-weight:600;white-space:nowrap}
+.gm span{color:var(--soft);font-size:13px}
+@media(max-width:900px){.teams{grid-template-columns:repeat(2,minmax(0,1fr))}.tm:nth-child(3){border-left:0}.tm:nth-child(n+3){border-top:1px solid var(--hair)}}
+@media(max-width:520px){.teams{grid-template-columns:1fr}.tm,.tm:nth-child(n){border-left:0}.tm+.tm{border-top:1px solid var(--hair)}}
+</style>
+<section class="week"><h2>This Week in Boston Sports<small>Times Eastern</small></h2><div class="teams" id="teams"></div><div class="wk2"><div id="stand"></div><div id="bsh"></div></div></section>
+
+<style>
+.front{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);margin-top:18px;border-bottom:1px solid var(--rule);padding-bottom:22px}
+.front>*:first-child{padding-right:22px;border-right:1px solid var(--hair)}.front>*:last-child{padding-left:22px}
+.kicker{font-size:13px;color:var(--red);font-weight:600;margin:0 0 6px}
+.lead h2{font-size:clamp(32px,4.4vw,50px);font-weight:900;line-height:1.05}
+.lead h2 a{text-decoration:none}
+.lead .dek{font-size:19px;font-style:italic;margin:12px 0 10px;color:var(--soft)}
+.by{font-size:13px;color:var(--soft);margin:8px 0 14px}
+.also{border-top:1px solid var(--rule);padding-top:10px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.also .story{border:0;margin:0;padding:0}
+.box{background:var(--box);border:1px solid var(--rule);padding:16px 18px;margin-bottom:18px}
+.box h3{font-size:22px;border-bottom:1px solid var(--rule);padding-bottom:6px;margin-bottom:10px}
+.fact{font-size:18px;line-height:1.45;margin:0}
+.fact::first-letter{font-family:"Playfair Display",serif;font-weight:900;font-size:52px;float:left;line-height:.9;padding:4px 8px 0 0;color:var(--red)}
+.bday{border:2px solid var(--red);padding:14px 16px;margin-bottom:18px}
+.bday h3{font-size:20px;color:var(--red);margin-bottom:8px}
+.bday .big{font-family:"Playfair Display",serif;font-weight:900;font-size:24px;line-height:1.15;margin:0 0 6px}
+.bday ul{list-style:none;margin:0;padding:0}
+.bday li{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-top:1px dotted var(--hair);font-size:15.5px}
+.bday li:first-child{border-top:0}.bday li b{white-space:nowrap;font-weight:600}
+.water{margin-top:18px;border-top:1px solid var(--rule);padding-top:12px}
+.water h3{font-size:20px;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.water h3 small{font:italic 400 13px "Source Serif 4",serif;color:var(--soft)}
+.verdict{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin:8px 0 4px}
+.verdict b{font-family:"Playfair Display",serif;font-weight:900;font-size:22px;line-height:1.15}
+.verdict span{font-size:15px;color:var(--soft)}
+.wx{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:10px 0 8px}
+.wx div{border-left:1px solid var(--hair);padding-left:10px}.wx div:first-child{border:0;padding:0}
+.wx b{display:block;font-family:"Playfair Display",serif;font-size:clamp(20px,2.4vw,26px);line-height:1.1;white-space:nowrap}
+.wx span{font-size:12.5px;color:var(--soft);line-height:1.35;display:block}
+.feel{font-size:15.5px;margin:0}
+.wkh{font-size:16px;margin:14px 0 0;padding-top:8px;border-top:1px solid var(--hair)}
+.wk{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));margin-top:6px}
+.wk>div{padding:6px 4px;border-left:1px solid var(--hair);text-align:center;font-size:12.5px;line-height:1.35}
+.wk>div:first-child{border-left:0}
+.wk .dn{display:block;font-weight:600;font-size:13.5px}
+.wk .hl{display:block;font-family:"Playfair Display",serif;font-weight:700;font-size:15px;white-space:nowrap}
+.wk .sk,.wk .wd{display:block;color:var(--soft)}
+.rt{display:inline-block;font-size:11.5px;line-height:1.5;padding:0 6px;border:1px solid var(--ink);margin-top:4px;white-space:nowrap}
+.rt.good{background:var(--ink);color:var(--bg)}.rt.rough{border-color:var(--red);color:var(--red)}
+.wxnote{font-size:12.5px;color:var(--soft);margin:8px 0 0}
+@media(max-width:700px){.wx{grid-template-columns:repeat(3,minmax(0,1fr))}.wx div:nth-child(4){border:0;padding:0}.wk{grid-template-columns:repeat(7,minmax(78px,1fr));overflow-x:auto}}
+.hist ol{list-style:none;margin:0;padding:0}
+.hist li{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px solid var(--hair);font-size:15.5px;line-height:1.4}
+.hist li:first-child{border-top:0}
+.yr{font-family:"Playfair Display",serif;font-weight:900;font-size:20px;color:var(--red);white-space:nowrap}
+@media(max-width:820px){.front{grid-template-columns:1fr}.front>*{padding:0!important;border:0!important}.front>*+*{margin-top:22px}.also{grid-template-columns:1fr}}
+</style>
+<section class="front">
+  <article class="lead"><div id="lead"></div><div class="also" id="also"></div>
+    <div class="water"><h3>On the Water<small id="wxPlace"></small></h3>
+      <div class="verdict" id="verdict"></div>
+      <div class="wx" id="wx"><div><b>&mdash;</b><span>Today’s boating forecast loads once the paper is hosted.</span></div></div>
+      <p class="feel" id="feel"></p>
+      <p class="tides" id="tides"></p><p class="tides" id="sun"></p>
+      <div id="wkWrap" hidden><h4 class="wkh">The week ahead</h4><div class="wk" id="wk"></div><p class="wxnote">Boating ratings are a rough guide from daytime wind, waves and rain. Always check the marine forecast before heading out.</p></div>
+    </div>
+  </article>
+  <aside>
+    <div class="bday" id="bday" hidden><h3>Family Birthdays</h3><div id="bdayBody"></div></div>
+    <div class="box denbox"><h3>Jenna’s Denver</h3><p class="dclock" id="jclock"></p><div class="dwx" id="dwx"><span class="it"><span>Today’s Denver weather loads once the paper is hosted.</span></span></div></div>
+    <div class="box"><h3>Fact of the Day</h3><p class="fact" id="fact"></p></div>
+    <div class="box joke"><h3>Dad Joke of the Day</h3><div id="joke"></div></div>
+    <div class="box hist"><h3 id="histTitle">This Day in History</h3><ol id="hist"></ol></div>
+  </aside>
+</section>
+
+<style>
+.band{margin-top:26px}
+.bandhead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-top:4px solid var(--rule);border-bottom:1px solid var(--rule);padding:6px 0;margin-bottom:14px}
+.bandhead h2{font-size:clamp(26px,3.2vw,34px);font-weight:900}
+.bandhead span{font-size:13px;color:var(--soft);font-style:italic}
+.grid{display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr))}
+.col{padding:0 18px;border-left:1px solid var(--hair)}
+.col:first-child{border-left:0;padding-left:0}.col:last-child{padding-right:0}
+.col h3{font-size:19px;margin-bottom:10px;padding-bottom:5px;border-bottom:1px solid var(--hair)}
+.col h3 small{display:block;font:italic 400 13px "Source Serif 4",serif;color:var(--soft);margin-top:2px}
+.story{padding:0 0 11px;margin:0 0 11px;border-bottom:1px solid var(--hair)}
+.story:last-child{border-bottom:0;margin-bottom:0}
+.story h4{font-size:17.5px;line-height:1.18;margin:0 0 3px}
+.story p{margin:0 0 3px;font-size:15px;line-height:1.45}
+.src{font-size:12.5px;color:var(--soft)}
+.tag{font-size:11.5px;border:1px solid var(--soft);color:var(--soft);padding:0 5px;margin-left:6px;white-space:nowrap}
+.empty{font-style:italic;color:var(--soft);font-size:15px}
+.feature h3{font-size:24px}.feature .story h4{font-size:21px}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.col,.col:first-child,.col:last-child{padding:0 14px 20px;border-left:1px solid var(--hair)}.col:nth-child(2n+1){border-left:0;padding-left:0}.col:nth-child(2n){padding-right:0}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.col,.col:nth-child(n){padding:0 0 18px;border:0}}
+</style>
+<section class="band"><div class="bandhead"><h2>Home Ports</h2><span>Both towns, every day</span></div><div class="grid" id="home" style="--n:4"></div></section>
+<section class="band"><div class="bandhead"><h2>Sports</h2><span>Hockey first, as it should be</span></div><div class="grid" id="sports" style="--n:4"></div></section>
+<section class="band"><div class="bandhead"><h2>Nation &amp; World</h2><span>Politics, Washington and abroad</span></div><div class="grid" id="nw" style="--n:2"></div></section>
+
+<style>
+.jenna{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:30px;border:1px solid var(--rule)}
+.jc{padding:12px 16px;border-left:1px solid var(--hair)}.jc:first-child{border-left:0}
+.jc h3{font-size:17px;margin-bottom:4px}
+.jc .big{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(30px,3.6vw,40px);line-height:1.05;margin:2px 0}
+.jc .big span{font-size:.45em;font-weight:700}
+.jc .sub{margin:2px 0;font-size:14.5px;color:var(--soft)}.jc .sub b{color:var(--ink);font-weight:600}
+.lnk{background:none;border:0;padding:6px 0;min-height:36px;color:var(--ink);text-decoration:underline;text-underline-offset:3px;font-size:14px}
+.vf{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px}.vf.col{flex-direction:column;align-items:stretch}
+.vf label{font-size:13.5px;color:var(--soft)}
+.vf input{font:16px "Source Serif 4",serif;padding:8px 10px;min-height:44px;border:1px solid var(--rule);background:var(--bg);color:var(--ink)}
+.vf button{min-height:44px;padding:0 16px;border:1px solid var(--rule);background:var(--ink);color:var(--bg)}
+.face{grid-column:1/-1;margin:0;padding:9px 16px;border-top:1px solid var(--hair);font-size:15.5px}
+.face b{font-family:"Playfair Display",serif;font-weight:900}.face .w{color:var(--red)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:760px){.jenna{grid-template-columns:1fr}.jc{border-left:0}.jc+.jc{border-top:1px solid var(--hair)}}
+</style>
+<section class="jenna" aria-label="From Jenna"><div class="jc" id="visit"></div><div class="jc" id="dist"></div><div class="jc" id="season"></div><p class="face" id="face" hidden></p></section>
+
+<style>
+.den .grid .story{border-bottom:0;margin:0;padding:0}
+.dgrid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:0}
+#dhist{padding-left:18px;border-left:1px solid var(--hair)}#dhist h3{font-size:17px;margin-bottom:6px}
+@media(max-width:820px){.dgrid{grid-template-columns:1fr}#dhist{padding:14px 0 0;border:0;border-top:1px solid var(--hair);margin-top:12px}}
+.dclock{margin:0 0 8px;font-size:15px;color:var(--soft)}.dclock b{font-family:"Playfair Display",serif;font-weight:900;font-size:26px;color:var(--ink);margin-right:4px}
+.dwx{display:grid;gap:4px}
+.dwx .it{display:flex;justify-content:space-between;gap:10px;font-size:15px;border-top:1px dotted var(--hair);padding-top:4px}
+.dwx .it:first-child{border-top:0;padding-top:0}
+.dwx .it b{font-family:"Playfair Display",serif;font-size:18px;white-space:nowrap;order:2}
+.dwx .it span{color:var(--soft)}
+</style>
+<section class="band den"><div class="bandhead"><h2>Jenna’s Denver Update</h2><span>News from Jenna’s neck of the woods</span></div>
+  <div class="dgrid"><div class="grid" id="denver" style="--n:3"></div><div id="dhist"></div></div>
+</section>
+
+<style>
+.bookband{margin-top:30px}
+#book{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:start}
+.cover{width:clamp(120px,16vw,160px);aspect-ratio:2/3;color:#f3f2ee;padding:16px 12px;display:flex;flex-direction:column;justify-content:space-between;border-radius:2px 6px 6px 2px;box-shadow:inset 6px 0 0 #0003,0 6px 14px #0003;text-align:center}
+@media(max-width:520px){.cimg{margin:0 auto}}
+.cimg{display:block;width:clamp(120px,16vw,160px);aspect-ratio:2/3;object-fit:cover;border-radius:2px 6px 6px 2px;box-shadow:0 6px 14px #0003;background:var(--box)}
+.cover .ct{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(17px,2vw,21px);line-height:1.12;text-wrap:balance;border-top:1px solid #fff6;border-bottom:1px solid #fff6;padding:10px 0;margin-top:14px}
+.cover .ca{font-size:12.5px;letter-spacing:.3px;opacity:.9}
+.bk h3{font-size:clamp(26px,3vw,34px);font-weight:900}
+.bk .by{margin:6px 0 10px}
+.why{font-size:17px;margin:0 0 14px;max-width:62ch}
+.bbtn{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:8px}
+.kb,.bbtn button{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--rule);text-decoration:none;font-size:15.5px}
+.kb{background:var(--ink);color:var(--bg)}
+.bbtn button{background:none;color:var(--ink)}
+@media(max-width:520px){#book{grid-template-columns:1fr}.cover{margin:0 auto}}
+</style>
+<section class="bookband"><div class="bandhead"><h2>Book of the Week</h2><span>Picked for Tucker</span></div><p class="rosen" id="rosen" hidden></p><div id="book"></div></section>
+
+<style>
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:28px;margin-top:30px}
+#ringo{margin:0}
+#ringo img{display:block;width:100%;max-height:520px;object-fit:cover;border:1px solid var(--rule)}
+#ringo figcaption{font-style:italic;font-size:15px;color:var(--soft);margin-top:6px}
+.ph{border:1px dashed var(--soft);padding:40px 18px;text-align:center;font-style:italic;color:var(--soft);font-size:15px}
+.frame{position:relative;aspect-ratio:16/9;background:#000;border:1px solid var(--rule)}
+.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vt{font-family:"Playfair Display",serif;font-weight:700;font-size:19px;line-height:1.2;margin:10px 0 3px}
+@media(max-width:820px){.feat{grid-template-columns:1fr}}
+</style>
+<section class="feat">
+  <div><div class="bandhead"><h2>Ringo Photo of the Day</h2><span>A good boy, every morning</span></div><figure id="ringo"><div class="ph">Ringo’s photo appears here once his album is set up.</div></figure></div>
+  <div><div class="bandhead"><h2>Video of the Day</h2><span id="vcat">Animals, fails and stand-up</span></div><div id="video"><div class="ph">Today’s video appears once the paper is hosted.</div></div></div>
+</section>
+
+<style>
+.games{border-top:4px solid var(--rule);margin-top:30px;padding-top:16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:30px;align-items:start}
+.games h2{font-size:clamp(30px,4vw,42px);font-weight:900}
+.how{font-size:15.5px;color:var(--soft);margin:8px 0 0}
+.how b{color:var(--ink)}
+.table{background:light-dark(#1f5a3a,#173d29);border-radius:6px;padding:18px;display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px 14px;color:#fff}
+.hand{display:flex;gap:8px;flex-wrap:wrap}
+.lbl{font-size:12.5px;opacity:.85;margin-bottom:6px}
+.cd{width:clamp(58px,13vw,78px);aspect-ratio:5/7;background:var(--card);color:#141414;border-radius:6px;border:1px solid #0003;box-shadow:0 2px 0 #0004;position:relative;font-family:"Playfair Display",serif;font-weight:700}
+:root[data-theme=dark] .cd{color:#ebe7dc}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .cd{color:#ebe7dc}}
+.cd .c{position:absolute;top:5px;left:7px;font-size:18px;line-height:1}
+.cd .big{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(26px,6vw,36px)}
+.cd.red{color:var(--red)!important}
+.sep{width:1px;align-self:stretch;background:#fff5;margin:0 4px}
+.ans{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+.ans label{font-weight:600}
+.ans input{font:600 20px "Source Serif 4",serif;width:5.5em;padding:8px 10px;min-height:44px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);text-align:center}
+.ans button{border:1px solid var(--rule);background:var(--ink);color:var(--bg);padding:10px 18px;min-height:44px}
+.ans button.alt{background:none;color:var(--ink)}
+#cmsg{margin-top:10px;font-style:italic;min-height:1.5em}
+#brk{margin:8px 0 0;padding:0;list-style:none;font-size:15.5px}
+#brk li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dotted var(--hair);padding:4px 0}
+#brk li b{white-space:nowrap}
+.tip{margin:18px 0 0}.tip h3{font-size:19px}
+@media(max-width:720px){.games{grid-template-columns:1fr}}
+.tides{font-size:14.5px;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:4px 14px}
+.tides:empty{display:none}.tides b{font-weight:600}.tides span{color:var(--soft)}.tide{white-space:nowrap}.tide span{color:var(--soft)}
+.wk2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);border-top:1px solid var(--rule)}
+.wk2>div{padding:10px 14px 12px}.wk2>div+div{border-left:1px solid var(--hair)}
+.wk2 h3{font-size:17px;margin-bottom:6px}
+.wk2 #stand:empty{display:none}
+.st{width:100%;border-collapse:collapse;font-size:14px}
+.st th{font-weight:600;text-align:right;color:var(--soft);font-size:12.5px;padding:2px 4px;border-bottom:1px solid var(--hair)}
+.st td{text-align:right;padding:3px 4px;border-bottom:1px dotted var(--hair);white-space:nowrap}
+.st th:first-child,.st td:first-child{text-align:left}
+.st tr.bos td{font-weight:700}.st tr.bos td:first-child{box-shadow:inset 3px 0 0 var(--red);padding-left:8px}
+.bshd{font-family:"Playfair Display",serif;font-weight:700;color:var(--red);margin:0 0 2px;font-size:16px}
+.bsht{margin:0;font-size:15px;line-height:1.45}
+@media(max-width:720px){.wk2{grid-template-columns:1fr}.wk2>div+div{border-left:0;border-top:1px solid var(--hair)}}
+.joke .jq{font-size:17px;line-height:1.45;margin:0}
+.joke .ja{font-family:"Playfair Display",serif;font-weight:700;font-size:18px;margin:10px 0 0}
+.jbtn{margin-top:10px;min-height:40px;padding:0 16px;border:1px solid var(--rule);background:none;color:var(--ink)}
+.rosen[hidden]{display:none!important}
+.rosen{border:2px solid var(--red);padding:10px 14px;margin:0 0 16px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:15.5px}
+.rosen b{color:var(--red)}.rosen .rt2{font-family:"Playfair Display",serif;font-weight:700;font-size:18px}
+.sm{min-height:40px!important;padding:0 14px!important;font-size:14.5px!important;border:1px solid var(--rule);background:none;color:var(--ink);display:inline-flex;align-items:center;text-decoration:none}
+a.kb.sm{background:var(--ink);color:var(--bg)}
+.disc{border-top:4px solid var(--rule);margin-top:30px;padding-top:16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:30px;align-items:start}
+.disc[hidden]{display:none}
+.disc h2{font-size:clamp(28px,3.6vw,38px);font-weight:900}
+#six{padding-top:12px}
+.pick{cursor:pointer;transition:transform .15s}
+.pick.on{transform:translateY(-10px);box-shadow:0 0 0 3px var(--red),0 6px 12px #0005}
+#dthrow:disabled{opacity:.45;cursor:default}
+.dmsg{font-family:"Playfair Display",serif;font-weight:700;font-size:19px;margin:12px 0 4px}
+.dl{list-style:none;margin:4px 0 0;padding:0;font-size:15.5px}
+.dl li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dotted var(--hair);padding:4px 0}
+@media(max-width:720px){.disc{grid-template-columns:1fr}}
+footer{margin-top:30px;border-top:1px solid var(--rule);padding-top:10px;font-size:13px;color:var(--soft);text-align:center}
+</style>
+<section class="games">
+  <div>
+    <p class="kicker">Games</p>
+    <h2>Count the Crib</h2>
+    <p class="how">Here's today's hand and the cut card. Count it the way you would at the board: <b>fifteens, pairs, runs, flush and nobs</b>. It's your hand, not the crib, so a four-card flush counts. A new deal every morning.</p>
+  </div>
+  <div>
+    <div class="table">
+      <div><div class="lbl">Your hand</div><div class="hand" id="hand"></div></div>
+      <div class="sep" aria-hidden="true"></div>
+      <div><div class="lbl">The cut</div><div class="hand" id="cut"></div></div>
+    </div>
+    <div class="ans"><label for="pts">Points:</label><input id="pts" inputmode="numeric" autocomplete="off"><button id="ccheck">Peg it</button><button class="alt" id="cshow">Show the count</button></div>
+    <div id="cmsg" aria-live="polite"></div>
+    <ul id="brk" hidden></ul>
+    <div class="box tip"><h3>Cribbage Tip of the Day</h3><p id="tip" style="margin:0"></p></div>
+  </div>
+</section>
+
+<section class="disc" id="discard" hidden>
+  <div><p class="kicker">Weekend game</p><h2>The Weekend Discard</h2><p class="how">You’re dealt six. Tap the two you’d throw to the crib, then see how your four-card keep stacks up. Keeps are scored by their average hand points over every possible cut card.</p></div>
+  <div><div class="table"><div><div class="lbl">Your six cards</div><div class="hand" id="six"></div></div></div>
+    <div class="ans"><button id="dthrow" disabled>Throw these two</button><button class="alt" id="dbest">Show the best keeps</button></div><div id="dres" aria-live="polite"></div></div>
+</section>
+
+<footer>Printed with love for Tucker · Headlines link to their original newspapers</footer>
 </div>
 
 <script>
-/* =========================================================
-   EDIT ME — everything Jenna will want to change lives here
-   ========================================================= */
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https:\/\//.test(u||'')?u:'';
+const now=new Date();
+const MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+/* Weather face-off: today's high in Denver vs. today's high at home */
+var WX={den:null,home:null};
+function renderFace(){
+  if(WX.den==null||WX.home==null)return;
+  const d=Math.round(WX.den),h=Math.round(WX.home),town=SOUTH?'New Smyrna Beach':'Old Orchard Beach',diff=Math.abs(h-d);
+  const qs=h>d?[`${town} wins by ${diff}°. Jenna’s bundling up.`,`${town} wins by ${diff}°. Rub it in, Tucker.`,`${town} takes it by ${diff}°.`]
+              :[`Denver wins by ${diff}°! Don’t let it go to Jenna’s head.`,`Denver takes it by ${diff}°. Rematch tomorrow.`];
+  const msg=diff<=2?'Dead heat. Call it a tie.':qs[((dayNum%qs.length)+qs.length)%qs.length];
+  const el=document.getElementById('face');if(!el)return;
+  el.innerHTML=`<b>Weather face-off:</b> Denver <b${d>h?' class="w"':''}>${d}°</b> vs. ${esc(town)} <b${h>d?' class="w"':''}>${h}°</b> <span>· ${esc(msg)}</span>`;
+  el.hidden=false;
+}
 
-// Wordle words, one per day, in order. All must be 5 letters.
-// Day 1 = WORDLE_START. When the list runs out it starts over.
-const WORDLE_WORDS = ["BEACH", "CRAFT", "MERRY", "ADORE", "BLOOM", "HELLO", "BREAD", "PASTA", "SMILE", "PLANE", "MAINE", "WATER", "QUILT", "CAKES", "HAPPY"];
-const WORDLE_START = "2026-12-10"; // set to the day Gail gets her gift
+/* Snowbird season: dates set on his iPad (Snowbird schedule box), otherwise May 1 north and Oct 15 south */
+const SEASON=(()=>{let s={};try{s=JSON.parse(localStorage.getItem('tt-season')||'{}')||{}}catch(e){}
+  const ok=v=>/^\d\d-\d\d$/.test(v||'');return{north:ok(s.north)?s.north:'05-01',south:ok(s.south)?s.south:'10-15'}})();
+const SOUTH=(()=>{const md=`${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;const N=SEASON.north,S2=SEASON.south;const inMaine=N<=S2?(md>=N&&md<S2):(md>=N||md<S2);return !inMaine})();
+const dayNum=Math.floor((new Date(now.getFullYear(),now.getMonth(),now.getDate())-new Date(2026,0,1))/864e5);
+$('today').textContent=now.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'});
+$('vol').textContent='Vol. I · No. '+Math.max(1,dayNum-341);
 
-// Birthdays: month is 1–12
-const BIRTHDAYS = [
-  { name: "Jenna's birthday",         month: 5,  day: 4  },
-  { name: "Gail's birthday",          month: 12, day: 18 },
-  { name: "Tucker's birthday",        month: 6,  day: 8  },
-  { name: "Christie's birthday",      month: 10, day: 2  },
-  { name: "Rob's birthday",           month: 12, day: 6  },
-  { name: "Cris's birthday",          month: 5,  day: 11 },
-  { name: "Randy's birthday",         month: 1,  day: 8  },
-  { name: "Bruce's birthday",         month: 4,  day: 9  },
-  { name: "Amanda's birthday",        month: 7,  day: 20 },
-  { name: "Tyler's birthday",         month: 12, day: 9  },
-  { name: "Justin's birthday",        month: 5,  day: 31 },
-  { name: "Nathan's birthday",        month: 8,  day: 25 },
-  { name: "Frank's birthday",         month: 8,  day: 29 },
-  { name: "Ringo's birthday",         month: 11, day: 22 },
-  { name: "Duncan's birthday",        month: 6,  day: 10 },
-  { name: "Duck & Goose's birthday",  month: 2,  day: 22 },
-  { name: "Houdini's birthday",       month: 2,  day: 2  },
-  { name: "Scott's birthday",         month: 5,  day: 21 },
-  { name: "Sami's birthday",          month: 6,  day: 3  },
-  { name: "Lora's birthday",          month: 11, day: 4  },
-  { name: "Baby Leland's birthday",   month: 6,  day: 6  },
-  { name: "Jim's birthday",           month: 11, day: 9  },
-  { name: "TJ's birthday",            month: 5,  day: 26 },
-  // { name: "So-and-so's birthday", month: 1, day: 1 },
-];
-
-// Countdowns. "yearly" ones roll over to next year automatically.
-const COUNTDOWNS = [
-  { name: "Christmas Day", month: 12, day: 25, yearly: true, todayText: "Merry Christmas!" },
-  // { name: "Heading north to Maine", date: "2027-05-01" },
-  // { name: "Jenna's next visit", date: "2027-03-15" },
-];
-
-// Other important days for the calendar (yearly or one-time). Holidays are added automatically.
-const IMPORTANT_DAYS = [
-  // { name: "Anniversary", month: 9, day: 14, emoji: "💍" },
-  // { name: "Jenna visits!", date: "2027-03-15", emoji: "✈️" },
-];
-
-// Notes from Jenna — one shows per day, in order. Leave empty to hide the section.
-const NOTES = [
-  // "Saw a lamp at a thrift store today and immediately thought of you.",
-];
-
-// Book of the week — one per week, in order. Leave empty for the placeholder.
-const BOOKS = [
-  { title: "West with Giraffes", author: "Lynda Rutledge", why: "In 1938 a teenage boy drives two giraffes across the country to the San Diego Zoo. Big-hearted and funny, a great pick if you loved Remarkably Bright Creatures." },
-  { title: "The Frozen River", author: "Ariel Lawhon", why: "A real 1789 Maine midwife investigates a death in her frozen town. Historical fiction with a mystery at its center. There's a serious crime in the story, but it isn't graphic." },
-  { title: "The Mystery Guest", author: "Nita Prose", why: "Molly the maid is back! A famous author dies at the hotel, and Molly has to untangle what happened. The follow-up to The Maid." },
-  { title: "Olive Kitteridge", author: "Elizabeth Strout", why: "Linked stories set in a small coastal Maine town, centered on one prickly, unforgettable woman. Perfect for a Maine summer." },
-  { title: "Lilac Girls", author: "Martha Hall Kelly", why: "Three women's lives cross during WWII, based on a true story. For when you're missing Kristin Hannah's The Nightingale." },
-  { title: "The Thursday Murder Club", author: "Richard Osman", why: "Four retirees in a peaceful village meet weekly to solve cold cases, until a real murder lands on their doorstep. Clever, cozy and very funny." },
-  { title: "Orphan Train", author: "Christina Baker Kline", why: "An elderly woman in Maine and a teen in foster care discover they have more in common than they thought. Historical fiction with a Maine connection." },
-  { title: "The Mother-in-Law", author: "Sally Hepworth", why: "A family drama wrapped around a mystery: why did the difficult mother-in-law die? Very much in the Big Little Lies spirit." },
-  { title: "News of the World", author: "Paulette Jiles", why: "After the Civil War, an old traveling newsreader agrees to bring a young girl home across Texas. Short, gentle and moving." },
-  { title: "Eleanor Oliphant Is Completely Fine", author: "Gail Honeyman", why: "A lonely, very literal woman's life opens up thanks to an unlikely friendship. Funny and touching, a lot like Backman." },
-  { title: "The 100-Year-Old Man Who Climbed Out the Window and Disappeared", author: "Jonas Jonasson", why: "On his 100th birthday, Allan skips his party and stumbles into a ridiculous caper. Swedish humor in the same spirit as Backman." },
-  { title: "The Personal Librarian", author: "Marie Benedict & Victoria Christopher Murray", why: "The true story of Belle da Costa Greene, J.P. Morgan's librarian, who hid a huge secret to build her career. Fascinating historical fiction." },
-  { title: "The Dutch House", author: "Ann Patchett", why: "Two siblings, a grand house they lose, and the decades they spend circling back to it. Rich family storytelling." },
-  { title: "The Lost Apothecary", author: "Sarah Penner", why: "A hidden 1700s London shop that secretly sold poisons, and a modern woman who uncovers it. Historical fiction with a little suspense." },
-  { title: "The Rose Code", author: "Kate Quinn", why: "Three women codebreakers at Bletchley Park during WWII reunite years later to crack one last mystery. A little romance, but mostly friendship and suspense." },
-  { title: "The Invention of Wings", author: "Sue Monk Kidd", why: "A Charleston heiress and the enslaved girl given to her as a gift, based on the real Grimk\u00e9 sisters. Powerful historical fiction." },
-  { title: "Mr. Penumbra's 24-Hour Bookstore", author: "Robin Sloan", why: "A night clerk at a strange bookshop stumbles onto a centuries-old puzzle. Light, fun and a little magical." },
-  { title: "The Kitchen Front", author: "Jennifer Ryan", why: "Four women compete in a WWII radio cooking contest for a job that could change their lives. Light and cozy historical fiction." },
-  { title: "The Nature of Fragile Things", author: "Susan Meissner", why: "A mail-order bride in 1906 San Francisco is caught up in the great earthquake, and in her husband's secrets. Historical fiction with a suspenseful twist." },
-  { title: "The Housekeeper and the Professor", author: "Yoko Ogawa", why: "A housekeeper cares for a math professor whose memory lasts only 80 minutes. Short, quiet and lovely." },
-  { title: "The Light Between Oceans", author: "M.L. Stedman", why: "A lighthouse keeper and his wife on a remote island keep a baby that washes ashore, with heartbreaking consequences." },
-  { title: "The Good Sister", author: "Sally Hepworth", why: "Twin sisters, one protective secret, and a family drama that keeps you guessing. Another great one if you love Moriarty." },
-  { title: "The Paris Library", author: "Janet Skeslien Charles", why: "Librarians in Nazi-occupied Paris who kept books in readers' hands, plus a modern Montana friendship. Book-lover's historical fiction." },
-  { title: "The Lincoln Highway", author: "Amor Towles", why: "Two brothers set out on a 1954 road trip that keeps detouring in unexpected directions. A big, warm adventure." },
-  { title: "The Ocean at the End of the Lane", author: "Neil Gaiman", why: "A man revisits his childhood home and remembers the magical, slightly spooky girl down the lane. Short, gentle fantasy." },
-  { title: "The Storied Life of A.J. Fikry", author: "Gabrielle Zevin", why: "A grumpy island bookseller's life changes when a toddler is left in his shop. Sweet and bookish." },
-  { title: "The Covenant of Water", author: "Abraham Verghese", why: "Three generations of a family in South India, bound by a mysterious condition. A long but beautiful family saga." },
-  { title: "Mrs. Harris Goes to Paris", author: "Paul Gallico", why: "A London cleaning lady saves up to buy a real Dior dress. Short, charming and pure delight." },
-];
-
-// Which beach shows first. Florida months listed here; Maine the rest.
-const FLORIDA_MONTHS = [11, 12, 1, 2, 3, 4]; // placeholder until we know their travel dates
-
-/* ---------- Content lists ---------- */
-const CRAFT_TIPS = [
-  "Before painting a thrifted piece, wipe it down with a degreaser. Years of hand oils are the number one reason paint peels.",
-  "Scuff-sand glossy furniture with 220-grit paper before painting. You're not removing the finish, just giving the paint something to grip.",
-  "Use a stitch marker in the first stitch of every round. It saves so much counting (and frogging).",
-  "Weave yarn ends in three directions, back and forth, and they'll never wiggle loose in the wash.",
-  "Keep a little notebook with each project: hook size, yarn brand and colorway. Future you will thank you.",
-  "Thin coats of paint beat one thick coat every time. Thick coats drip, crack and take forever to cure.",
-  "Chalk-style paint sticks to almost anything, but seal it with wax or water-based poly on tabletops that get used.",
-  "If your crochet edges keep curling, try going up a hook size for your foundation chain.",
-  "Old pillowcases and thrifted sheets make great practice fabric (or a free project lining).",
-  "Swap dated hardware and a piece looks new instantly. Spray-painted old knobs count!",
-  "Block your granny squares before joining. A little steam or a spritz of water makes them all the same size.",
-  "Store yarn in clear bins or zip bags so you can see colors at a glance and keep dust off.",
-  "Test paint colors on the back or underside of a piece first. Thrift wood can surprise you.",
-  "For the neatest color changes, switch yarn on the last yarn-over of the stitch before the new color.",
-  "Painter's pyramids (little plastic stands) let you paint both sides of a door or tabletop without waiting.",
-  "Shellac-based primer stops old wood stains and knots from bleeding pink or yellow through light paint.",
-  "Put a magic ring on your must-know list. It closes the center of circles and amigurumi with no hole.",
-  "A drop of dish soap on a sticky drawer runner or a bar of soap on a wood runner makes drawers glide again.",
-  "When sewing, press every seam as you go. Ironing is half the secret to a store-bought look.",
-  "Save cardboard tubes to wind leftover yarn scraps, then use the scraps for scrappy granny squares.",
-  "Cotton yarn is best for bags, dishcloths and coasters. It's sturdy and doesn't stretch out like acrylic.",
-  "Wood filler and a putty knife hide dings and old hardware holes. Sand it flush once it's dry.",
-  "Count your stitches at the end of every row for the first few rows of a new pattern. That's where mistakes sneak in.",
-  "A lint roller cleans up a crochet piece fast before you gift it.",
-  "Mod Podge plus pretty paper or napkins turns a plain thrift tray or drawer front into something special.",
-  "Hold your hook like a pencil or a knife, whichever feels comfier. Relaxed hands make even tension.",
-  "Use painter's tape and press its edges down with a credit card for crisp stripes and two-tone looks.",
-  "Wash and dry thrifted fabric before sewing so it doesn't shrink later.",
-  "Take a 'before' photo of every flip. The after is twice as satisfying with proof!",
-  "Tension too tight? Try loosening your grip on the working yarn, not the hook.",
-];
-
-const CRAFT_IDEAS = [
-  "Crochet a set of cotton coasters in beach colors: sand, seafoam and sunset coral.",
-  "Paint a thrifted wooden tray and decoupage a map of Old Orchard Beach in the center.",
-  "Turn a mismatched thrift-store frame collection into one gallery wall by painting them all the same color.",
-  "Make a scrappy granny square pillow from leftover yarn.",
-  "Give a plain thrifted basket a crocheted rim in a bright color.",
-  "Sew a simple drawstring project bag from a thrifted pillowcase.",
-  "Crochet a market tote for farmers' market trips in both Maine and Florida.",
-  "Refinish a small step stool with a painted seat and natural-wood legs.",
-  "Crochet a few seashell or starfish appliqués to stitch onto a beach bag.",
-  "Turn an old dresser drawer into a wall shelf or under-bed storage on casters.",
-  "Make a set of crocheted dishcloths to keep on hand as little gifts for friends.",
-  "Paint a thrifted lamp base and pair it with a new (or thrifted!) shade.",
-  "Crochet a mahjong tile bag or a cozy for your mahjong card.",
-  "Stencil a pattern onto the top of a plain side table.",
-  "Make a Patriots-colored granny square throw for game days.",
-  "Cover a thrifted footstool with a remnant of fun fabric and a staple gun.",
-  "Crochet a hanging plant holder for a sunny porch.",
-  "Make a quick no-sew fabric garland from thrifted scarves or fabric scraps.",
-  "Paint the inside of a bookshelf a bold color so the shelves pop.",
-  "Crochet a cozy blanket border onto a plain thrifted throw.",
-  "Turn thrifted teacups into little succulent planters.",
-  "Make a set of crocheted ornaments to tie onto gift packages.",
-];
-
-// Weekly crochet patterns (free versions available — links go to the pattern pages)
-// Ringo Photo of the Day: a public GitHub repository holding only Ringo photos (JPG or PNG).
-// Name files like "ringo-at-the-beach.jpg" and the caption will read "Ringo at the beach".
-const RINGO_REPO = "thecolefamily/ringo-photos";
-const RINGO_FOLDER = "";   // leave empty if the photos sit at the top of the repository
-
-const GAMES = [
-  { name: "Patchwork", info: "2 players \u00b7 about 30 min", why: "A two-player game where you piece together a quilt from fabric-shaped tiles. Made for a crafter, and quick to learn." },
-  { name: "Qwirkle", info: "2\u20134 players \u00b7 about 45 min", why: "Match colors and shapes with chunky wooden tiles. If you love Rummikub, this will feel like home." },
-  { name: "Hues and Cues", info: "3\u201310 players \u00b7 about 30 min", why: "Give one-word clues to get everyone to find a color on a big board of 480 shades. A party game for an artist's eye." },
-  { name: "Qwixx", info: "2\u20135 players \u00b7 about 15 min", why: "A fast dice game where everyone marks numbers on their own sheet, even on other players' turns." },
-  { name: "Just One", info: "3\u20137 players \u00b7 about 20 min", why: "A cooperative word game: everyone writes a one-word clue, but matching clues get erased. Great for Codenames fans." },
-  { name: "Five Crowns", info: "1\u20137 players \u00b7 about 45 min", why: "A rummy-style card game with five suits and a wild card that changes every round." },
-  { name: "Azul", info: "2\u20134 players \u00b7 about 40 min", why: "Pick pretty tiles to decorate a palace wall. It looks fancy but it's easy to learn." },
-  { name: "Flip 7", info: "3+ players \u00b7 about 20 min", why: "A push-your-luck card game: keep flipping cards for points, but a duplicate number busts you. Skyjo fans love it." },
-  { name: "Calico", info: "1\u20134 players \u00b7 about 45 min", why: "Sew a quilt from patterned patches to attract cute cats. Puzzly and cozy, with a quilting theme." },
-  { name: "Ticket to Ride", info: "2\u20135 players \u00b7 about 45 min", why: "Collect train cards and claim railway routes across a map of the U.S. A modern family classic." },
-  { name: "Quiddler", info: "1\u20138 players \u00b7 about 45 min", why: "A word game played with cards. Make words from your hand each round. For the Bananagrams lover." },
-  { name: "Sequence", info: "2\u201312 players \u00b7 about 30 min", why: "Play cards to place chips on the board and try to get five in a row. Easy to play in teams." },
-  { name: "Cascadia", info: "1\u20134 players \u00b7 about 40 min", why: "Build a Pacific Northwest landscape and fill it with wildlife. Relaxing tile-matching with no conflict." },
-  { name: "SET", info: "1+ players \u00b7 about 20 min", why: "Race to spot three cards that make a set by color, shape, number and shading. Quick and addictive." },
-  { name: "Dutch Blitz", info: "2\u20134 players \u00b7 about 20 min", why: "A fast, noisy card game where everyone plays at the same time. Pure chaos in the best way." },
-  { name: "Sushi Go!", info: "2\u20135 players \u00b7 about 15 min", why: "Pass hands of adorable sushi cards around the table and collect the best combos. Fun and quick." },
-  { name: "Kingdomino", info: "2\u20134 players \u00b7 about 15 min", why: "Like dominoes, but you're building a little kingdom of fields, lakes and forests. Super simple." },
-  { name: "Telestrations", info: "4\u20138 players \u00b7 about 30 min", why: "Telephone meets drawing: sketch a word, guess the sketch, and watch it go off the rails." },
-  { name: "Cabo", info: "2\u20134 players \u00b7 about 30 min", why: "A memory card game where you try to have the lowest total by peeking and swapping. Very Skyjo-like." },
-  { name: "Wavelength", info: "2\u201312 players \u00b7 about 40 min", why: "Guess where a clue falls between two opposites, like \"hot\" and \"cold.\" Gets everyone talking." },
-  { name: "Hand and Foot", info: "4\u20136 players \u00b7 about 1 hr", why: "A canasta-style card game played with several decks. A favorite at card clubs." },
-  { name: "Tenzi", info: "2\u20134 players \u00b7 about 5 min a round", why: "Everyone gets ten dice and races to roll all the same number. Silly and fast." },
-  { name: "Spot It!", info: "2\u20138 players \u00b7 about 15 min", why: "Every pair of cards shares exactly one picture. Be the first to spot it!" },
-  { name: "Golf", info: "2\u20136 players \u00b7 about 30 min", why: "Skyjo's ancestor! Played with a regular deck of cards. Look up the rules and play tonight for free." },
-];
-
-const PATTERNS = [
-  { name: "Christmas Tree Ornament", by: "Larysa Shakhrai", level: "Beginner", note: "A quick little tree using only chain, slip stitch and single crochet. It's free on Ravelry.", url: "https://ravelry.com/patterns/library/christmas-tree-ornament-71" },
-  { name: "Christmas Gift Ornament", by: "Cilla Richards", level: "Easy", note: "A tiny 2-inch present ornament, great for using up yarn scraps. A free version is available.", url: "https://www.ravelry.com/patterns/library/christmas-gift-ornament-3" },
-  { name: "Christmas Star Ornament", by: "Clare M. (Truly Crochet)", level: "Easy", note: "A simple star for the tree or a gift topper. It's free on her blog.", url: "https://ravelry.com/patterns/library/christmas-star-ornament-10" },
-  { name: "Christmas Ornaments Collection", by: "Tauriz Designs", level: "Intermediate", note: "Textured baubles (ribbed, striped, cabled and bobble) to mix and match. It's a free Ravelry download.", url: "https://www.ravelry.com/patterns/library/christmas-ornaments-79" },
-  { name: "Easy Granny Square Blanket", by: "Clare M. (Truly Crochet)", level: "Easy", note: "A cozy January project with classic granny squares. A free version is on her blog.", url: "https://www.ravelry.com/patterns/library/easy-granny-square-blanket-2" },
-  { name: "Continuous Granny Square Blanket", by: "Joy of Motion Crochet", level: "Easy", note: "One never-ending granny square, so there's no joining. Make it as big as you like. It's free on the designer's blog.", url: "https://www.ravelry.com/patterns/library/continuous-granny-square-blanket-3" },
-  { name: "Kingfisher Granny Square Blanket", by: "April Garwood", level: "Easy", note: "A pretty granny blanket. The free version is on Banana Moon Studio.", url: "https://www.ravelry.com/patterns/library/kingfisher-granny-square-blanket" },
-  { name: "Simple Striped Tote Bag", by: "Jennifer Renaud", level: "Easy", note: "A classic navy-and-white striped tote, very New England.", url: "https://www.ravelry.com/patterns/library/simple-striped-tote-bag" },
-  { name: "Beach Please Summer Tote", by: "Loops and Love Crochet", level: "Beginner-friendly", note: "A roomy bulky-yarn tote, about 16\" × 12\". It's free on her blog.", url: "https://www.ravelry.com/patterns/library/beach-please-summer-tote" },
-  { name: "Day at the Beach Bag", by: "Tamara Kelly", level: "Easy", note: "Textured, vintage-style stitches worked seamlessly in the round. A free version is available.", url: "https://api.ravelry.com/patterns/library/day-at-the-beach-bag" },
-  { name: "Seaside Beach Tote", by: "Kristi Garris", level: "Easy", note: "An oversized cotton-linen tote with rope straps, big enough for towels and a book. A free version is available.", url: "https://www.ravelry.com/patterns/library/seaside-beach-tote" },
-  { name: "Summer Essentials Beach Bag", by: "Jennifer Renaud", level: "Easy", note: "A big tote with a mesh middle that also makes a great project bag. A free version is available.", url: "https://www.ravelry.com/patterns/library/summer-essentials-beach-bag" },
-  { name: "Everyday Beach Tote Bag", by: "Laura Brian", level: "Easy", note: "A sturdy tote using single and half double crochet. A free version is available.", url: "https://ravelry.com/patterns/library/everyday-beach-tote-bag" },
-  { name: "Beach Day Tote Bag", by: "Carolyn Calderon (The Purple Poncho)", level: "Easy", note: "A chunky, quick-to-make beach tote. A free version is available.", url: "https://api.ravelry.com/patterns/library/beach-day-tote-bag" },
-];
-
-const FLIPS = [
-  { title: "The $5 Lamp", text: "Find a lamp base under $5 and give it a whole new personality with paint, a new shade, or both." },
-  { title: "Frame Up", text: "Grab three mismatched frames and make them a matching set." },
-  { title: "Hardware Swap", text: "Find a small piece with dated knobs or pulls and modernize it with new (or spray-painted) hardware." },
-  { title: "Basket Case", text: "Thrift a plain basket and dress it up with paint, fabric or a crocheted trim." },
-  { title: "Tray Chic", text: "Turn a boring tray into a beach-house serving tray." },
-  { title: "Stool Story", text: "Find a step stool or footstool and give it a fresh top: paint, fabric or a stencil." },
-  { title: "Two-Tone Table", text: "Paint a side table's legs or base one color and leave the top natural wood (or vice versa)." },
-  { title: "Sweater Rescue", text: "Find a sweater in a great color and unravel it for the yarn, or turn it into pillow covers." },
-  { title: "Mirror, Mirror", text: "Give a thrifted mirror frame a coastal makeover: whitewash, rope trim or shells." },
-  { title: "Teacup Garden", text: "Find mismatched teacups or mugs and turn them into planters or candle holders." },
-  { title: "Drawer Dreams", text: "Line the inside of a thrifted dresser's drawers with pretty paper or fabric." },
-  { title: "Patriots Pride", text: "Find something (anything!) to flip in red, white and blue for game day." },
-  { title: "Pick of the Rack", text: "Wild card week: buy the ugliest thing you can find for under $3 and make it lovely." },
-];
-
-// Video of the day: YouTube searches (always work). To feature a specific
-// video, add { title, id: "VIDEO_ID" } instead and it will play right here.
-const VIDEOS = [
-  { title: "Easy Crochet Christmas Tree Ornament", id: "MHIzzUsNok8" },
-  { title: "Granny Square for Beginners", id: "euqnRKNJaXo" },
-  { title: "End Table Makeover with Chalk Paint", id: "drYaqWtHdGs" },
-  { title: "Granny-Stitch Christmas Tree Ornament", id: "7hbV5ZS5PGs" },
-  { title: "Four Thrift Store Lamp Makeovers", id: "QYcB9KdfaYg" },
-  { title: "Basic Ridge Ornament", id: "q8BrLj5w75Q" },
-  { title: "Magic Ring, Two Ways", id: "Z6rbZMSCJ7Q" },
-  { title: "Small Dresser Flip with Chalk Paint", id: "IpTFK3Y_VtI" },
-  { title: "Crochet Cover for a Christmas Ball", id: "8ImyIda4ips" },
-  { title: "Easiest Granny Square in 4 Rounds", id: "mzzqplEapvA" },
-  { title: "Dining Chair Chalk Paint Makeover", id: "bxkT8SFXulo" },
-  { title: "Simple Crochet Tote Bag", id: "ECWzJSS4OD4" },
-  { title: "Faux Vintage Brass Lamp Makeover", id: "tFQBPOGv-Os" },
-  { title: "Granny Square with Color Changes", id: "eCmpm26n8EA" },
-  { title: "$3 Thrifted End Table Makeover", id: "MY2pa5bPrfM" },
-  { title: "Easiest No-Sew Crochet Tote", id: "eWtIGWp9ng8" },
-  { title: "Magic Ring the Easy Way", id: "5uN9TQID6gU" },
-  { title: "$12 Nightstand Modern Makeover", id: "j7hHQo2DC7w" },
-  { title: "Granny Square with Bella Coco", id: "GALGQdP_POw" },
-  { title: "How to Strip a Painted Brass Lamp", id: "GQHG5G-ECUE" },
-  { title: "Basic Crochet Tote Bag", id: "ho9qJiKEbsI" },
-];
-
-const FACTS = [
-  "The word \"crochet\" comes from the French word for a small hook.",
-  "Maine is the only U.S. state whose name has just one syllable.",
-  "Old Orchard Beach has about seven miles of sandy beach.",
-  "The first Old Orchard Beach Pier was built in 1898.",
-  "New Smyrna Beach dates back to 1768, when Andrew Turnbull brought settlers from Minorca, Greece and Italy to start a colony there.",
-  "Ponce de Leon Inlet Lighthouse, just north of New Smyrna Beach, is the tallest lighthouse in Florida at 175 feet.",
-  "Mahjong was developed in China in the 1800s.",
-  "The National Mah Jongg League was founded in New York in 1937.",
-  "Dr. Seuss published How the Grinch Stole Christmas! in 1957.",
-  "The Patriots have won six Super Bowls, the first after the 2001 season.",
-  "The Patriots started out in 1960 as the Boston Patriots.",
-  "Mod Podge was invented in the 1960s by a Georgia craft maker named Jan Wetstone.",
-  "Wordle was created by software engineer Josh Wardle as a gift for his partner, who loved word games.",
-  "Florida's beaches host most of the sea turtle nesting in the United States, mostly from May through October.",
-  "The wild blueberry is Maine's official state berry.",
-  "Moxie is Maine's official state soft drink.",
-  "The whoopie pie is Maine's official state treat.",
-  "Florida has the longest coastline in the lower 48 states.",
-  "Goodwill was founded in Boston in 1902.",
-  "Annie Sloan created her famous Chalk Paint in 1990.",
-  "Portland Head Light was first lit in 1791.",
-  "The Bay of Fundy, just past Maine's border, has some of the highest tides in the world, sometimes more than 40 feet.",
-  "A group of flamingos is called a flamboyance.",
-  "The manatee is Florida's official state marine mammal.",
-  "The Patriots play in Foxborough, Massachusetts.",
-  "Yarn bombing (covering public objects in knitting or crochet) got its start in Houston in 2005.",
-  "Elias Howe patented the lockstitch sewing machine in 1846.",
-  "The word \"thrift\" originally meant prosperity, from the same root as \"thrive.\"",
-  "Maine is the most forested state in the country. Trees cover close to 90% of it.",
-  "Eastport, Maine, is the easternmost city in the United States, so it's one of the first places to see the sunrise.",
-  "The horse conch is Florida's official state shell.",
-  "A size H crochet hook measures 5 millimeters.",
-  "Maine lands the large majority of America's lobster catch.",
-  "Granny squares became a huge craze in the 1960s and '70s, on everything from afghans to vests.",
-  "Sea turtle hatchlings use the brighter horizon over the ocean to find their way to the water. That's why beach towns dim their lights during nesting season.",
-  "Daytona Beach, just up the coast from New Smyrna, is famous for once letting cars race right on the sand.",
-];
-
-const MAHJONG_TIPS = [
-  "During the Charleston, keep two or three possible hands in mind instead of locking into one too early.",
-  "Jokers can't be used for singles or pairs, so a hand full of pairs needs the real tiles.",
-  "Never pass a joker in the Charleston. Hold on to every one you get!",
-  "On your turn, you can swap the matching real tile for a joker in anyone's exposure, including your own.",
-  "Watch what other players expose and try not to discard the tiles they obviously need.",
-  "Staying concealed as long as you can keeps the table guessing about your hand.",
-  "Concealed hands pay more on the card. Worth it if your tiles cooperate!",
-  "You can only call a discard for a pair if it gives you Mahjong.",
-  "There are four of each regular tile. If three are already out, the last one is a long shot.",
-  "The optional blind pass on the last Charleston pass lets you pass tiles you just received without looking.",
-  "The courtesy pass is optional: zero to three tiles with the player across from you.",
-  "Double-check your exposures against the card. A mismatched exposure can make your hand dead.",
-  "The Soap (white dragon) does double duty as a zero in year hands.",
-  "If your hand stalls, it's okay to switch hands midgame, especially before you expose.",
-  "Flowers are great when a hand needs them, but don't hang on to them just because.",
-  "A new card comes out every year, so take a few minutes to read through the new hands before game day.",
-];
-
-/* =========================================================
-   Engine — no need to edit below here
-   ========================================================= */
-const params = new URLSearchParams(location.search);
-const NOW = params.get('date') ? new Date(params.get('date') + 'T09:00:00') : new Date(); // ?date=2027-01-05 to preview
-const today = new Date(NOW.getFullYear(), NOW.getMonth(), NOW.getDate());
-const DAY = 86400000;
-const EPOCH = new Date(2026, 11, 7); // a Monday
-const dayIdx = Math.max(0, Math.round((today - EPOCH) / DAY));
-const weekIdx = Math.floor(dayIdx / 7);
-const pick = (arr, i) => arr[((i % arr.length) + arr.length) % arr.length];
-const pad = n => String(n).padStart(2, '0');
-const ymd = d => d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate());
-const isoDay = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
-const $ = id => document.getElementById(id);
-const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const store = {
-  get(k){ try { return JSON.parse(localStorage.getItem(k)); } catch(e){ return null; } },
-  set(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
+/* ---- Preview news; the hosted paper loads news.json, rebuilt every morning ---- */
+const S=(title,source,summary)=>({title,source,summary,sample:1});
+const PREVIEW={
+ lead:{kicker:'The Nation',title:'Bolton Sentenced to Six Months for Sharing Classified Information',dek:'The former national security adviser was sentenced at the federal courthouse in Greenbelt, Md.',source:'Associated Press',url:'https://www.ajc.com/news/2026/12/the-latest-ex-trump-adviser-john-bolton-sentenced-to-6-months-in-prison-for-sharing-classified-info/'},
+ sections:{
+  nsb:[S('City Weighs Holiday Parking Plan for Flagler Avenue','Daytona Beach News-Journal'),S('Canal Street Shops Report Strong Start to the Season','WKMG News 6')],
+  oob:[{title:'Breakfast With the Grinch Comes to The Ballpark',summary:'The Ballpark turns into Whoville for one Sunday this December.',source:'WBLM',url:'https://wblm.com/tags/old-orchard-beach/'},S('Council Takes Up Short-Term Rental Rules Again','Portland Press Herald')],
+  florida:[S('Volusia County Reviews Winter Beach Driving Ramps','Orlando Sentinel'),S('Space Coast Sets Busy Launch Calendar for December','Florida Today')],
+  maine:[S('First Real Snow Blankets Southern Maine','Portland Press Herald'),S('Mass. Pike Holiday Travel Expected to Set Records','Boston Globe')],
+  bruins:[S('Bruins Ride Lindholm’s Hot Hand Into the Holidays','Boston Globe'),S('Swayman Sharp in Net as Boston Climbs the Atlantic','NBC Sports Boston')],
+  nhl:[S('Canadiens Land Larkin in Blockbuster With Detroit','NHL.com'),S('Midseason Look at the Hart Trophy Race','The Athletic')],
+  celtics:[S('Celtics Look to Snap Skid at the Garden','Boston Globe')],
+  patriots:[S('Patriots Prepare for a December Playoff Push','Boston Globe')],
+  denver:[S('Holiday Lights Return to the Botanic Gardens','The Denver Post'),S('First Big Snow of the Season Hits the Foothills','9News'),S('Union Station Ice Rink Opens for the Winter','Denverite')],
+  golf:[S('Tour Pros Head to Florida for the Winter Swing','Golf Digest')],
+  redsox:[S('Red Sox Winter Meetings Wish List Starts With Pitching','Boston Globe')],
+  nation:[{title:'Nvidia’s Jensen Huang to Testify Before House Intelligence Panel',summary:'The classified hearing is set for Dec. 10.',source:'Reuters',url:'https://www.devdiscourse.com/article/international/4016891-reuters-us-domestic-news-summary'},{title:'Consumer Sentiment Improves for a Second Month',summary:'Households remain unhappy about the cost of living.',source:'Reuters',url:'https://www.devdiscourse.com/article/international/4016891-reuters-us-domestic-news-summary'},{title:'Nearly 30 Million Americans Lacked Health Insurance',summary:'Preliminary data covers the first half of 2026.',source:'Reuters',url:'https://www.devdiscourse.com/article/international/4016650-reuters-us-domestic-news-summary'}],
+  world:[{title:'France Logs Its Hottest Year on Record',summary:'Temperatures averaged 15°C (59°F) in 2026, according to Météo-France.',source:'Reuters',url:'https://www.thestar.com.my/news/nation/latest/mraid.js%3Fpgno=17%23latest%3Fpgno=5%23latest?pgno=10'},S('European Leaders Meet on Ukraine Support','BBC News')]
+ }
 };
 
-/* ---------- Theme ---------- */
-// Grinch season: Nov 15 through Jan 15. Beach theme the rest of the year.
-const M = today.getMonth(), D = today.getDate();
-const isGrinch = (M === 10 && D >= 15) || M === 11 || (M === 0 && D <= 15);
-const inFlorida = FLORIDA_MONTHS.includes(today.getMonth() + 1);
-if (isGrinch) {
-  document.body.classList.add('grinch');
-  $('tagline').textContent = "Even Grinches read the morning paper";
-  $('earLeft').textContent = "Grinch Season Edition";
-  $('presentColorName').textContent = "red";
-  const snow = $('snow');
-  for (let i = 0; i < 22; i++) {
-    const f = document.createElement('span');
-    f.className = 'flake'; f.textContent = '❄';
-    f.style.left = Math.random() * 100 + '%';
-    f.style.fontSize = (10 + Math.random() * 16) + 'px';
-    f.style.animationDuration = (9 + Math.random() * 12) + 's';
-    f.style.animationDelay = (-Math.random() * 20) + 's';
-    snow.appendChild(f);
-  }
-}
-else {
-  document.body.classList.add('beachy');
-  $('tagline').textContent = "Coastal news for a crafty snowbird";
-  $('earLeft').textContent = "🐚 Beach Edition";
-}
-$('dateText').textContent = NOW.toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
-$('editionText').textContent = inFlorida ? "New Smyrna Beach Edition" : "Old Orchard Beach Edition";
-
-/* ---------- Birthdays ---------- */
-function nextOccurrence(month, day) {
-  let d = new Date(today.getFullYear(), month - 1, day);
-  if (d < today) d = new Date(today.getFullYear() + 1, month - 1, day);
-  return d;
-}
-(function renderBirthdays() {
-  const items = BIRTHDAYS.map(b => {
-    const d = nextOccurrence(b.month, b.day);
-    return { ...b, date: d, days: Math.round((d - today) / DAY) };
-  }).sort((a, b) => a.days - b.days);
-  const todays = items.filter(b => b.days === 0);
-  if (todays.length) {
-    $('bdayBanner').innerHTML = todays.map(b => `<div class="banner" style="margin-bottom:18px">🎂 Today is ${esc(b.name)}! 🎉</div>`).join('');
-  }
-  if (!items.length) { $('bdays').innerHTML = '<p class="placeholder">No birthdays added yet.</p>'; }
-  else {
-    const nextDays = items[0].days;
-    const group = items.filter(b => b.days === nextDays);
-    const when = nextDays === 0 ? 'Today!' : nextDays === 1 ? 'Tomorrow!' : `in ${nextDays} days`;
-    $('bdays').innerHTML = `<div style="font-size:44px;line-height:1">🎂</div>
-      ${group.map(b => `<div class="nb-name">${esc(b.name)}</div>`).join('')}
-      <p style="margin:4px 0 0">${group[0].date.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' })} · <strong>${when}</strong></p>
-      <p class="muted" style="margin-top:10px">See everyone's birthdays on the calendar.</p>`;
-  }
-})();
-
-
-/* ---------- Note from Jenna ---------- */
-if (NOTES.length) { $('noteCard').style.display = ''; $('noteText').textContent = pick(NOTES, dayIdx); }
-
-/* ---------- Daily & weekly content ---------- */
-$('craftTip').textContent = pick(CRAFT_TIPS, dayIdx);
-$('craftIdea').textContent = pick(CRAFT_IDEAS, dayIdx + 3);
-$('mahjong').textContent = pick(MAHJONG_TIPS, dayIdx);
-$('fact').textContent = pick(FACTS, dayIdx);
-(function () {
-  const p = pick(PATTERNS, weekIdx);
-  $('pattern').innerHTML = `<h3 style="border:none;margin-top:0">${esc(p.name)}</h3>
-    <p class="muted" style="margin:0">by ${esc(p.by)} · ${esc(p.level)}</p><p>${esc(p.note)}</p>
-    <a class="big-btn" href="${p.url}" target="_blank" rel="noopener">See the pattern</a>`;
-  const f = pick(FLIPS, weekIdx);
-  $('flip').innerHTML = `<h3 style="border:none;margin-top:0">This week: ${esc(f.title)}</h3><p>${esc(f.text)}</p>
-    <p class="muted">Snap a before and after and send them to Jenna! 📸</p>`;
-  const v = pick(VIDEOS, dayIdx);
-  if (v.id) {
-    const id = encodeURIComponent(v.id);
-    $('video').innerHTML = `<p style="font-weight:700;font-size:22px;margin:0 0 10px">${esc(v.title)}</p>
-      <div class="vthumb" id="vthumb" role="button" aria-label="Play video">
-        <img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="">
-        <span class="vplay">▶</span>
-      </div>
-      <p class="muted" style="margin:8px 0 0">Tap the picture to play. Won't play? <a href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">Open it on YouTube</a>.</p>`;
-    $('vthumb').addEventListener('click', () => {
-      $('vthumb').outerHTML = `<div style="position:relative;padding-top:56.25%"><iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&playsinline=1" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:8px" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe></div>`;
-    });
-  } else {
-    $('video').innerHTML = `<p style="font-weight:700;font-size:22px;margin:0">${esc(v.title)}</p>
-      <a class="big-btn" href="https://www.youtube.com/results?search_query=${encodeURIComponent(v.search)}" target="_blank" rel="noopener">▶ Watch on YouTube</a>`;
-  }
-  renderBook();
-})();
-
-/* ---------- Book of the week (with "Already read it" skip) ---------- */
-async function loadCover(b) {
-  const cacheKey = 'dailygale-cover-' + b.title;
-  let url = store.get(cacheKey);
-  if (!url) {
-    try {
-      const r = await fetch(`https://openlibrary.org/search.json?title=${encodeURIComponent(b.title)}&author=${encodeURIComponent(b.author.split('&')[0].trim())}&limit=5&fields=cover_i`);
-      const j = await r.json();
-      const hit = (j.docs || []).find(d => d.cover_i);
-      if (hit) { url = `https://covers.openlibrary.org/b/id/${hit.cover_i}-M.jpg`; store.set(cacheKey, url); }
-    } catch (e) {}
-  }
-  const el = $('bookCover');
-  if (url && el) { const img = new Image(); img.alt = b.title + ' cover'; img.onload = () => { el.innerHTML = ''; el.appendChild(img); el.classList.add('has-img'); }; img.src = url; }
-}
-function renderBook() {
-  const key = 'dailygale-books-skipped';
-  const skipped = store.get(key) || [];
-  if (!BOOKS.length) { $('book').innerHTML = `<p class="placeholder">Jenna is picking out this week's book. Check back soon! 📚</p>`; return; }
-  let b = null;
-  for (let k = 0; k < BOOKS.length; k++) { const c = pick(BOOKS, weekIdx + k); if (!skipped.includes(c.title)) { b = c; break; } }
-  if (!b) {
-    $('book').innerHTML = `<p class="placeholder">You've read them all! Ask Jenna for more. 📚</p><button class="skip-btn" id="bookReset" type="button">Start the list over</button>`;
-    $('bookReset').addEventListener('click', () => { store.set(key, []); renderBook(); });
-    return;
-  }
-  const q = encodeURIComponent(b.title + ' ' + b.author.split('&')[0].trim());
-  $('book').innerHTML = `<div class="book-row">
-      <div class="book-cover" id="bookCover"><span>${esc(b.title)}</span></div>
-      <div><h3 style="border:none;margin:0;padding:0">${esc(b.title)}</h3><p class="muted" style="margin:0">by ${esc(b.author)}</p></div>
-    </div>
-    <p style="margin:10px 0">${esc(b.why)}</p>
-    <div class="buy-row">
-      <a class="buy-btn" href="https://www.amazon.com/s?k=${q}&i=stripbooks" target="_blank" rel="noopener">🛒 Amazon</a>
-      <a class="buy-btn" href="https://www.thriftbooks.com/browse/?b.search=${q}" target="_blank" rel="noopener">📚 ThriftBooks</a>
-    </div>
-    <button class="skip-btn" id="bookSkip" type="button">📖 Already read it, show me another</button>`;
-  loadCover(b);
-  $('bookSkip').addEventListener('click', () => { skipped.push(b.title); store.set(key, skipped); renderBook(); });
-}
-
-/* ---------- News ---------- */
-// First choice: data/news.json, refreshed every hour by the GitHub Action.
-// Backup: fetch the feeds live in the browser.
-const gnews = q => `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=en-US&gl=US&ceid=US:en`;
-const FEEDS = {
-  maineLocal: { title: "Old Orchard Beach", url: gnews('"Old Orchard Beach" OR Saco OR Biddeford when:7d') },
-  flLocal:    { title: "New Smyrna Beach",  url: gnews('"New Smyrna Beach" OR "Volusia County" when:7d') },
-  maine:      { title: "Around Maine",      url: gnews('Maine when:2d') },
-  florida:    { title: "Around Florida",    url: gnews('Florida when:2d') },
-  denver:     { title: "Denver",            url: gnews('Denver when:2d') },
-  national:   { title: "National",          url: 'https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en' },
-};
-const loadJSON = async path => { try { const r = await fetch(path + '?t=' + Date.now()); if (r.ok) return await r.json(); } catch (e) {} return null; };
-const newsData = loadJSON('data/news.json');
-async function fetchFeedLive(url) {
-  try {
-    const r = await fetch('https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent(url));
-    const j = await r.json();
-    if (j.status === 'ok' && j.items && j.items.length) return j.items.map(i => ({ title: i.title, link: i.link }));
-  } catch (e) {}
-  try {
-    const r = await fetch('https://api.allorigins.win/raw?url=' + encodeURIComponent(url));
-    const xml = new DOMParser().parseFromString(await r.text(), 'text/xml');
-    return [...xml.querySelectorAll('item')].map(i => ({ title: i.querySelector('title')?.textContent || '', link: i.querySelector('link')?.textContent || '#' }));
-  } catch (e) {}
-  return [];
-}
-async function renderNews(listId, headId, key, count) {
-  const feed = FEEDS[key];
-  if (headId) $(headId).textContent = feed.title;
-  const data = await newsData;
-  let items = data && data.feeds && data.feeds[key] && data.feeds[key].length ? data.feeds[key] : await fetchFeedLive(feed.url);
-  const seen = new Set(); const out = [];
-  for (const it of items) {
-    let title = it.title || '', src = it.source || '';
-    const cut = title.lastIndexOf(' - ');
-    if (cut > 0) { if (!src) src = title.slice(cut + 3); title = title.slice(0, cut); }
-    if (!title || seen.has(title)) continue; seen.add(title);
-    out.push(`<li><a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(title)}</a><span class="src">${esc(src)}</span></li>`);
-    if (out.length >= count) break;
-  }
-  $(listId).innerHTML = out.join('') || '<li class="muted">The news is taking a beach day. Try again later.</li>';
-}
-const [locA, locB, regA, regB] = inFlorida ? ['flLocal', 'maineLocal', 'florida', 'maine'] : ['maineLocal', 'flLocal', 'maine', 'florida'];
-renderNews('localA', 'localA-h', locA, 4);
-renderNews('localB', 'localB-h', locB, 4);
-renderNews('regionA', 'regionA-h', regA, 4);
-renderNews('regionB', 'regionB-h', regB, 4);
-renderNews('national', null, 'national', 6);
-renderNews('denverNews', null, 'denver', 4);
-
-/* ---------- Denver weather ---------- */
-(async function denverWeather() {
-  try {
-    const u = 'https://api.open-meteo.com/v1/forecast?latitude=39.7392&longitude=-104.9903&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min&temperature_unit=fahrenheit&timezone=America%2FDenver&forecast_days=6';
-    const j = await (await fetch(u)).json();
-    const w = WX[j.current.weather_code] || ['🌡️', ''];
-    $('denverWx').innerHTML = `<span class="btemp">${w[0]} ${Math.round(j.current.temperature_2m)}°</span> ${w[1]} · High ${Math.round(j.daily.temperature_2m_max[0])}° · Low ${Math.round(j.daily.temperature_2m_min[0])}°`;
-    $('denverFc').innerHTML = j.daily.time.slice(1, 6).map((t, i) => {
-      const d = new Date(t + 'T12:00:00'); const e = WX[j.daily.weather_code[i + 1]] || ['🌡️', ''];
-      return `<div><b>${d.toLocaleDateString('en-US', { weekday: 'short' })}</b><span class="e">${e[0]}</span>${Math.round(j.daily.temperature_2m_max[i + 1])}° / ${Math.round(j.daily.temperature_2m_min[i + 1])}°</div>`;
-    }).join('');
-  } catch (e) { $('denverWx').textContent = 'Denver weather is napping. Try again later.'; }
-})();
-
-/* ---------- Ringo Photo of the Day ---------- */
-(async function ringo() {
-  const el = $('ringo');
-  const cacheKey = 'dailygale-ringo-list';
-  let cached = store.get(cacheKey);
-  let files = cached && cached.day === isoDay(today) ? cached.files : null;
-  if (!files) {
-    try {
-      const r = await fetch(`https://api.github.com/repos/${RINGO_REPO}/contents/${RINGO_FOLDER}`);
-      const j = await r.json();
-      files = (Array.isArray(j) ? j : []).filter(f => f.type === 'file' && /\.(jpe?g|png|gif|webp)$/i.test(f.name))
-        .sort((a, b) => a.name.localeCompare(b.name)).map(f => ({ name: f.name, url: f.download_url }));
-      if (files.length) store.set(cacheKey, { day: isoDay(today), files });
-    } catch (e) { files = cached ? cached.files : []; }
-  }
-  if (!files || !files.length) { el.innerHTML = '<p class="placeholder">Ringo is getting his photo taken. Check back soon! 🐾</p>'; return; }
-  const f = pick(files, dayIdx);
-  const base = f.name.replace(/\.[^.]+$/, '');
-  const caption = /^(img|dsc|pxl|photo|image)[_-]?\d/i.test(base) || /^\d+$/.test(base) ? '' : base.replace(/[-_]+/g, ' ').replace(/^./, c => c.toUpperCase());
-  el.innerHTML = `<div class="ringo-frame"><img src="${esc(f.url)}" alt="Ringo" loading="lazy"></div>${caption ? `<p class="ringo-cap">${esc(caption)}</p>` : ''}`;
-})();
-
-/* ---------- Game of the Week (with "Already have it" skip) ---------- */
-function renderGame() {
-  const key = 'dailygale-games-skipped';
-  const skipped = store.get(key) || [];
-  let g = null;
-  for (let k = 0; k < GAMES.length; k++) { const c = pick(GAMES, weekIdx + k); if (!skipped.includes(c.name)) { g = c; break; } }
-  if (!g) {
-    $('game').innerHTML = `<p class="placeholder">You've got them all! Ask Jenna for more. 🎲</p><button class="skip-btn" id="gameReset" type="button">Start the list over</button>`;
-    $('gameReset').addEventListener('click', () => { store.set(key, []); renderGame(); });
-    return;
-  }
-  const q = encodeURIComponent(g.name + ' game');
-  $('game').innerHTML = `<h3 style="border:none;margin:0;padding:0;font-size:24px">🎲 ${esc(g.name)}</h3>
-    <p class="muted" style="margin:2px 0 8px">${esc(g.info)}</p>
-    <p style="margin:0 0 10px">${esc(g.why)}</p>
-    <div class="buy-row">
-      <a class="buy-btn" href="https://www.youtube.com/results?search_query=${encodeURIComponent('how to play ' + g.name)}" target="_blank" rel="noopener">▶ How to play</a>
-      <a class="buy-btn" href="https://www.amazon.com/s?k=${q}" target="_blank" rel="noopener">🛒 Amazon</a>
-    </div>
-    <button class="skip-btn" id="gameSkip" type="button">Already have it, show me another</button>`;
-  $('gameSkip').addEventListener('click', () => { skipped.push(g.name); store.set(key, skipped); renderGame(); });
-}
-renderGame();
-
-/* ---------- Beach: weather, sun, tides, week ahead ---------- */
-const BEACHES = [
-  { key: 'fl', name: 'New Smyrna Beach', lat: 29.026, lon: -80.927, station: '8721164' },
-  { key: 'me', name: 'Old Orchard Beach', lat: 43.517, lon: -70.377, station: '8418557' },
+/* Preview games (sample); the hosted paper gets real schedules in news.json */
+const day=n=>{const d=new Date(now);d.setDate(d.getDate()+n);d.setHours(19,0,0,0);return d.toISOString()};
+PREVIEW.games=[
+ {team:'Bruins',sample:1,last:{home:true,opp:'Capitals',us:'7',them:'5',won:true,detail:'Final',date:day(-2)},next:[{date:day(1),home:false,opp:'Panthers',city:'Sunrise, FL',tv:'NESN'},{date:day(3),home:false,opp:'Lightning',city:'Tampa, FL',tv:'ESPN+'},{date:day(5),home:true,opp:'Maple Leafs',city:'Boston, MA',tv:'NESN'}]},
+ {team:'Celtics',sample:1,last:{home:false,opp:'Warriors',us:'87',them:'88',won:false,detail:'Final',date:day(-1)},next:[{date:day(2),home:true,opp:'Wizards',city:'Boston, MA',tv:'NBCSB'},{date:day(4),home:true,opp:'Knicks',city:'Boston, MA',tv:'ESPN'}]},
+ {team:'Patriots',sample:1,last:{home:true,opp:'Chargers',us:'24',them:'17',won:true,detail:'Final',date:day(-3)},next:[{date:day(4),home:false,opp:'Bills',city:'Orchard Park, NY',tv:'CBS'}]},
+ {team:'Red Sox',sample:1,last:null,next:[]}
 ];
-if (!inFlorida) BEACHES.reverse();
-const WX = { 0:['☀️','Clear'],1:['🌤️','Mostly clear'],2:['⛅','Partly cloudy'],3:['☁️','Cloudy'],45:['🌫️','Foggy'],48:['🌫️','Foggy'],
-  51:['🌦️','Light drizzle'],53:['🌦️','Drizzle'],55:['🌧️','Drizzle'],61:['🌦️','Light rain'],63:['🌧️','Rain'],65:['🌧️','Heavy rain'],
-  71:['🌨️','Light snow'],73:['🌨️','Snow'],75:['❄️','Heavy snow'],77:['🌨️','Snow grains'],80:['🌦️','Showers'],81:['🌧️','Showers'],82:['⛈️','Heavy showers'],
-  85:['🌨️','Snow showers'],86:['❄️','Snow showers'],95:['⛈️','Thunderstorms'],96:['⛈️','Thunderstorms'],99:['⛈️','Thunderstorms'] };
-const fmtTime = s => { const d = new Date(s.replace(' ', 'T')); return d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }).replace(':00', '').replace(' AM', 'a').replace(' PM', 'p'); };
-$('beachCards').innerHTML = BEACHES.map(b => `<div class="bcard">
-  <div class="bhead"><h3>${b.name}</h3><span class="btemp" id="t-${b.key}"></span></div>
-  <div class="bline" id="wx-${b.key}">Checking the sky…</div>
-  <div class="bline" id="sun-${b.key}"></div>
-  <div class="chips" id="tide-${b.key}"><span class="bline">Checking the tides…</span></div>
-  <div class="fc" id="fc-${b.key}"></div></div>`).join('');
-BEACHES.forEach(async b => {
-  try {
-    const u = `https://api.open-meteo.com/v1/forecast?latitude=${b.lat}&longitude=${b.lon}&current=temperature_2m,weather_code,wind_speed_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,sunrise,sunset&temperature_unit=fahrenheit&wind_speed_unit=mph&timezone=America%2FNew_York&forecast_days=6`;
-    const j = await (await fetch(u)).json();
-    const w = WX[j.current.weather_code] || ['🌡️', ''];
-    $('t-' + b.key).textContent = `${w[0]} ${Math.round(j.current.temperature_2m)}°`;
-    $('wx-' + b.key).textContent = `${w[1]} · High ${Math.round(j.daily.temperature_2m_max[0])}° · Low ${Math.round(j.daily.temperature_2m_min[0])}° · Wind ${Math.round(j.current.wind_speed_10m)} mph`;
-    $('sun-' + b.key).textContent = `🌅 Sunrise ${fmtTime(j.daily.sunrise[0])}   🌇 Sunset ${fmtTime(j.daily.sunset[0])}`;
-    $('fc-' + b.key).innerHTML = j.daily.time.slice(1, 6).map((t, i) => {
-      const d = new Date(t + 'T12:00:00'); const e = WX[j.daily.weather_code[i + 1]] || ['🌡️', ''];
-      return `<div><b>${d.toLocaleDateString('en-US', { weekday: 'short' })}</b><span class="e">${e[0]}</span>${Math.round(j.daily.temperature_2m_max[i + 1])}° / ${Math.round(j.daily.temperature_2m_min[i + 1])}°</div>`;
-    }).join('');
-  } catch (e) { $('wx-' + b.key).textContent = 'Weather is napping. Try again later.'; }
-  try {
-    const u = `https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=TheDailyGail&begin_date=${ymd(today)}&end_date=${ymd(today)}&datum=MLLW&station=${b.station}&time_zone=lst_ldt&units=english&interval=hilo&format=json`;
-    const j = await (await fetch(u)).json();
-    const now = new Date(); let marked = false;
-    $('tide-' + b.key).innerHTML = j.predictions.map(p => {
-      const t = new Date(p.t.replace(' ', 'T'));
-      const isNext = !marked && t > now && isoDay(today) === isoDay(now);
-      if (isNext) marked = true;
-      return `<span class="chip${isNext ? ' next' : ''}">${p.type === 'H' ? '🌊 High' : '🐚 Low'} ${fmtTime(p.t)}</span>`;
-    }).join('');
-  } catch (e) { $('tide-' + b.key).innerHTML = '<span class="bline">Tides unavailable right now.</span>'; }
-});
 
-/* ---------- Calendar ---------- */
-(function calendar() {
-  const nth = (y, m, dow, n) => { const d = new Date(y, m, 1); const off = (dow - d.getDay() + 7) % 7; return 1 + off + (n - 1) * 7; };
-  const lastDow = (y, m, dow) => { const d = new Date(y, m + 1, 0); return d.getDate() - ((d.getDay() - dow + 7) % 7); };
-  function eventsFor(y, m) {
-    const ev = {}; const add = (day, name, emoji) => (ev[day] = ev[day] || []).push({ name, emoji });
-    BIRTHDAYS.forEach(b => { if (b.month - 1 === m) add(b.day, b.name, '🎂'); });
-    COUNTDOWNS.forEach(c => {
-      if (c.yearly) { if (c.month - 1 === m) add(c.day, c.name, '🎄'); }
-      else { const d = new Date(c.date + 'T00:00:00'); if (d.getFullYear() === y && d.getMonth() === m) add(d.getDate(), c.name, '⏳'); }
-    });
-    IMPORTANT_DAYS.forEach(i => {
-      if (i.date) { const d = new Date(i.date + 'T00:00:00'); if (d.getFullYear() === y && d.getMonth() === m) add(d.getDate(), i.name, i.emoji || '⭐'); }
-      else if (i.month - 1 === m) add(i.day, i.name, i.emoji || '⭐');
-    });
-    const H = [
-      [0, 1, "New Year's Day", '🎆'], [1, 14, "Valentine's Day", '❤️'], [2, 17, "St. Patrick's Day", '☘️'],
-      [6, 4, 'Fourth of July', '🎇'], [9, 31, 'Halloween', '🎃'], [11, 24, 'Christmas Eve', '🎁'], [11, 31, "New Year's Eve", '🥂'],
-      [4, nth(y, 4, 0, 2), "Mother's Day", '💐'], [5, nth(y, 5, 0, 3), "Father's Day", '👔'],
-      [4, lastDow(y, 4, 1), 'Memorial Day', '🇺🇸'], [8, nth(y, 8, 1, 1), 'Labor Day', '🏖️'], [10, nth(y, 10, 4, 4), 'Thanksgiving', '🦃'],
-    ];
-    H.forEach(([hm, d, n, e]) => { if (hm === m && !(ev[d] || []).some(x => x.name === n)) add(d, n, e); });
-    return ev;
-  }
-  let viewY = today.getFullYear(), viewM = today.getMonth(), selDay = today.getDate();
-  function draw() {
-    const ev = eventsFor(viewY, viewM);
-    $('calTitle').textContent = new Date(viewY, viewM, 1).toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
-    let html = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].map(d => `<div class="cal-dow">${d}</div>`).join('');
-    const first = new Date(viewY, viewM, 1).getDay(), days = new Date(viewY, viewM + 1, 0).getDate();
-    for (let i = 0; i < first; i++) html += '<div class="cal-day empty"></div>';
-    for (let d = 1; d <= days; d++) {
-      const isToday = viewY === today.getFullYear() && viewM === today.getMonth() && d === today.getDate();
-      const list = ev[d] || [];
-      html += `<button type="button" class="cal-day${isToday ? ' today' : ''}${d === selDay ? ' sel' : ''}${list.length ? ' has' : ''}" data-d="${d}">
-        <span class="num">${d}</span>${list.map(e => `<span class="cal-ev">${e.emoji} ${esc(e.name.replace(/'s birthday$/, ''))}</span>`).join('')}</button>`;
-    }
-    $('calGrid').innerHTML = html;
-    $('calGrid').querySelectorAll('.cal-day[data-d]').forEach(b => b.addEventListener('click', () => { selDay = +b.dataset.d; draw(); }));
-    const sel = ev[selDay] || [];
-    const label = new Date(viewY, viewM, selDay).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
-    $('calDetail').innerHTML = `<strong>${label}</strong>` + (sel.length
-      ? `<ul style="list-style:none;padding:0;margin:4px 0 0">${sel.map(e => `<li>${e.emoji} ${esc(e.name)}</li>`).join('')}</ul>`
-      : `<p class="muted" style="margin:4px 0 0">Nothing on the calendar. A good day to craft!</p>`);
-  }
-  const move = n => { viewM += n; if (viewM < 0) { viewM = 11; viewY--; } if (viewM > 11) { viewM = 0; viewY++; } selDay = 1; draw(); };
-  $('calPrev').addEventListener('click', () => move(-1));
-  $('calNext').addEventListener('click', () => move(1));
-  $('calToday').addEventListener('click', () => { viewY = today.getFullYear(); viewM = today.getMonth(); selDay = today.getDate(); draw(); });
-  draw();
-})();
+/* ---- Fact of the day ---- */
+const FACTS=[
+ 'Bobby Orr’s famous flying goal won the Bruins the Stanley Cup in overtime on May 10, 1970, against the St. Louis Blues.',
+ 'Water skiing was invented in 1922 by 18-year-old Ralph Samuelson, who strapped boards to his feet on Lake Pepin in Minnesota.',
+ 'The highest possible cribbage hand is 29: three fives and the jack of the fourth suit, with the matching five cut.',
+ 'Cribbage is credited to the English poet Sir John Suckling, who devised it in the early 1600s.',
+ 'A cribbage board that belonged to submarine commander Dick O’Kane is passed to the oldest active submarine in the U.S. Navy’s Pacific Fleet.',
+ 'Willie O’Ree broke the NHL’s color barrier playing for the Bruins on January 18, 1958.',
+ 'The Bruins won their first Stanley Cup in 1929.',
+ 'Fenway Park opened on April 20, 1912, just five days after the Titanic sank, so the new ballpark barely made the front pages.',
+ 'Boston Common, set aside in 1634, is the oldest public park in the United States. Colonists once grazed cows on it.',
+ 'New Smyrna Beach began in 1768 as a British colony of about 1,400 settlers from Minorca, Greece and Italy.',
+ 'Ponce de Leon Inlet Lighthouse, across the inlet from New Smyrna Beach, stands 175 feet tall, the tallest lighthouse in Florida.',
+ 'Cypress Gardens in Winter Haven, Fla., became famous for its water-ski shows, earning it the nickname Water Ski Capital of the World.',
+ 'Maine grows more wild blueberries than anywhere else in the United States.',
+ 'Early land speed records were set on the hard-packed sand between Ormond Beach and Daytona, which is why Daytona is called the birthplace of speed.',
+ 'The Boston Marathon, first run in 1897, is the world’s oldest annual marathon.',
+ 'Maine was part of Massachusetts until 1820, when it became the 23rd state under the Missouri Compromise.',
+ 'The first naval battle of the American Revolution was fought off Machias, Maine, in June 1775.',
+ 'St. Augustine, founded in 1565, is the oldest continuously inhabited European-founded city in the continental United States.',
+ 'Boston Latin School, founded in 1635, is the oldest public school in America.',
+ 'John Adams and Thomas Jefferson both died on July 4, 1826, the 50th anniversary of the Declaration of Independence.',
+ 'Spain handed Florida to the United States under the Adams–Onís Treaty, signed in 1819 and in force by 1821.',
+ 'Paul Revere’s ride ended in Lexington; Samuel Prescott was the one who carried the warning on to Concord.'
+];
+$('fact').textContent=FACTS[((dayNum%FACTS.length)+FACTS.length)%FACTS.length];
 
-/* ---------- Patriots ---------- */
-// First choice: data/pats.json from the GitHub Action. Backup: ESPN live.
-async function patsLive() {
-  const team = await (await fetch('https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ne')).json();
-  const sched = await (await fetch('https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ne/schedule')).json();
-  const scoreOf = c => (c.score && typeof c.score === 'object') ? (c.score.displayValue ?? c.score.value) : c.score;
-  const sides = comp => { const us = comp.competitors.find(c => c.team?.abbreviation === 'NE'); return { us, them: comp.competitors.find(c => c !== us) }; };
-  const out = { record: team.team?.record?.items?.[0]?.summary || null, last: null, next: null };
-  const evs = sched.events || [];
-  const done = evs.filter(e => e.competitions?.[0]?.status?.type?.completed);
-  const last = done[done.length - 1];
-  if (last) {
-    const { us, them } = sides(last.competitions[0]);
-    out.last = { date: last.date, home: us.homeAway === 'home', opp: them.team.displayName, us: scoreOf(us), them: scoreOf(them), won: us.winner === true, tie: us.winner !== true && them.winner !== true };
-  }
-  const nx = evs.find(e => !e.competitions?.[0]?.status?.type?.completed && new Date(e.date) > new Date(Date.now() - 4 * 3600000)) || team.team?.nextEvent?.[0];
-  if (nx && !nx.competitions?.[0]?.status?.type?.completed) {
-    const comp = nx.competitions[0]; const { us, them } = sides(comp);
-    out.next = { date: nx.date, home: us.homeAway === 'home', opp: them.team.displayName, venue: comp.venue?.fullName || null, tv: comp.broadcasts?.[0]?.media?.shortName || comp.broadcasts?.[0]?.names?.[0] || null };
-  }
-  return out;
+/* ---- This day in history ---- */
+const HIST_DEC8=[
+ ['1765','Eli Whitney, inventor of the cotton gin, is born in Westborough, Massachusetts.'],
+ ['1863','President Lincoln issues his Proclamation of Amnesty and Reconstruction, offering pardons to Confederates who swear loyalty to the Union.'],
+ ['1886','The American Federation of Labor is founded in Columbus, Ohio, with Samuel Gompers as its first president.'],
+ ['1941','The day after Pearl Harbor, President Roosevelt calls December 7 “a date which will live in infamy,” and Congress declares war on Japan.'],
+ ['1980','John Lennon is shot and killed outside the Dakota apartment building in New York City.'],
+ ['1987','Ronald Reagan and Mikhail Gorbachev sign the INF Treaty at the White House, eliminating a whole class of nuclear missiles.'],
+ ['1991','Leaders of Russia, Ukraine and Belarus sign the Belovezha Accords, declaring that the Soviet Union has ceased to exist.']
+];
+const showHist=rows=>{$('hist').innerHTML=rows.map(([y,t])=>`<li><span class="yr">${esc(y)}</span><span>${esc(t)}</span></li>`).join('')};
+$('histTitle').textContent='This Day in History: '+MONTHS[now.getMonth()]+' '+now.getDate();
+if(now.getMonth()===11&&now.getDate()===8)showHist(HIST_DEC8);
+else $('hist').innerHTML='<li><span></span><span class="empty">Today’s history loads once the paper is hosted.</span></li>';
+(async()=>{try{
+  const m=String(now.getMonth()+1).padStart(2,'0'),d=String(now.getDate()).padStart(2,'0');
+  const get=async k=>{try{const r=await fetch(`https://api.wikimedia.org/feed/v1/wikipedia/en/onthisday/${k}/${m}/${d}`);return r.ok?(await r.json())[k]||[]:[]}catch(e){return[]}};
+  const [sel,evs]=await Promise.all([get('selected'),get('events')]);
+  const seen=new Set(),j={selected:[...sel,...evs].filter(e=>{const k=e.year+e.text.slice(0,40);if(seen.has(k))return false;seen.add(k);return true})};
+  const US=/United States|U\.S\.|America|Congress|Continental|Confederat|Union Army|Massachusetts|Boston|Maine|Florida|New York|Virginia|Pennsylvania|Washington|Lincoln|Roosevelt|Supreme Court|White House/;
+  const all=(j.selected||[]).filter(e=>e.year>1500),us=all.filter(e=>US.test(e.text)),rest=all.filter(e=>!US.test(e.text));
+  const pick=us.slice(0,6);for(const e of rest){if(pick.length>=4)break;pick.push(e)}
+  const rows=pick.sort((a,b)=>a.year-b.year).map(e=>[String(e.year),e.text]);
+  if(rows.length){showHist(rows);balance()}
+}catch(e){}})();
+
+/* ---- News rendering ---- */
+let NEWS=PREVIEW;
+const story=s=>{const u=safeUrl(s.url);const t=u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(s.title)}</a>`:esc(s.title);
+ return `<div class="story"><h4>${t}</h4>${s.summary?`<p>${esc(s.summary)}</p>`:''}<span class="src">${esc(s.source)}${s.sample?'<span class="tag">sample</span>':''}</span></div>`};
+const col=(title,sub,items,n,cls='')=>`<div class="col ${cls}"><h3>${esc(title)}${sub?`<small>${esc(sub)}</small>`:''}</h3>${items&&items.length?items.slice(0,n||4).map(story).join(''):'<p class="empty">No new stories this morning.</p>'}</div>`;
+const stack=(parts)=>`<div class="col">${parts.map(([t,items,n])=>`<h3>${esc(t)}</h3>${items&&items.length?items.slice(0,n).map(story).join(''):'<p class="empty">Quiet day.</p>'}`).join('<div style="height:14px"></div>')}</div>`;
+
+const ET={timeZone:'America/New_York'};
+const gameLine=g=>{const d=new Date(g.date);
+ return `<div class="gm"><b>${esc(d.toLocaleDateString('en-US',{...ET,weekday:'short',month:'numeric',day:'numeric'}))} · ${esc(d.toLocaleTimeString('en-US',{...ET,hour:'numeric',minute:'2-digit'}))}</b> ${g.home?'vs.':'at'} ${esc(g.opp)}<br><span>${esc(g.city||g.venue||'')}${g.tv?' · '+esc(g.tv):''}</span></div>`};
+function renderGames(list){
+ $('teams').innerHTML=(list||[]).map(t=>{
+  const L=t.last,last=L?`<p class="last"><span class="wl${L.won?' w':''}">${L.won?'W':'L'} ${esc(L.us)}–${esc(L.them)}</span> ${L.home?'vs.':'at'} ${esc(L.opp)}${L.detail&&L.detail!=='Final'?' ('+esc(L.detail)+')':''}</p>`:'';
+  const nx=(t.next||[]).slice(0,3).map(gameLine).join('');
+  return `<div class="tm"><h3>${esc(t.team)}${t.sample?'<span class="tag">sample</span>':''}</h3>${last}${nx||`<p class="gm"><span>${L?'No games in the next seven days.':'Offseason. Back soon.'}</span></p>`}</div>`}).join('');
 }
-(async function renderPats() {
-  const el = $('pats');
-  let p = await loadJSON('data/pats.json');
-  if (!p || (!p.last && !p.next)) { try { const live = await patsLive(); if (live) p = live; } catch (e) {} }
-  if (p && !p.record && !p.last && !p.next) p = null;
-  if (!p) { el.innerHTML = '<p class="muted">Patriots info is in the locker room. Check back later.</p>'; return; }
-  let html = p.record ? `<p style="margin:0 0 4px"><strong>Record:</strong> ${esc(p.record)}</p>` : '';
-  if (p.next && new Date(p.next.date) > new Date(Date.now() - 4 * 3600000)) {
-    const d = new Date(p.next.date);
-    const days = Math.round((new Date(d.getFullYear(), d.getMonth(), d.getDate()) - today) / DAY);
-    html += `<h3>Next Game</h3>
-      <p class="pats-score" style="margin:0">${p.next.home ? '🏠 vs.' : '✈️ at'} ${esc(p.next.opp)}</p>
-      <p style="margin:2px 0 0">${d.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' })} · ${d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZoneName: 'short' })}</p>
-      <p class="muted" style="margin:2px 0 0">${p.next.home ? 'Home' : 'Away'}${p.next.venue ? ' · ' + esc(p.next.venue) : ''}${p.next.tv ? ' · On ' + esc(p.next.tv) : ''}${days === 0 ? ' · <strong>Game day!</strong>' : days > 0 ? ` · in ${days} day${days === 1 ? '' : 's'}` : ''}</p>`;
+/* The front page fills its left column with extra national stories so it lines up with the right column */
+let ALSO=3;
+/* Filler for the front page never takes the last 5 national or 4 world stories, so those columns stay full */
+const pool=()=>{const s=NEWS.sections||{},n=s.nation||[],w=s.world||[];return [...n.slice(0,Math.max(0,n.length-5)),...w.slice(0,Math.max(0,w.length-4))]};
+function drawAlso(){const s=NEWS.sections||{},also=pool().slice(0,ALSO);
+ const rest=l=>(l||[]).filter(x=>!also.includes(x));
+ $('also').innerHTML=also.map(story).join('');
+ $('nw').innerHTML=col('Nation','Washington & politics',rest(s.nation),6)+col('World','Around the globe',rest(s.world),6);}
+function balance(){
+ if(innerWidth<=820)return;
+ const L=document.querySelector('.front .lead'),A=document.querySelector('.front aside');if(!L||!A)return;
+ const n=pool().length;let guard=0;
+ const ch=e=>{const c=e.lastElementChild;return c?c.getBoundingClientRect().bottom-e.getBoundingClientRect().top:0};
+ while(ch(A)-ch(L)>120&&ALSO+3<=n&&guard++<6){ALSO+=3;drawAlso()}
+}
+let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{ALSO=3;drawAlso();balance()},200)});
+var EXTRAS=false;
+function render(){
+ renderGames(NEWS.games);
+ if(EXTRAS)renderExtras();
+ const L=NEWS.lead||{},s=NEWS.sections||{},u=safeUrl(L.url);
+ const head=u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(L.title)}</a>`:esc(L.title);
+ $('lead').innerHTML=`<p class="kicker">${esc(L.kicker||'Top Story')}</p><h2>${head}</h2>${L.dek?`<p class="dek">${esc(L.dek)}</p>`:''}<p class="by">From ${esc(L.source)}${L.sample?'<span class="tag">sample</span>':''}</p>`;
+ drawAlso();
+ const FL=[col('New Smyrna Beach','Volusia County, Fla.',s.nsb),col('Central Florida','Orlando to the Space Coast',s.florida)],ME=[col('Old Orchard Beach','York County, Me.',s.oob),col('Maine & New England','From Kittery to Boston',s.maine)];
+ $('home').innerHTML=(SOUTH?[FL[0],ME[0],FL[1],ME[1]]:[ME[0],FL[0],ME[1],FL[1]]).join('');
+ $('sports').innerHTML=col('Bruins','Boston’s hockey club',s.bruins,4,'feature')+col('Around the NHL','',s.nhl)+stack([['Celtics',s.celtics,2],['Patriots',s.patriots,2]])+stack([['Red Sox',s.redsox,2],['Golf',s.golf,2]]);
+ renderVideo(NEWS.video);
+ $('denver').innerHTML=(s.denver||[]).length?(s.denver||[]).slice(0,3).map(x=>`<div class="col">${story(x)}</div>`).join(''):'<p class="empty">No Denver stories this morning.</p>';
+ if(NEWS.updated)$('upd').textContent='Updated '+new Date(NEWS.updated).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'});
+}
+render();balance();
+(async()=>{try{const r=await fetch('news.json',{cache:'no-store'});if(!r.ok)return;const j=await r.json();if(j&&j.sections){NEWS=j;$('previewNote').hidden=true;ALSO=3;render();if(typeof showBook==='function')showBook();balance()}}catch(e){}})();
+
+/* ---- Family birthdays (edit birthdays.json to add people) ---- */
+(async()=>{try{
+  const r=await fetch('birthdays.json',{cache:'no-store'});if(!r.ok)return;const list=await r.json();
+  const t0=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+  const ups=list.filter(b=>b&&b.name&&b.month&&b.day).map(b=>{let d=new Date(t0.getFullYear(),b.month-1,b.day);if(d<t0)d=new Date(t0.getFullYear()+1,b.month-1,b.day);return{...b,days:Math.round((d-t0)/864e5)}}).sort((a,b)=>a.days-b.days);
+  if(!ups.length)return;
+  const today=ups.filter(b=>b.days===0),soon=ups.filter(b=>b.days>0&&b.days<=30),next=soon.length?soon:ups.filter(b=>b.days>0).slice(0,2);
+  const when=b=>b.days===1?'Tomorrow':`in ${b.days} days`;
+  let html=today.map(b=>`<p class="big">${/^Tucker\b/.test(b.name)?'Happy birthday to our reader, Tucker!':'Today: happy birthday, '+esc(b.name)+'!'}</p>`).join('');
+  if(next.length)html+=`${today.length?'':`<p style="margin:0 0 4px;font-size:14px;color:var(--soft)">${soon.length?'Coming up this month':'Next up'}</p>`}<ul>${next.map(b=>`<li><span>${esc(b.name)}${b.note?` <span class="src">(${esc(b.note)})</span>`:''} · ${MONTHS[b.month-1].slice(0,3)}. ${b.day}</span><b>${when(b)}</b></li>`).join('')}</ul>`;
+  $('bdayBody').innerHTML=html;$('bday').hidden=false;balance();
+}catch(e){}})();
+
+/* ---- On the Water: the whole day's boating outlook plus the week ahead ---- */
+(async()=>{try{
+  const P=SOUTH?{n:'New Smyrna Beach',lat:29.03,lon:-80.92,mlat:29.03,mlon:-80.86}:{n:'Old Orchard Beach',lat:43.52,lon:-70.38,mlat:43.50,mlon:-70.34};
+  $('wxPlace').textContent=P.n;
+  const w=await (await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${P.lat}&longitude=${P.lon}&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,precipitation_probability,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,wind_speed_10m_max,wind_gusts_10m_max,precipitation_probability_max,sunrise,sunset&temperature_unit=fahrenheit&wind_speed_unit=mph&timezone=auto&forecast_days=7`)).json();
+  let m={};try{m=await (await fetch(`https://marine-api.open-meteo.com/v1/marine?latitude=${P.mlat}&longitude=${P.mlon}&daily=wave_height_max&hourly=sea_surface_temperature&length_unit=imperial&timezone=auto&forecast_days=7`)).json()}catch(e){}
+  const D=w.daily,H=w.hourly,today=D.time[0];
+  WX.home=D.temperature_2m_max[0];renderFace();
+  const SKY=c=>c===0?'Sunny':c===1?'Mostly sunny':c===2?'Partly cloudy':c===3?'Cloudy':c<=48?'Fog':c<=57?'Drizzle':c<=67?'Rain':c<=77?'Snow':c<=82?'Showers':c<=86?'Snow showers':'T-storms';
+  const RATE=(wind,gust,rain,wave)=>(wind<12&&gust<20&&rain<35&&(wave==null||wave<3.5))?'Good':(wind<17&&gust<26&&rain<60&&(wave==null||wave<5))?'Fair':'Rough';
+  const chip=r=>`<span class="rt ${r.toLowerCase()}">${r}</span>`;
+  /* Daytime hours today, 7 AM to 7 PM */
+  const hrs=H.time.map((t,i)=>({t,h:+t.slice(11,13),i})).filter(x=>x.t.startsWith(today)&&x.h>=7&&x.h<=19);
+  const at=(k,x)=>H[k][x.i];
+  const maxOf=k=>Math.max(...hrs.map(x=>at(k,x)));
+  const dWind=Math.round(maxOf('wind_speed_10m')),dLow=Math.round(Math.min(...hrs.map(x=>at('wind_speed_10m',x)))),dGust=Math.round(maxOf('wind_gusts_10m')),dRain=Math.round(maxOf('precipitation_probability'));
+  const waves=(m.daily&&m.daily.wave_height_max)||[];
+  const sstH=(m.hourly&&m.hourly.sea_surface_temperature||[]).filter((v,i)=>v!=null&&m.hourly.time[i].startsWith(today));
+  const sst=sstH.length?Math.round(sstH.reduce((a,b)=>a+b,0)/sstH.length*9/5+32):null;
+  const todayRate=RATE(dWind,dGust,dRain,waves[0]);
+  /* Longest calm stretch of the day */
+  let best=null,run=null;
+  for(const x of hrs){const ok=at('wind_speed_10m',x)<12&&at('wind_gusts_10m',x)<20&&at('precipitation_probability',x)<35;
+    if(ok){run=run?{s:run.s,e:x.h}:{s:x.h,e:x.h}; if(!best||run.e-run.s>best.e-best.s)best={...run}} else run=null}
+  const hr=h=>((h+11)%12+1)+(h<12?' AM':' PM');
+  const cell=(b,s)=>`<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`;
+  $('verdict').innerHTML=`<b>Today for boating: ${chip(todayRate)}</b><span>${best&&best.e>best.s?`Best stretch on the water: ${hr(best.s)} to ${hr(best.e+1)}`:'No calm stretch in the forecast today.'}</span>`;
+  $('wx').innerHTML=cell(`${Math.round(D.temperature_2m_max[0])}° / ${Math.round(D.temperature_2m_min[0])}°`,`${SKY(D.weather_code[0])} today`)
+   +cell(`${dLow}–${dWind} mph`,`Daytime wind, gusts to ${dGust}`)
+   +cell(`${dRain}%`,'Highest chance of rain')
+   +cell(waves[0]!=null?`${waves[0].toFixed(1)} ft`:'—','Biggest waves offshore')
+   +cell(sst!=null?`${sst}°`:'—','Water temperature');
+  $('feel').textContent=todayRate==='Good'?'Light winds and a calm sea: a good day to be out on the boat.':todayRate==='Fair'?'Some chop and breeze at times. Doable, but pick your window.':'Windy, rough or wet. A better day for the clubhouse than the water.';
+  const clock=s=>{const [hh,mm]=s.slice(11,16).split(':').map(Number);return `${(hh+11)%12+1}:${String(mm).padStart(2,'0')} ${hh<12?'AM':'PM'}`};
+  if(D.sunrise&&D.sunset)$('sun').innerHTML=`<b>Sunrise</b> ${esc(clock(D.sunrise[0]))} <span>·</span> <b>Sunset</b> ${esc(clock(D.sunset[0]))}`;
+  $('wk').innerHTML=D.time.map((t,i)=>{const d=new Date(t+'T12:00:00');const r=RATE(D.wind_speed_10m_max[i],D.wind_gusts_10m_max[i],D.precipitation_probability_max[i],waves[i]);
+    return `<div><span class="dn">${i===0?'Today':d.toLocaleDateString('en-US',{weekday:'short'})}</span><span class="hl">${Math.round(D.temperature_2m_max[i])}° / ${Math.round(D.temperature_2m_min[i])}°</span><span class="sk">${SKY(D.weather_code[i])}</span><span class="wd">Wind ${Math.round(D.wind_speed_10m_max[i])} · Rain ${Math.round(D.precipitation_probability_max[i])}%</span>${chip(r)}</div>`}).join('');
+  $('wkWrap').hidden=false;
+  balance();
+}catch(e){}})();
+
+/* ---- Denver weather for the day ---- */
+(async()=>{try{
+  const w=await (await fetch('https://api.open-meteo.com/v1/forecast?latitude=39.74&longitude=-104.99&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,snowfall_sum,wind_speed_10m_max&temperature_unit=fahrenheit&wind_speed_unit=mph&timezone=America%2FDenver&forecast_days=1')).json();
+  const D=w.daily,c=D.weather_code[0];
+  WX.den=D.temperature_2m_max[0];renderFace();
+  const sky=c===0?'Sunny':c===1?'Mostly sunny':c===2?'Partly cloudy':c===3?'Cloudy':c<=48?'Fog':c<=57?'Drizzle':c<=67?'Rain':c<=77?'Snow':c<=82?'Showers':c<=86?'Snow showers':'Thunderstorms';
+  const snow=(D.snowfall_sum[0]||0)/2.54; /* snowfall comes in centimeters; shown in inches */
+  const it=(b,s)=>`<span class="it"><b>${esc(b)}</b><span>${esc(s)}</span></span>`;
+  $('dwx').innerHTML=it(`${Math.round(D.temperature_2m_max[0])}° / ${Math.round(D.temperature_2m_min[0])}°`,sky+' today')
+    +it(`${Math.round(D.precipitation_probability_max[0])}%`,'Chance of rain or snow')
+    +(snow>=0.1?it(`${snow.toFixed(1)}"`,'Expected snow'):'')
+    +it(`${Math.round(D.wind_speed_10m_max[0])} mph`,'Top wind');
+  balance();
+}catch(e){}})();
+
+/* ---- Jenna strip: countdown to the next visit, distance from Jenna, and the snowbird schedule ---- */
+const ymd=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const parseDay=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||'');return m?new Date(+m[1],+m[2]-1,+m[3]):null};
+const longDate=d=>d.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
+let FAMILY={};
+function renderVisit(edit){
+  const t0=parseDay(ymd(now));
+  let mine='';try{mine=localStorage.getItem('tt-visit')||''}catch(e){}
+  const fam=[FAMILY.next_visit,...(Array.isArray(FAMILY.visits)?FAMILY.visits:[])];
+  const opts=[mine,...fam].map(parseDay).filter(d=>d&&d>=t0).sort((a,b)=>a-b);
+  const next=opts[0];
+  if(next&&!edit){
+    const days=Math.round((next-t0)/864e5);
+    $('visit').innerHTML=`<h3>Until you see Jenna</h3>${days===0?'<p class="big">Today!</p><p class="sub">Jenna’s visit starts today.</p>':`<p class="big">${days} <span>${days===1?'day':'days'}</span></p><p class="sub">${esc(longDate(next))}</p>`}<button class="lnk" id="vEdit">Change date</button>`;
+    $('vEdit').addEventListener('click',()=>renderVisit(true));
   } else {
-    html += `<h3>Next Game</h3><p style="margin:0">The season's over. See you in September, Pats! 🏈</p>`;
+    $('visit').innerHTML=`<h3>When will you see Jenna next?</h3><form id="vForm" class="vf"><label for="vDate" class="sr">Date of the next visit</label><input type="date" id="vDate" min="${ymd(now)}" value="${next?ymd(next):''}" required><button type="submit">Start the countdown</button></form>`;
+    $('vForm').addEventListener('submit',e=>{e.preventDefault();const v=$('vDate').value;if(!parseDay(v))return;try{localStorage.setItem('tt-visit',v)}catch(x){}renderVisit(false)});
   }
-  if (p.last) {
-    html += `<h3>Last Game</h3><p class="pats-score" style="margin:0">${p.last.won ? '✅ Win' : p.last.tie ? 'Tie' : '❌ Loss'} ${esc(p.last.us)}–${esc(p.last.them)}</p>
-      <p class="muted" style="margin:2px 0 0">${p.last.home ? 'vs.' : 'at'} ${esc(p.last.opp)} · ${new Date(p.last.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}</p>`;
+}
+function renderDistance(){
+  const J={lat:39.7392,lon:-104.9903},H=SOUTH?{n:'New Smyrna Beach',lat:29.0258,lon:-80.9270}:{n:'Old Orchard Beach',lat:43.5173,lon:-70.3773};
+  const r=x=>x*Math.PI/180,R=3958.8,dLat=r(H.lat-J.lat),dLon=r(H.lon-J.lon);
+  const a=Math.sin(dLat/2)**2+Math.cos(r(J.lat))*Math.cos(r(H.lat))*Math.sin(dLon/2)**2;
+  const mi=Math.round(2*R*Math.asin(Math.sqrt(a))/10)*10;
+  $('dist').innerHTML=`<h3>Distance from Jenna</h3><p class="big">${mi.toLocaleString('en-US')} <span>miles</span></p><p class="sub">Denver to ${esc(H.n)}, as the crow flies</p>`;
+  const tick=()=>{const el=$('jclock');if(el)el.innerHTML='<b>'+esc(new Date().toLocaleTimeString('en-US',{timeZone:'America/Denver',hour:'numeric',minute:'2-digit'}))+'</b> at Jenna’s right now'};
+  tick();setInterval(tick,30000);
+}
+function renderSeason(edit){
+  const fmt=md=>{const [m,d]=md.split('-').map(Number);return new Date(2000,m-1,d).toLocaleDateString('en-US',{month:'short',day:'numeric'})};
+  const nextOf=md=>{const [m,d]=md.split('-').map(Number);let x=new Date(now.getFullYear(),m-1,d);if(x<parseDay(ymd(now)))x=new Date(now.getFullYear()+1,m-1,d);return ymd(x)};
+  if(!edit){
+    $('season').innerHTML=`<h3>Snowbird schedule</h3><p class="sub">Now in <b>${SOUTH?'New Smyrna Beach':'Old Orchard Beach'}</b></p><p class="sub">Heading north: <b>${esc(fmt(SEASON.north))}</b><br>Heading south: <b>${esc(fmt(SEASON.south))}</b></p><button class="lnk" id="sEdit">Change dates</button>`;
+    $('sEdit').addEventListener('click',()=>renderSeason(true));
+  } else {
+    $('season').innerHTML=`<h3>Snowbird schedule</h3><form id="sForm" class="vf col"><label for="sN">Heading north to Old Orchard Beach</label><input type="date" id="sN" value="${nextOf(SEASON.north)}" required><label for="sS">Heading south to New Smyrna Beach</label><input type="date" id="sS" value="${nextOf(SEASON.south)}" required><button type="submit">Save</button></form>`;
+    $('sForm').addEventListener('submit',e=>{e.preventDefault();const n=$('sN').value.slice(5),s=$('sS').value.slice(5);if(!/^\d\d-\d\d$/.test(n)||!/^\d\d-\d\d$/.test(s))return;
+      try{localStorage.setItem('tt-season',JSON.stringify({north:n,south:s}))}catch(x){}location.reload()});
   }
-  el.innerHTML = html;
+}
+renderVisit(false);renderDistance();renderSeason(false);
+(async()=>{try{const r=await fetch('family.json',{cache:'no-store'});if(!r.ok)return;FAMILY=await r.json()||{};if(!document.getElementById('vForm'))renderVisit(false);else if(!$('vDate').value)renderVisit(false)}catch(e){}})();
+
+/* ---- This day in Denver history ---- */
+const DENVER_HIST=[
+ ['01-10','1917','Buffalo Bill Cody dies in Denver. He’s buried on Lookout Mountain, overlooking the city.'],
+ ['02-28','1995','Denver International Airport opens, the largest airport by land area in the United States.'],
+ ['03-18','2003','The great March blizzard buries Denver under about 32 inches of snow.'],
+ ['04-15','1912','Denver’s Margaret Brown, later known as the Unsinkable Molly Brown, survives the sinking of the Titanic.'],
+ ['04-19','1863','The Great Fire sweeps through early Denver, and the town rebuilds in brick.'],
+ ['04-23','1859','The first issue of the Rocky Mountain News is printed, beating a rival paper by about 20 minutes.'],
+ ['05-01','1890','Elitch Gardens opens as a zoo and summer garden on the edge of Denver.'],
+ ['05-19','1864','Cherry Creek floods and sweeps away much of young Denver, including the Rocky Mountain News office.'],
+ ['06-03','1917','Buffalo Bill is laid to rest on Lookout Mountain, west of Denver.'],
+ ['06-05','1983','U2 plays a rainy Red Rocks for its famous concert film Under a Blood Red Sky.'],
+ ['06-15','1941','Red Rocks Amphitheatre is formally dedicated in the foothills west of Denver.'],
+ ['07-07','1908','Denver hosts the Democratic National Convention, its first national convention.'],
+ ['08-01','1876','Colorado becomes the 38th state, nicknamed the Centennial State because it joined 100 years after the Declaration.'],
+ ['08-12','1892','The Brown Palace Hotel opens downtown. It has welcomed nearly every president since Teddy Roosevelt.'],
+ ['08-26','1964','The Beatles play Red Rocks, the only show on their 1964 U.S. tour that didn’t sell out.'],
+ ['10-07','1994','Denver’s first modern light rail line opens downtown.'],
+ ['11-22','1858','Land speculators led by William Larimer found Denver City, naming it after Kansas Territory governor James W. Denver.'],
+ ['12-05','1913','Denver’s biggest snowstorm on record finally ends after dropping more than 45 inches.'],
+ ['12-18','1922','Robbers hold up a Federal Reserve truck outside the Denver Mint and escape with $200,000.'],
+ ['12-20','2006','A pre-Christmas blizzard shuts down Denver International Airport for nearly two days.']
+];
+(()=>{
+  const md=`${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;
+  const hits=DENVER_HIST.filter(x=>x[0]===md);
+  const e=hits.length?hits[0]:DENVER_HIST[((dayNum*5)%DENVER_HIST.length+DENVER_HIST.length)%DENVER_HIST.length];
+  const [m,d]=e[0].split('-').map(Number);
+  $('dhist').innerHTML=`<h3>${hits.length?'This day in Denver history':'From Denver’s history'}</h3><p class="bshd">${MONTHS[m-1]} ${d}, ${e[1]}</p><p class="bsht">${esc(e[2])}</p>`;
 })();
 
-/* ---------- Wordle ---------- */
-(function wordle() {
-  const start = new Date(WORDLE_START + 'T00:00:00');
-  const wIdx = Math.max(0, Math.round((today - start) / DAY));
-  const answer = pick(WORDLE_WORDS, wIdx).toUpperCase();
-  const key = 'dailygale-wordle-' + isoDay(today);
-  const state = store.get(key) || { guesses: [], done: false };
-  let current = '';
-  const board = $('board'), kb = $('keyboard'), msg = $('wmsg');
+/* ---- Ringo photo of the day, from the shared "ringo" folder on GitHub ---- */
+(async()=>{try{
+  const key=now.getFullYear()+'-'+(now.getMonth()+1)+'-'+now.getDate();
+  let list=null;try{list=JSON.parse(localStorage.getItem('tt-ringo')||'null')}catch(e){}
+  if(!list||list.d!==key){
+    const r=await fetch('https://api.github.com/repos/thecolefamily/ringo/contents/photos');if(!r.ok)return;
+    const j=await r.json();
+    list={d:key,f:j.filter(f=>f.type==='file'&&/\.(jpe?g|png|webp|gif)$/i.test(f.name)&&/^https:\/\//.test(f.download_url)).map(f=>[f.name,f.download_url])};
+    try{localStorage.setItem('tt-ringo',JSON.stringify(list))}catch(e){}
+  }
+  if(!list.f.length)return;
+  const hash=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0};
+  const order=list.f.slice().sort((a,b)=>hash(a[0])-hash(b[0]));
+  const [name,url]=order[((dayNum%order.length)+order.length)%order.length];
+  const base=name.replace(/\.[^.]+$/,'');
+  const cap=/^(img|dsc|pxl|photo|image|screenshot)[-_ ]?\d/i.test(base)||/^\d+$/.test(base)?'':base.replace(/[-_]+/g,' ').replace(/^./,c=>c.toUpperCase());
+  $('ringo').innerHTML=`<img src="${esc(url)}" alt="Ringo${cap?': '+esc(cap):''}" loading="lazy">${cap?`<figcaption>${esc(cap)}</figcaption>`:''}`;
+}catch(e){}})();
 
-  function score(g) {
-    const res = Array(5).fill('absent'), counts = {};
-    for (let i = 0; i < 5; i++) { if (g[i] === answer[i]) res[i] = 'correct'; else counts[answer[i]] = (counts[answer[i]] || 0) + 1; }
-    for (let i = 0; i < 5; i++) { if (res[i] !== 'correct' && counts[g[i]] > 0) { res[i] = 'present'; counts[g[i]]--; } }
-    return res;
-  }
-  function draw() {
-    board.innerHTML = '';
-    for (let r = 0; r < 6; r++) {
-      const row = document.createElement('div'); row.className = 'row';
-      const g = state.guesses[r]; const s = g ? score(g) : null;
-      const text = g || (r === state.guesses.length && !state.done ? current : '');
-      for (let c = 0; c < 5; c++) {
-        const t = document.createElement('div');
-        t.className = 'tile' + (s ? ' ' + s[c] : text[c] ? ' filled' : '');
-        t.textContent = text[c] || '';
-        row.appendChild(t);
-      }
-      board.appendChild(row);
-    }
-    const best = {}; const rank = { absent: 1, present: 2, correct: 3 };
-    state.guesses.forEach(g => score(g).forEach((s, i) => { if (!best[g[i]] || rank[s] > rank[best[g[i]]]) best[g[i]] = s; }));
-    kb.querySelectorAll('.key').forEach(k => { const L = k.dataset.k; k.className = 'key' + (L.length > 1 ? ' wide' : '') + (best[L] ? ' ' + best[L] : ''); });
-    if (state.done) {
-      const won = state.guesses[state.guesses.length - 1] === answer;
-      msg.textContent = won ? `🎉 You got it in ${state.guesses.length}! See you tomorrow.` : `Today's word was ${answer}. New puzzle tomorrow!`;
-    }
-  }
-  const rows = ['QWERTYUIOP', 'ASDFGHJKL', 'ENTER ZXCVBNM DEL'];
-  rows.forEach(r => {
-    const div = document.createElement('div'); div.className = 'krow';
-    (r.includes(' ') ? r.split(' ').flatMap((p, i) => i === 1 ? p.split('') : [p]) : r.split('')).forEach(L => {
-      const b = document.createElement('button'); b.className = 'key'; b.dataset.k = L;
-      b.textContent = L === 'DEL' ? '⌫' : L; b.type = 'button';
-      b.addEventListener('click', () => press(L));
-      div.appendChild(b);
-    });
-    kb.appendChild(div);
-  });
-  function press(L) {
-    if (state.done) return;
-    msg.textContent = '';
-    if (L === 'ENTER') {
-      if (current.length < 5) { msg.textContent = 'Need 5 letters'; return; }
-      state.guesses.push(current); current = '';
-      if (state.guesses[state.guesses.length - 1] === answer || state.guesses.length === 6) state.done = true;
-      store.set(key, state);
-    } else if (L === 'DEL') current = current.slice(0, -1);
-    else if (current.length < 5) current += L;
-    draw();
-  }
-  document.addEventListener('keydown', e => {
-    if (e.metaKey || e.ctrlKey) return;
-    if (e.key === 'Enter') press('ENTER');
-    else if (e.key === 'Backspace') press('DEL');
-    else if (/^[a-z]$/i.test(e.key)) press(e.key.toUpperCase());
-  });
-  draw();
+/* ---- Video of the day (picked each morning by the headline script) ---- */
+function renderVideo(v){
+  if(!v||!/^[\w-]{11}$/.test(v.id||''))return;
+  $('vcat').textContent=v.category||'';
+  $('video').innerHTML=`<div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/${v.id}?rel=0" title="${esc(v.title)}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div><p class="vt">${esc(v.title)}</p><p class="src">${esc(v.channel)} · <a href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener">Watch on YouTube</a></p>`;
+}
+
+/* ---- Cribbage tip of the day ---- */
+const TIPS=[
+ 'Don’t throw a five into your opponent’s crib. With sixteen ten-count cards in the deck, it’s the easiest fifteen they’ll ever get.',
+ 'When it’s your own crib, fives and pairs make great discards. You’re feeding your own points.',
+ 'Lead a four or lower. Your opponent can’t make fifteen on the very first card.',
+ 'Avoid leading a five. Any ten, jack, queen or king answers it for fifteen-two.',
+ 'Leading from a pair sets a trap: if your opponent pairs you, you can come back with the third for six.',
+ 'Count in the same order every time (fifteens, pairs, runs, flush, nobs) and you’ll stop missing points.',
+ 'A double run of three (like 3-4-4-5) is worth eight before you even count the fifteens.',
+ 'A hand can never score 19, 25, 26 or 27. That’s why a zero hand is jokingly called a nineteen.',
+ 'Sixteen of the fifty-two cards count as ten. When pegging, assume your opponent is holding one.',
+ 'Hitting exactly 31 pegs two; the last card played pegs one for a go.',
+ 'If a jack is cut as the starter, the dealer pegs two for his heels.',
+ 'The crib only counts a flush when all five cards, starter included, share a suit.',
+ 'Holding cards close in rank (like 6-7-8) keeps your run chances alive no matter what’s cut.',
+ 'Near the end of a game, play to the board: when you’re well ahead, peg safely and close it out.'
+];
+$('tip').textContent=TIPS[((dayNum%TIPS.length)+TIPS.length)%TIPS.length];
+
+/* ---- Book of the Week: a new pick every Monday; "Already read it" skips to the next one on this iPad ---- */
+const BOOKS=[
+ ['Grant','Ron Chernow','Biography','From the author of the Hamilton biography you already loved: the general who won the Civil War and the president who tried to win the peace.'],
+ ['In the Heart of the Sea','Nathaniel Philbrick','Adventure','A Nantucket whaleship rammed by a sperm whale in 1820 and the crew’s desperate months in open boats. The true story behind Moby-Dick.'],
+ ['The Lincoln Lawyer','Michael Connelly','Legal thriller','A sharp defense attorney working out of the back of his Lincoln. For a David Rosenfelt fan, it’s Andy Carpenter with a harder edge.'],
+ ['Killers of the Flower Moon','David Grann','True crime','The 1920s murders of wealthy Osage Nation members and the early FBI case that cracked them open.'],
+ ['Lone Survivor','Marcus Luttrell','Navy SEALs','The SEAL account of Operation Red Wings in Afghanistan, told by the only member of his team to make it home.'],
+ ['John Adams','David McCullough','Biography','The Pulitzer-winning life of the second president, from a Massachusetts farm to the founding of the country.'],
+ ['The Perfect Storm','Sebastian Junger','Adventure','The Gloucester swordfishing boat Andrea Gail and the 1991 nor’easter that swallowed it. New England, boats and the sea.'],
+ ['Black Mass','Dick Lehr & Gerard O’Neill','True crime','Two Boston Globe reporters on Whitey Bulger and the FBI agents who protected him. Pure South Boston.'],
+ ['Dog On It','Spencer Quinn','Mystery','A private-eye series narrated by Chet, the detective’s dog. If you love Rosenfelt’s Tara, you’ll love Chet.'],
+ ['Unbroken','Laura Hillenbrand','Biography','Olympic runner Louis Zamperini’s plane goes down in the Pacific in WWII, and that’s only the beginning.'],
+ ['Extreme Ownership','Jocko Willink & Leif Babin','Navy SEALs','Two SEAL officers from the Battle of Ramadi on the leadership lessons they learned in combat. A natural next read after Goggins.'],
+ ['The Devil in the White City','Erik Larson','True crime','The 1893 Chicago World’s Fair and the serial killer who hunted visitors in its shadow.'],
+ ['Endurance','Alfred Lansing','Adventure','Shackleton’s ship crushed by Antarctic ice and the 28 men who refused to die. A classic survival story.'],
+ ['Steve Jobs','Walter Isaacson','Biography','Isaacson wrote the Elon Musk book too. Same author, same up-close style, a different genius.'],
+ ['Killing Floor','Lee Child','Thriller','The first Jack Reacher novel: a drifter, a small Georgia town and a lot of trouble. Fast and action-forward.'],
+ ['The Boys in the Boat','Daniel James Brown','History','Nine working-class rowers from Washington state chase gold at Hitler’s 1936 Berlin Olympics.'],
+ ['The Game','Ken Dryden','Hockey','The Hall of Fame goalie’s look inside a 1970s Canadiens season. Often called the best hockey book ever written.'],
+ ['The River of Doubt','Candice Millard','Adventure','Teddy Roosevelt nearly dies mapping an unexplored Amazon river after losing the 1912 election.'],
+ ['In Cold Blood','Truman Capote','True crime','The 1959 murder of a Kansas farm family and the two drifters who did it. The book that invented modern true crime.'],
+ ['American Sniper','Chris Kyle','Navy SEALs','The memoir of the most lethal sniper in U.S. military history, four tours in Iraq and the cost at home.'],
+ ['1776','David McCullough','History','Washington’s army through the year the Revolution almost ended before it began, starting with the siege of Boston.'],
+ ['The Terminal List','Jack Carr','Thriller','A former Navy SEAL writes a SEAL commander hunting the people who set up his team. Action from page one.'],
+ ['Into Thin Air','Jon Krakauer','Adventure','A journalist on Everest during the deadly 1996 storm. Gripping and hard to put down.'],
+ ['Master Thieves','Stephen Kurkjian','True crime','The 1990 Isabella Stewart Gardner Museum heist, still unsolved, and the Boston gangsters behind it.'],
+ ['Washington: A Life','Ron Chernow','Biography','Chernow again, this time on the man Hamilton served under. The fullest portrait of Washington in one book.'],
+ ['Shadow Divers','Robert Kurson','Adventure','Two wreck divers find a mystery U-boat off the New Jersey coast and risk everything to identify it.'],
+ ['Mystic River','Dennis Lehane','Thriller','Three boyhood friends from a Boston neighborhood are pulled back together by a murder.'],
+ ['Band of Brothers','Stephen E. Ambrose','History','Easy Company of the 101st Airborne from Normandy to Hitler’s Eagle’s Nest.'],
+ ['The Wager','David Grann','Adventure','A British warship wrecked off Patagonia in 1741, a mutiny, and two groups of survivors with very different stories.'],
+ ['Orr: My Story','Bobby Orr','Hockey','The greatest Bruin tells his own story, from Parry Sound to the flying goal.'],
+ ['Helter Skelter','Vincent Bugliosi','True crime','The prosecutor who convicted Charles Manson walks through the case. One of the bestselling true crime books ever.'],
+ ['Shoe Dog','Phil Knight','Biography','The Nike founder on selling running shoes out of his car. Honest, funny and full of near-disasters.'],
+ ['The Gray Man','Mark Greaney','Thriller','A legendary ex-CIA operative with every hit squad in Europe after him. Nonstop action.'],
+ ['Ghost Soldiers','Hampton Sides','History','The 1945 Army Ranger raid to rescue 500 POWs from a Japanese camp in the Philippines.'],
+ ['Team of Rivals','Doris Kearns Goodwin','Biography','How Lincoln won over the men who ran against him and built his cabinet from them.'],
+ ['I’ll Be Gone in the Dark','Michelle McNamara','True crime','A writer’s obsessive hunt for the Golden State Killer, who was finally arrested two years after her death.'],
+ ['No Easy Day','Mark Owen','Navy SEALs','A firsthand account of the SEAL raid that killed Osama bin Laden.'],
+ ['The Boys of Winter','Wayne Coffey','Hockey','The 1980 Miracle on Ice, player by player.'],
+ ['Dead Wake','Erik Larson','History','The last crossing of the Lusitania, told like a thriller even though you know the ending.'],
+ ['A Time to Kill','John Grisham','Legal thriller','Grisham’s first novel: a Mississippi lawyer defends a father who took justice into his own hands.'],
+ ['Undaunted Courage','Stephen E. Ambrose','Adventure','Meriwether Lewis and the expedition across the continent with Clark.'],
+ ['The Wright Brothers','David McCullough','Biography','Two bicycle makers from Dayton teach the world to fly.'],
+ ['The Lost City of Z','David Grann','Adventure','The explorer Percy Fawcett vanishes in the Amazon in 1925, and Grann follows his trail.'],
+ ['Make Your Bed','William H. McRaven','Navy SEALs','The admiral who oversaw the bin Laden raid on ten lessons from SEAL training. A quick, punchy read.'],
+ ['The Godwulf Manuscript','Robert B. Parker','Mystery','The first Spenser novel. A wisecracking Boston private eye with the same humor as Andy Carpenter.'],
+ ['Destiny of the Republic','Candice Millard','History','President Garfield, the assassin who shot him and the doctors who did more damage than the bullet.'],
+ ['The Splendid and the Vile','Erik Larson','History','Churchill’s first year as prime minister, as the Blitz falls on London.'],
+ ['Born to Run','Christopher McDougall','Adventure','A hidden tribe of Mexican ultrarunners and the race that brought them out. For the endurance side of your Goggins streak.']
+];
+const shelf=(()=>{try{return JSON.parse(localStorage.getItem('tt-read')||'[]')}catch(e){return[]}})();
+const weekNo=Math.floor((new Date(now.getFullYear(),now.getMonth(),now.getDate())-new Date(2026,0,5))/(7*864e5));
+const COVER={'Biography':'#1f3a5f','History':'#5a2a27','Adventure':'#1e4d4a','True crime':'#2b2b2b','Navy SEALs':'#3b4a2a','Thriller':'#6b1f2a','Legal thriller':'#3a2f5a','Mystery':'#4a3b1f','Hockey':'#1f2f4a'};
+function showBook(){
+  let i=((weekNo%BOOKS.length)+BOOKS.length)%BOOKS.length,tries=0;
+  while(shelf.includes(BOOKS[i][0])&&tries++<BOOKS.length)i=(i+1)%BOOKS.length;
+  const [t,a,c,why]=BOOKS[i];
+  const q=encodeURIComponent(t+' '+a);
+  const drawn=`<div class="cover" style="background:${COVER[c]||'#333'}"><span class="ct">${esc(t)}</span><span class="ca">${esc(a)}</span></div>`;
+  const cf=(NEWS.cover_files||{})[t],cv=cf&&/^covers\/[a-z0-9-]+\.jpg$/.test(cf)?cf:'';
+  $('book').innerHTML=`${cv?`<img class="cimg" src="${esc(cv)}" alt="Cover of ${esc(t)}">`:drawn}
+   <div class="bk"><p class="kicker">${esc(c)}</p><h3>${esc(t)}</h3><p class="by">by ${esc(a)}</p><p class="why">${esc(why)}</p>
+   <div class="bbtn"><a class="kb" href="https://www.amazon.com/s?k=${q}&i=digital-text" target="_blank" rel="noopener">Find it on Kindle</a><button id="readIt" class="alt">Already read it</button></div>
+   <p class="src">A new pick every Monday.${shelf.length?` ${shelf.length} already-read ${shelf.length===1?'book':'books'} skipped.`:''}</p></div>`;
+  const im=document.querySelector('#book .cimg');
+  if(im){im.addEventListener('error',()=>{im.outerHTML=drawn});im.addEventListener('load',()=>{if(im.naturalWidth<20)im.outerHTML=drawn})}
+  $('readIt').addEventListener('click',()=>{shelf.push(t);try{localStorage.setItem('tt-read',JSON.stringify(shelf))}catch(e){}showBook()});
+}
+showBook();
+
+/* ---- Tides near his Freedom Boat Club dock (from NOAA, gathered by the headline script) ---- */
+function renderTides(){
+  const T=NEWS.tides||{},list=(SOUTH?T.fl:T.me)||[];
+  const where=SOUTH?'North Causeway, New Smyrna':'Portland Harbor';
+  const todayStr=`${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;
+  const today=list.filter(x=>String(x.t).startsWith(todayStr));
+  const fmt=t=>{const [h,m]=t.slice(11,16).split(':').map(Number);return `${(h+11)%12+1}:${String(m).padStart(2,'0')} ${h<12?'AM':'PM'}`};
+  $('tides').innerHTML=today.length?`<b>Tides at ${esc(where)}:</b> `+today.map(x=>`<span class="tide">${x.type==='H'?'High':'Low'} ${esc(fmt(x.t))} <span>(${Number(x.v).toFixed(1)} ft)</span></span>`).join(''):'';
+}
+
+/* ---- Bruins standings (Atlantic Division) and Boston sports history ---- */
+function renderStandings(){
+  const S=NEWS.standings||[];
+  if(!S.length){$('stand').innerHTML='';return}
+  $('stand').innerHTML=`<h3>Atlantic Division</h3><table class="st"><thead><tr><th>Team</th><th>GP</th><th>W-L-OT</th><th>Pts</th></tr></thead><tbody>${S.map(t=>`<tr${t.abbr==='BOS'?' class="bos"':''}><td>${esc(t.team)}</td><td>${esc(t.gp)}</td><td>${esc(t.w)}-${esc(t.l)}-${esc(t.otl)}</td><td><b>${esc(t.pts)}</b></td></tr>`).join('')}</tbody></table>`;
+}
+const BSH=[
+ ['01-01','2010','The Bruins beat the Flyers 2–1 in overtime at Fenway Park in the NHL Winter Classic, on a goal by Marco Sturm.'],
+ ['01-02','2023','The Bruins beat the Penguins 2–1 in the Winter Classic at Fenway Park, with both goals from Jake DeBrusk.'],
+ ['01-09','1979','The Bruins retire Bobby Orr’s No. 4.'],
+ ['01-18','1958','Willie O’Ree takes the ice for the Bruins in Montreal, breaking the NHL’s color barrier.'],
+ ['01-19','2002','The Snow Bowl: the “tuck rule” call and Adam Vinatieri’s kicks in a Foxborough blizzard beat the Raiders.'],
+ ['02-01','2004','Vinatieri does it again: his late field goal wins Super Bowl XXXVIII over the Panthers.'],
+ ['02-01','2015','Malcolm Butler’s goal-line interception seals Super Bowl XLIX against Seattle.'],
+ ['02-03','2002','Adam Vinatieri’s 48-yard kick as time expires wins the Patriots’ first Super Bowl, over the Rams.'],
+ ['02-03','2019','The Patriots beat the Rams 13–3 in Super Bowl LIII for their sixth title.'],
+ ['02-05','2017','Down 28–3, the Patriots storm back to beat Atlanta in the first overtime Super Bowl.'],
+ ['02-06','2005','The Patriots beat the Eagles in Super Bowl XXXIX, their third title in four years.'],
+ ['03-12','1985','Larry Bird scores a Celtics-record 60 points against the Atlanta Hawks.'],
+ ['04-13','1957','The Celtics win their first NBA championship, beating St. Louis in double overtime in Game 7.'],
+ ['04-15','1965','“Havlicek stole the ball!” John Havlicek’s steal seals Game 7 against the 76ers.'],
+ ['04-16','2000','The Patriots draft a quarterback from Michigan named Tom Brady with the 199th pick.'],
+ ['04-19','1897','The first Boston Marathon is run, making it the world’s oldest annual marathon.'],
+ ['04-20','1912','Fenway Park opens. The Red Sox beat the New York Highlanders 7–6 in 11 innings.'],
+ ['04-29','1986','Roger Clemens strikes out 20 Seattle Mariners at Fenway, a major league record.'],
+ ['05-05','1969','Bill Russell wins his 11th and final title as the Celtics beat the Lakers in Game 7.'],
+ ['05-10','1970','Bobby Orr flies through the air after his overtime goal wins the Stanley Cup against St. Louis.'],
+ ['05-11','1972','The Bruins beat the Rangers in Game 6 to win their second Stanley Cup in three years.'],
+ ['05-13','2013','Down 4–1 in the third period of Game 7, the Bruins rally to beat Toronto in overtime.'],
+ ['05-19','2008','Jon Lester throws a no-hitter against Kansas City at Fenway Park.'],
+ ['05-26','1987','Larry Bird steals Isiah Thomas’s inbound pass and feeds Dennis Johnson for the winning layup.'],
+ ['06-04','1976','The Celtics beat Phoenix in triple overtime in Game 5 of the NBA Finals, often called the greatest game ever played.'],
+ ['06-15','2011','The Bruins win the Stanley Cup in Game 7 in Vancouver, their first in 39 years.'],
+ ['06-17','2008','The Celtics beat the Lakers by 39 points to win banner No. 17.'],
+ ['06-17','2024','The Celtics beat Dallas in Game 5 to raise banner No. 18, the most in NBA history.'],
+ ['08-11','2022','The NBA retires Bill Russell’s No. 6 across the entire league.'],
+ ['09-01','2007','Rookie Clay Buchholz throws a no-hitter against Baltimore in only his second big-league start.'],
+ ['09-10','1999','Pedro Martínez strikes out 17 Yankees and allows one hit in the Bronx.'],
+ ['09-28','1941','Ted Williams plays both games of a doubleheader on the final day to finish at .406.'],
+ ['09-28','1960','Ted Williams homers in the final at-bat of his career at Fenway Park.'],
+ ['09-30','2001','Tom Brady makes his first NFL start, a win over the Colts.'],
+ ['10-01','1967','Yaz and the Impossible Dream Red Sox clinch the pennant on the last day of the season.'],
+ ['10-13','1903','The Boston Americans win the first modern World Series, over Pittsburgh.'],
+ ['10-13','2013','David Ortiz’s grand slam ties Game 2 of the ALCS against Detroit, with Torii Hunter flipping over the bullpen wall.'],
+ ['10-19','1966','Bobby Orr plays his first NHL game for the Bruins, against Detroit.'],
+ ['10-20','2004','The Red Sox finish the comeback from 3–0 down to beat the Yankees in Game 7 of the ALCS.'],
+ ['10-21','1975','Carlton Fisk waves his home run fair in the 12th inning of Game 6 of the World Series.'],
+ ['10-27','2004','The Red Sox sweep the Cardinals to win their first World Series in 86 years.'],
+ ['10-28','2007','The Red Sox sweep Colorado for their second title in four seasons.'],
+ ['10-28','2018','The Red Sox beat the Dodgers in Game 5 for their fourth title since 2004.'],
+ ['10-30','2013','The Red Sox win the World Series at Fenway Park for the first time since 1918.'],
+ ['11-23','1984','Boston College’s Doug Flutie throws his Hail Mary to beat Miami as time expires.'],
+ ['12-29','2007','The Patriots beat the Giants to finish the first 16–0 regular season in NFL history.']
+];
+(()=>{
+  const md=`${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;
+  const hits=BSH.filter(x=>x[0]===md);
+  const e=hits.length?hits[dayNum%hits.length]:BSH[((dayNum*7)%BSH.length+BSH.length)%BSH.length];
+  const [m,d]=e[0].split('-').map(Number);
+  $('bsh').innerHTML=`<h3>${hits.length?'On this day in Boston sports':'From the Boston sports archives'}</h3><p class="bshd">${MONTHS[m-1]} ${d}, ${e[1]}</p><p class="bsht">${esc(e[2])}</p>`;
 })();
+
+/* ---- Dad joke of the day ---- */
+const JOKES=['Why don’t skeletons fight each other? They don’t have the guts.','What do you call a fake noodle? An impasta.','Why did the scarecrow win an award? Because he was outstanding in his field.','How does a penguin build its house? Igloos it together.','Why don’t eggs tell jokes? They’d crack each other up.','What do you call a boat with a hole in the bottom? A sink.','Why did the golfer bring two pairs of pants? In case he got a hole in one.','What did the ocean say to the beach? Nothing, it just waved.','Why can’t a bicycle stand up by itself? It’s two tired.','What do you call a bear with no teeth? A gummy bear.','Why did the hockey player bring string to the game? So he could tie the score.','What’s a hockey player’s favorite drink? Puckberry juice.','Why are fish so smart? They live in schools.','What did the buffalo say when his son left for college? Bison.','Why did the math book look so sad? It had too many problems.','How do you organize a space party? You planet.','What do you call a sleeping bull? A bulldozer.','Why do seagulls fly over the sea? Because if they flew over the bay, they’d be bagels.','What did one wall say to the other? I’ll meet you at the corner.','Why did the coffee file a police report? It got mugged.','What do you call cheese that isn’t yours? Nacho cheese.','Why did the cribbage player bring a ladder? To get to the next level of the board.','What kind of tree fits in your hand? A palm tree.','Why don’t oysters share their pearls? Because they’re shellfish.','What did the pirate say on his 80th birthday? Aye matey.','I only know 25 letters of the alphabet. I don’t know y.','What do you call a factory that makes okay products? A satisfactory.','Why did the boat get a good grade? It was above C level.'];
+function renderJoke(){
+  const j=(NEWS.joke&&NEWS.joke.text)||JOKES[((dayNum%JOKES.length)+JOKES.length)%JOKES.length];
+  const i=j.indexOf('? ');
+  if(i>0&&i<j.length-2){
+    $('joke').innerHTML=`<p class="jq">${esc(j.slice(0,i+1))}</p><button class="jbtn" id="jbtn">Tell me</button><p class="ja" id="ja" hidden>${esc(j.slice(i+2))}</p>`;
+    $('jbtn').addEventListener('click',()=>{$('ja').hidden=false;$('jbtn').hidden=true;balance()});
+  } else $('joke').innerHTML=`<p class="jq">${esc(j)}</p>`;
+}
+
+/* ---- New from David Rosenfelt ---- */
+function renderRosenfelt(){
+  const r=NEWS.rosenfelt;let read=[];try{read=JSON.parse(localStorage.getItem('tt-rosen')||'[]')}catch(e){}
+  if(!r||!r.title||read.includes(r.title)){$('rosen').hidden=true;return}
+  const q=encodeURIComponent(r.title+' David Rosenfelt');
+  $('rosen').innerHTML=`<b>New from David Rosenfelt:</b> <span class="rt2">${esc(r.title)}</span>${r.year?` <span class="src">(${esc(r.year)})</span>`:''} <a class="kb sm" href="https://www.amazon.com/s?k=${q}&i=digital-text" target="_blank" rel="noopener">Find it on Kindle</a><button class="sm" id="rosenRead">Already read it</button>`;
+  $('rosen').hidden=false;
+  $('rosenRead').addEventListener('click',()=>{read.push(r.title);try{localStorage.setItem('tt-rosen',JSON.stringify(read))}catch(e){}$('rosen').hidden=true});
+}
+
+function renderExtras(){renderTides();renderStandings();renderJoke();renderRosenfelt();showBook()}
+EXTRAS=true;renderExtras();balance();
+
+/* ---- Count the Crib ---- */
+let seed=(now.getFullYear()*1000+dayNum+7)>>>0;
+const rnd=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296};
+const deck=[];for(let s=0;s<4;s++)for(let r=1;r<=13;r++)deck.push({r,s});
+for(let i=deck.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]]}
+const hand=deck.slice(0,4),cut=deck[4],all=[...hand,cut];
+const RN=['','A','2','3','4','5','6','7','8','9','10','J','Q','K'],SU=['♠','♥','♦','♣'],NAME=['','Ace','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten','Jack','Queen','King'];
+const card=c=>`<div class="cd${c.s===1||c.s===2?' red':''}" aria-label="${NAME[c.r]} of ${['spades','hearts','diamonds','clubs'][c.s]}"><span class="c">${RN[c.r]}</span><span class="big">${SU[c.s]}</span></div>`;
+$('hand').innerHTML=hand.map(card).join('');$('cut').innerHTML=card(cut);
+const val=c=>Math.min(c.r,10),pc=m=>{let n=0;while(m){n+=m&1;m>>=1}return n};
+const lines=[];let total=0;
+let f=0;for(let m=1;m<32;m++){let t=0;for(let i=0;i<5;i++)if(m>>i&1)t+=val(all[i]);if(t===15)f++}
+if(f){lines.push([`Fifteens (${f})`,f*2]);total+=f*2}
+let p=0;for(let i=0;i<5;i++)for(let j=i+1;j<5;j++)if(all[i].r===all[j].r)p++;
+if(p){lines.push([p===1?'A pair':p===3?'Three of a kind (pair royal)':p===6?'Four of a kind (double pair royal)':`Pairs (${p})`,p*2]);total+=p*2}
+for(const k of [5,4,3]){let n=0;for(let m=1;m<32;m++){if(pc(m)!==k)continue;const rs=all.filter((_,i)=>m>>i&1).map(c=>c.r).sort((a,b)=>a-b);if(rs.every((r,i)=>i===0||r===rs[i-1]+1))n++}
+ if(n){lines.push([n===1?`Run of ${k}`:`${n} runs of ${k}`,n*k]);total+=n*k;break}}
+if(hand.every(c=>c.s===hand[0].s)){const fl=cut.s===hand[0].s?5:4;lines.push([`Flush of ${fl}`,fl]);total+=fl}
+if(hand.some(c=>c.r===11&&c.s===cut.s)){lines.push(['Nobs (jack matching the cut)',1]);total+=1}
+const showCount=()=>{$('brk').innerHTML=(lines.length?lines:[['No points at all',0]]).map(([t,v])=>`<li><span>${esc(t)}</span><b>${v}</b></li>`).join('')+`<li><span><b>Total</b></span><b>${total}</b></li>`;$('brk').hidden=false};
+$('ccheck').addEventListener('click',()=>{const v=$('pts').value.trim();if(v===''){$('cmsg').textContent='Enter your count first.';return}const n=+v;
+ if(total===0&&(n===0||n===19)){$('cmsg').textContent='A nineteen hand! Nothing to peg today.';showCount();return}
+ if(n===total){$('cmsg').textContent=`${total} it is. Peg it, Tucker.`;showCount()}
+ else $('cmsg').textContent=n<total?'You left points on the board. Count again.':'Too many! Muggins would catch that one. Try again.'});
+$('pts').addEventListener('keydown',e=>{if(e.key==='Enter')$('ccheck').click()});
+$('cshow').addEventListener('click',()=>{$('cmsg').textContent='Here’s the count. A new deal arrives tomorrow.';showCount()});
+/* ---- Weekend Discard: pick the two cards to throw; graded on average hand points over every possible cut ---- */
+function scoreHand(hand,cut){
+  const all=[...hand,cut],val=c=>Math.min(c.r,10),pc=m=>{let n=0;while(m){n+=m&1;m>>=1}return n};let t=0;
+  for(let m=1;m<32;m++){let s=0;for(let i=0;i<5;i++)if(m>>i&1)s+=val(all[i]);if(s===15)t+=2}
+  for(let i=0;i<5;i++)for(let j=i+1;j<5;j++)if(all[i].r===all[j].r)t+=2;
+  for(const k of [5,4,3]){let n=0;for(let m=1;m<32;m++){if(pc(m)!==k)continue;const rs=all.filter((_,i)=>m>>i&1).map(c=>c.r).sort((a,b)=>a-b);if(rs.every((r,i)=>i===0||r===rs[i-1]+1))n++}if(n){t+=n*k;break}}
+  if(hand.every(c=>c.s===hand[0].s))t+=cut.s===hand[0].s?5:4;
+  if(hand.some(c=>c.r===11&&c.s===cut.s))t+=1;
+  return t;
+}
+(()=>{
+  const wd=now.getDay();
+  if(!(wd===0||wd===6||location.hash==='#discard'))return;
+  let sd=(now.getFullYear()*1000+dayNum+99)>>>0;const rn=()=>{sd=(sd*1664525+1013904223)>>>0;return sd/4294967296};
+  const dk=[];for(let s=0;s<4;s++)for(let r=1;r<=13;r++)dk.push({r,s});
+  for(let i=dk.length-1;i>0;i--){const j=Math.floor(rn()*(i+1));[dk[i],dk[j]]=[dk[j],dk[i]]}
+  const six=dk.slice(0,6),rest=dk.slice(6);
+  const opts=[];
+  for(let a=0;a<6;a++)for(let b=a+1;b<6;b++){const keep=six.filter((_,i)=>i!==a&&i!==b);let sum=0;for(const c of rest)sum+=scoreHand(keep,c);opts.push({a,b,keep,avg:sum/rest.length})}
+  opts.sort((x,y)=>y.avg-x.avg);
+  $('discard').hidden=false;
+  const sel=new Set();
+  $('six').innerHTML=six.map((c,i)=>card(c).replace('<div class="cd',`<div role="button" tabindex="0" data-i="${i}" class="cd pick`)).join('');
+  const names=k=>k.map(c=>RN[c.r]+SU[c.s]).join(' ');
+  const toggle=el=>{const i=+el.dataset.i;if(sel.has(i))sel.delete(i);else if(sel.size<2)sel.add(i);
+    document.querySelectorAll('#six .pick').forEach(x=>x.classList.toggle('on',sel.has(+x.dataset.i)));$('dthrow').disabled=sel.size!==2};
+  document.querySelectorAll('#six .pick').forEach(el=>{el.addEventListener('click',()=>toggle(el));el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle(el)}})});
+  const show=(mine)=>{
+    const top=opts.slice(0,3).map((o,k)=>`<li><span>${k+1}. Keep ${esc(names(o.keep))}</span><b>${o.avg.toFixed(1)}</b></li>`).join('');
+    let msg='';
+    if(mine){const rank=opts.indexOf(mine)+1;msg=rank===1?`Perfect throw! Your keep averages ${mine.avg.toFixed(1)} points, the best possible.`:`Your keep averages ${mine.avg.toFixed(1)} points, number ${rank} of 15. The best keep averages ${opts[0].avg.toFixed(1)}.`}
+    $('dres').innerHTML=`${msg?`<p class="dmsg">${esc(msg)}</p>`:''}<p class="src">Best keeps, averaged over all 46 possible cuts:</p><ul class="dl">${top}</ul>`;
+  };
+  $('dthrow').addEventListener('click',()=>{const [a,b]=[...sel].sort((x,y)=>x-y);show(opts.find(o=>o.a===a&&o.b===b))});
+  $('dbest').addEventListener('click',()=>show(null));
+})();
+
+
+}
 </script>
 </body>
 </html>
