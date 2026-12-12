@@ -198,6 +198,14 @@ jobs:
 
           print("patriots", json.dumps(pats))
           json.dump(pats, open("data/pats.json", "w"), indent=1)
+
+          # Keep a copy of each day's paper so past editions can be viewed
+          from zoneinfo import ZoneInfo
+          day = datetime.datetime.now(ZoneInfo("America/New_York")).strftime("%Y-%m-%d")
+          os.makedirs("data/archive", exist_ok=True)
+          json.dump(news, open(f"data/archive/news-{day}.json", "w"), indent=1)
+          json.dump(pats, open(f"data/archive/pats-{day}.json", "w"), indent=1)
+          print("archived", day)
           print("done")
           PY
 
