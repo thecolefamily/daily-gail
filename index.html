@@ -307,6 +307,15 @@ body.grinch .fj-big{font-weight:700}
 .wrap.opening .wrap-half.right{transform:translateX(102%)}
 .wrap.opening .ribbon, .wrap.opening .wrap-title{opacity:0}
 .wrap.opening .wrap-center{transform:translate(-50%,-160%) scale(.6); opacity:0}
+.fb-row{display:flex; flex-direction:column; gap:8px; align-items:flex-start; margin-top:6px}
+.daynav{display:flex; justify-content:space-between; align-items:center; gap:10px; margin:-14px 0 16px; position:relative; z-index:1}
+.daynav-btn{font-size:15px; font-weight:700; color:var(--accent); text-decoration:none; background:var(--card); border:1px solid var(--rule); border-radius:20px; padding:6px 14px}
+#dayNote{font-size:15px; text-align:center}
+#dayNote a{color:var(--accent2); font-weight:700}
+.past-banner{background:var(--accent2); color:#fff; border-radius:8px; padding:4px 12px; display:inline-block}
+.skip-btn.done{background:var(--accent); color:#fff; border-color:var(--accent); font-weight:700}
+.flip-msg{font-family:var(--hand-font); font-size:24px; color:var(--accent2); margin:0 0 6px}
+.skip-btn.no{background:#fff; border-style:dashed}
 .skip-btn{background:var(--paper2); border:1px solid var(--rule); border-radius:20px; padding:8px 14px; font-family:inherit; font-size:15px; color:var(--ink); cursor:pointer}
 
 /* ---------- Snow (December only) ---------- */
@@ -369,6 +378,11 @@ body.grinch .fj-big{font-weight:700}
     <div class="tagline" id="tagline">All the news that's fit to crochet</div>
   </header>
   <div class="dateline"><span id="dateText"></span><span id="editionText"></span></div>
+  <div class="daynav">
+    <a class="daynav-btn" id="dayPrev" href="#">‹ Previous day</a>
+    <span id="dayNote"></span>
+    <a class="daynav-btn" id="dayNext" href="#" style="visibility:hidden">Next day ›</a>
+  </div>
 
   <div id="bdayBanner"></div>
 
@@ -906,7 +920,10 @@ const MAHJONG_TIPS = [
    ========================================================= */
 const params = new URLSearchParams(location.search);
 const NOW = params.get('date') ? new Date(params.get('date') + 'T09:00:00') : new Date(); // ?date=2027-01-05 to preview
+const REAL_TODAY = (() => { const n = new Date(); return new Date(n.getFullYear(), n.getMonth(), n.getDate()); })();
 const today = new Date(NOW.getFullYear(), NOW.getMonth(), NOW.getDate());
+const viewingPast = today < REAL_TODAY;
+const wxRange = () => { if (!viewingPast) return '&forecast_days=6'; const e = new Date(today); e.setDate(e.getDate() + 5); return `&start_date=${isoDay(today)}&end_date=${isoDay(e)}`; };
 const DAY = 86400000;
 const EPOCH = new Date(2026, 11, 7); // a Monday
 const dayIdx = Math.max(0, Math.round((today - EPOCH) / DAY));
@@ -921,6 +938,18 @@ const store = {
   get(k){ try { return JSON.parse(localStorage.getItem(k)); } catch(e){ return null; } },
   set(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
 };
+
+/* ---------- Day navigation: go back to earlier papers ---------- */
+(function dayNav() {
+  const go = d => { const u = new URL(location.href); if (d >= REAL_TODAY) u.searchParams.delete('date'); else u.searchParams.set('date', isoDay(d)); return u.pathname + u.search; };
+  const prev = new Date(today); prev.setDate(prev.getDate() - 1);
+  const next = new Date(today); next.setDate(next.getDate() + 1);
+  $('dayPrev').href = go(prev);
+  if (viewingPast) {
+    $('dayNext').href = go(next); $('dayNext').style.visibility = 'visible';
+    $('dayNote').innerHTML = `<span class="past-banner">📰 Past edition</span> &nbsp;<a href="${go(REAL_TODAY)}">Back to today</a>`;
+  }
+})();
 
 /* ---------- First-visit gift wrap ---------- */
 (function giftWrap() {
@@ -1175,9 +1204,6 @@ $('wineFact').textContent = pick(WINE_FACTS, dayIdx);
   $('pattern').innerHTML = `<h3 style="border:none;margin-top:0">${esc(p.name)}</h3>
     <p class="muted" style="margin:0">by ${esc(p.by)} · ${esc(p.level)}</p><p>${esc(p.note)}</p>
     <a class="big-btn" href="${p.url}" target="_blank" rel="noopener">See the pattern</a>`;
-  const f = pick(FLIPS, weekIdx);
-  $('flip').innerHTML = `<h3 style="border:none;margin-top:0">This week: ${esc(f.title)}</h3><p>${esc(f.text)}</p>
-    <p class="muted">Snap a before and after and send them to Jenna! 📸</p>`;
   const v = pick(VIDEOS, dayIdx);
   if (v.id) {
     const id = encodeURIComponent(v.id);
@@ -1194,7 +1220,6 @@ $('wineFact').textContent = pick(WINE_FACTS, dayIdx);
     $('video').innerHTML = `<p style="font-weight:700;font-size:22px;margin:0">${esc(v.title)}</p>
       <a class="big-btn" href="https://www.youtube.com/results?search_query=${encodeURIComponent(v.search)}" target="_blank" rel="noopener">▶ Watch on YouTube</a>`;
   }
-  renderBook();
 })();
 
 /* ---------- Book of the week (with "Already read it" skip) ---------- */
@@ -1212,15 +1237,54 @@ async function loadCover(b) {
   const el = $('bookCover');
   if (url && el) { const img = new Image(); img.alt = b.title + ' cover'; img.onload = () => { el.innerHTML = ''; el.appendChild(img); el.classList.add('has-img'); }; img.src = url; }
 }
+/* ---------- Recommendations that learn from Gail's taps ----------
+   "Already read/have it" = she knows it (counts as a thumbs-up for that kind of book/game).
+   "Not interested" = steer away from that kind. Saved on her iPad. Add ?picks to the address to see her choices. */
+const BOOK_TAGS = {"West with Giraffes": ["heartwarming", "historical", "animals"], "The Frozen River": ["historical", "mystery", "maine"], "The Mystery Guest": ["cozy mystery", "funny"], "Olive Kitteridge": ["literary", "maine", "family"], "Lilac Girls": ["historical", "wwii"], "The Thursday Murder Club": ["cozy mystery", "funny"], "Orphan Train": ["historical", "maine", "heartwarming"], "The Mother-in-Law": ["family suspense", "family"], "News of the World": ["historical", "heartwarming"], "Eleanor Oliphant Is Completely Fine": ["heartwarming", "funny"], "The 100-Year-Old Man Who Climbed Out the Window and Disappeared": ["funny", "quirky"], "The Personal Librarian": ["historical", "true story"], "The Dutch House": ["family", "literary"], "The Lost Apothecary": ["historical", "mystery"], "The Rose Code": ["historical", "wwii", "mystery"], "The Invention of Wings": ["historical", "true story"], "Mr. Penumbra's 24-Hour Bookstore": ["light fantasy", "quirky"], "The Kitchen Front": ["historical", "wwii", "heartwarming"], "The Nature of Fragile Things": ["historical", "family suspense"], "The Housekeeper and the Professor": ["literary", "heartwarming"], "The Light Between Oceans": ["family", "literary"], "The Good Sister": ["family suspense", "family"], "The Paris Library": ["historical", "wwii"], "The Lincoln Highway": ["literary", "adventure"], "The Ocean at the End of the Lane": ["light fantasy"], "The Storied Life of A.J. Fikry": ["heartwarming", "bookish"], "The Covenant of Water": ["family", "literary", "historical"], "Mrs. Harris Goes to Paris": ["heartwarming", "funny"]};
+const GAME_TAGS = {"Patchwork": ["tile", "two-player", "crafty"], "Qwirkle": ["tile", "pattern"], "Hues and Cues": ["party", "crafty"], "Qwixx": ["dice", "quick"], "Just One": ["word", "party", "cooperative"], "Five Crowns": ["card", "rummy"], "Azul": ["tile", "pattern"], "Flip 7": ["card", "quick", "luck"], "Calico": ["tile", "crafty", "pattern"], "Ticket to Ride": ["board", "light strategy"], "Quiddler": ["word", "card"], "Sequence": ["board", "card", "teams"], "Cascadia": ["tile", "pattern"], "SET": ["card", "pattern", "quick"], "Dutch Blitz": ["card", "quick"], "Sushi Go!": ["card", "quick"], "Kingdomino": ["tile", "quick"], "Telestrations": ["party", "drawing"], "Cabo": ["card", "memory", "luck"], "Wavelength": ["party", "teams"], "Hand and Foot": ["card", "rummy"], "Tenzi": ["dice", "quick"], "Spot It!": ["quick", "pattern"], "Golf": ["card", "memory"]};
+function recommender(prefix, items, keyOf, tagsOf, oldSkipKey) {
+  const k = 'dailygale-' + prefix + '-prefs';
+  const load = () => {
+    let p = store.get(k);
+    if (!p) { p = { have: store.get(oldSkipKey) || [], no: [], shown: {}, tags: {} }; }
+    return p;
+  };
+  const save = p => store.set(k, p);
+  const score = (p, it) => (tagsOf(it) || []).reduce((s, t) => s + (p.tags[t] || 0), 0);
+  return {
+    prefs: load,
+    current() {
+      const p = load();
+      const out = new Set([...p.have, ...p.no]);
+      const cur = p.shown[weekIdx];
+      if (cur && !out.has(cur)) { const it = items.find(x => keyOf(x) === cur); if (it) return it; }
+      const earlier = new Set(Object.entries(p.shown).filter(([w]) => +w < weekIdx).map(([, v]) => v));
+      let cands = items.map((it, i) => ({ it, i })).filter(c => !out.has(keyOf(c.it)) && !earlier.has(keyOf(c.it)));
+      if (!cands.length) cands = items.map((it, i) => ({ it, i })).filter(c => !out.has(keyOf(c.it)));
+      if (!cands.length) return null;
+      const n = items.length;
+      cands.sort((a, b) => (score(p, b.it) - score(p, a.it)) || (((a.i - weekIdx) % n + n) % n - ((b.i - weekIdx) % n + n) % n));
+      p.shown[weekIdx] = keyOf(cands[0].it); save(p);
+      return cands[0].it;
+    },
+    mark(it, kind) {
+      const p = load(); const key = keyOf(it);
+      (kind === 'have' ? p.have : p.no).push(key);
+      (tagsOf(it) || []).forEach(t => { p.tags[t] = (p.tags[t] || 0) + (kind === 'have' ? 1 : -0.75); });
+      delete p.shown[weekIdx]; save(p);
+    },
+    reset() { const p = load(); p.have = []; p.no = []; p.shown = {}; save(p); },
+  };
+}
+const bookRec = recommender('books', BOOKS, b => b.title, b => BOOK_TAGS[b.title], 'dailygale-books-skipped');
+const gameRec = recommender('games', GAMES, g => g.name, g => GAME_TAGS[g.name], 'dailygale-games-skipped');
+
 function renderBook() {
-  const key = 'dailygale-books-skipped';
-  const skipped = store.get(key) || [];
   if (!BOOKS.length) { $('book').innerHTML = `<p class="placeholder">Jenna is picking out this week's book. Check back soon! 📚</p>`; return; }
-  let b = null;
-  for (let k = 0; k < BOOKS.length; k++) { const c = pick(BOOKS, weekIdx + k); if (!skipped.includes(c.title)) { b = c; break; } }
+  const b = bookRec.current();
   if (!b) {
-    $('book').innerHTML = `<p class="placeholder">You've read them all! Ask Jenna for more. 📚</p><button class="skip-btn" id="bookReset" type="button">Start the list over</button>`;
-    $('bookReset').addEventListener('click', () => { store.set(key, []); renderBook(); });
+    $('book').innerHTML = `<p class="placeholder">You've been through them all! Ask Jenna for more. 📚</p><button class="skip-btn" id="bookReset" type="button">Start the list over</button>`;
+    $('bookReset').addEventListener('click', () => { bookRec.reset(); renderBook(); });
     return;
   }
   const q = encodeURIComponent(b.title + ' ' + b.author.split('&')[0].trim());
@@ -1233,10 +1297,15 @@ function renderBook() {
       <a class="buy-btn" href="https://www.amazon.com/s?k=${q}&i=stripbooks" target="_blank" rel="noopener">🛒 Amazon</a>
       <a class="buy-btn" href="https://www.thriftbooks.com/browse/?b.search=${q}" target="_blank" rel="noopener">📚 ThriftBooks</a>
     </div>
-    <button class="skip-btn" id="bookSkip" type="button">📖 Already read it, show me another</button>`;
+    <div class="fb-row">
+      <button class="skip-btn" id="bookHave" type="button">📖 Already read it, show me another</button>
+      <button class="skip-btn no" id="bookNo" type="button">🙅 Not interested, show me another</button>
+    </div>`;
   loadCover(b);
-  $('bookSkip').addEventListener('click', () => { skipped.push(b.title); store.set(key, skipped); renderBook(); });
+  $('bookHave').addEventListener('click', () => { bookRec.mark(b, 'have'); renderBook(); });
+  $('bookNo').addEventListener('click', () => { bookRec.mark(b, 'no'); renderBook(); });
 }
+renderBook();
 
 /* ---------- News ---------- */
 // First choice: data/news.json, refreshed every hour by the GitHub Action.
@@ -1251,7 +1320,7 @@ const FEEDS = {
   national:   { title: "National",          url: 'https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en' },
 };
 const loadJSON = async path => { try { const r = await fetch(path + '?t=' + Date.now()); if (r.ok) return await r.json(); } catch (e) {} return null; };
-const newsData = loadJSON('data/news.json');
+const newsData = viewingPast ? loadJSON(`data/archive/news-${isoDay(today)}.json`) : loadJSON('data/news.json');
 async function fetchFeedLive(url) {
   try {
     const r = await fetch('https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent(url));
@@ -1278,7 +1347,8 @@ async function renderNews(listId, headId, key, count) {
   const feed = FEEDS[key];
   if (headId) $(headId).textContent = feed.title;
   const data = await newsData;
-  let items = data && data.feeds && data.feeds[key] && data.feeds[key].length ? data.feeds[key] : await fetchFeedLive(feed.url);
+  if (viewingPast && !(data && data.feeds)) { $(listId).innerHTML = '<li class="muted">This day\'s news wasn\'t saved.</li>'; return; }
+  let items = data && data.feeds && data.feeds[key] && data.feeds[key].length ? data.feeds[key] : (viewingPast ? [] : await fetchFeedLive(feed.url));
   const seen = new Set(); const out = [];
   for (const it of items) {
     let title = it.title || '', src = it.source || '';
@@ -1302,10 +1372,11 @@ renderNews('denverNews', null, 'denver', 4);
 /* ---------- Denver weather ---------- */
 (async function denverWeather() {
   try {
-    const u = 'https://api.open-meteo.com/v1/forecast?latitude=39.7392&longitude=-104.9903&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min&temperature_unit=fahrenheit&timezone=America%2FDenver&forecast_days=6';
+    const u = 'https://api.open-meteo.com/v1/forecast?latitude=39.7392&longitude=-104.9903&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min&temperature_unit=fahrenheit&timezone=America%2FDenver' + wxRange();
     const j = await (await fetch(u)).json();
     const w = WX[j.current.weather_code] || ['🌡️', ''];
-    $('denverWx').innerHTML = `<span class="btemp">${w[0]} ${Math.round(j.current.temperature_2m)}°</span> ${w[1]} · High ${Math.round(j.daily.temperature_2m_max[0])}° · Low ${Math.round(j.daily.temperature_2m_min[0])}°`;
+    const wd = viewingPast ? (WX[j.daily.weather_code[0]] || ['🌡️', '']) : w;
+    $('denverWx').innerHTML = `<span class="btemp">${wd[0]} ${Math.round(viewingPast ? j.daily.temperature_2m_max[0] : j.current.temperature_2m)}°</span> ${wd[1]} · High ${Math.round(j.daily.temperature_2m_max[0])}° · Low ${Math.round(j.daily.temperature_2m_min[0])}°`;
     $('denverFc').innerHTML = j.daily.time.slice(1, 6).map((t, i) => {
       const d = new Date(t + 'T12:00:00'); const e = WX[j.daily.weather_code[i + 1]] || ['🌡️', ''];
       return `<div><b>${d.toLocaleDateString('en-US', { weekday: 'short' })}</b><span class="e">${e[0]}</span>${Math.round(j.daily.temperature_2m_max[i + 1])}° / ${Math.round(j.daily.temperature_2m_min[i + 1])}°</div>`;
@@ -1337,13 +1408,10 @@ renderNews('denverNews', null, 'denver', 4);
 
 /* ---------- Game of the Week (with "Already have it" skip) ---------- */
 function renderGame() {
-  const key = 'dailygale-games-skipped';
-  const skipped = store.get(key) || [];
-  let g = null;
-  for (let k = 0; k < GAMES.length; k++) { const c = pick(GAMES, weekIdx + k); if (!skipped.includes(c.name)) { g = c; break; } }
+  const g = gameRec.current();
   if (!g) {
-    $('game').innerHTML = `<p class="placeholder">You've got them all! Ask Jenna for more. 🎲</p><button class="skip-btn" id="gameReset" type="button">Start the list over</button>`;
-    $('gameReset').addEventListener('click', () => { store.set(key, []); renderGame(); });
+    $('game').innerHTML = `<p class="placeholder">You've been through them all! Ask Jenna for more. 🎲</p><button class="skip-btn" id="gameReset" type="button">Start the list over</button>`;
+    $('gameReset').addEventListener('click', () => { gameRec.reset(); renderGame(); });
     return;
   }
   const q = encodeURIComponent(g.name + ' game');
@@ -1354,10 +1422,49 @@ function renderGame() {
       <a class="buy-btn" href="https://www.youtube.com/results?search_query=${encodeURIComponent('how to play ' + g.name)}" target="_blank" rel="noopener">▶ How to play</a>
       <a class="buy-btn" href="https://www.amazon.com/s?k=${q}" target="_blank" rel="noopener">🛒 Amazon</a>
     </div>
-    <button class="skip-btn" id="gameSkip" type="button">Already have it, show me another</button>`;
-  $('gameSkip').addEventListener('click', () => { skipped.push(g.name); store.set(key, skipped); renderGame(); });
+    <div class="fb-row">
+      <button class="skip-btn" id="gameHave" type="button">🎲 Already have it, show me another</button>
+      <button class="skip-btn no" id="gameNo" type="button">🙅 Not interested, show me another</button>
+    </div>`;
+  $('gameHave').addEventListener('click', () => { gameRec.mark(g, 'have'); renderGame(); });
+  $('gameNo').addEventListener('click', () => { gameRec.mark(g, 'no'); renderGame(); });
 }
 renderGame();
+
+/* ---------- Thrift Flip Challenge: skip it, or mark it done for the next one ---------- */
+const flipRec = recommender('flips', FLIPS, f => f.title, () => [], 'dailygale-flips-none');
+function renderFlip(msg) {
+  const done = flipRec.prefs().have.length;
+  const f = flipRec.current();
+  const trophy = done ? `<p class="muted" style="margin:8px 0 0">🏆 Challenges completed: <strong>${done}</strong></p>` : '';
+  if (!f) {
+    $('flip').innerHTML = `<p class="placeholder">You've done every challenge! Ask Jenna for more. 🎉</p>${trophy}<button class="skip-btn" id="flipReset" type="button">Start the challenges over</button>`;
+    $('flipReset').addEventListener('click', () => { flipRec.reset(); renderFlip(); });
+    return;
+  }
+  $('flip').innerHTML = `${msg ? `<p class="flip-msg">${msg}</p>` : ''}<h3 style="border:none;margin-top:0">This week: ${esc(f.title)}</h3><p>${esc(f.text)}</p>
+    <p class="muted">Snap a before and after and send them to Jenna! 📸</p>
+    <div class="fb-row">
+      <button class="skip-btn done" id="flipDone" type="button">✅ I did it! Next challenge</button>
+      <button class="skip-btn no" id="flipSkip" type="button">🔀 Skip this one</button>
+    </div>${trophy}`;
+  $('flipDone').addEventListener('click', () => { flipRec.mark(f, 'have'); renderFlip('🎉 Nice work! Here\'s your next one.'); });
+  $('flipSkip').addEventListener('click', () => { flipRec.mark(f, 'no'); renderFlip(); });
+}
+renderFlip();
+
+/* ---------- ?picks : a summary of Gail's choices for Jenna ---------- */
+if (new URLSearchParams(location.search).has('picks')) {
+  const lean = t => Object.entries(t).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${esc(k)} ${v > 0 ? '👍' : '👎'}${Math.abs(v)}`).join(' · ') || '—';
+  const list = a => a.length ? a.map(esc).join(', ') : '—';
+  const bp = bookRec.prefs(), gp = gameRec.prefs();
+  const box = document.createElement('section');
+  box.className = 'card'; box.style.marginBottom = '18px';
+  box.innerHTML = `<div class="kicker">For Jenna</div><h2>Gail's Picks So Far</h2>
+    <h3>Books</h3><p style="margin:4px 0"><strong>Already read:</strong> ${list(bp.have)}</p><p style="margin:4px 0"><strong>Not interested:</strong> ${list(bp.no)}</p><p class="muted" style="margin:4px 0">Leaning: ${lean(bp.tags)}</p>
+    <h3>Games</h3><p style="margin:4px 0"><strong>Already has:</strong> ${list(gp.have)}</p><p style="margin:4px 0"><strong>Not interested:</strong> ${list(gp.no)}</p><p class="muted" style="margin:4px 0">Leaning: ${lean(gp.tags)}</p>`;
+  document.querySelector('.tiles').before(box);
+}
 
 /* ---------- Beach: weather, sun, tides, week ahead ---------- */
 const BEACHES = [
@@ -1378,11 +1485,11 @@ $('beachCards').innerHTML = BEACHES.map(b => `<div class="bcard">
   <div class="fc" id="fc-${b.key}"></div></div>`).join('');
 BEACHES.forEach(async b => {
   try {
-    const u = `https://api.open-meteo.com/v1/forecast?latitude=${b.lat}&longitude=${b.lon}&current=temperature_2m,weather_code,wind_speed_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,sunrise,sunset&temperature_unit=fahrenheit&wind_speed_unit=mph&timezone=America%2FNew_York&forecast_days=6`;
+    const u = `https://api.open-meteo.com/v1/forecast?latitude=${b.lat}&longitude=${b.lon}&current=temperature_2m,weather_code,wind_speed_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,sunrise,sunset&temperature_unit=fahrenheit&wind_speed_unit=mph&timezone=America%2FNew_York` + wxRange();
     const j = await (await fetch(u)).json();
-    const w = WX[j.current.weather_code] || ['🌡️', ''];
-    $('t-' + b.key).textContent = `${w[0]} ${Math.round(j.current.temperature_2m)}°`;
-    $('wx-' + b.key).textContent = `${w[1]} · High ${Math.round(j.daily.temperature_2m_max[0])}° · Low ${Math.round(j.daily.temperature_2m_min[0])}° · Wind ${Math.round(j.current.wind_speed_10m)} mph`;
+    const w = viewingPast ? (WX[j.daily.weather_code[0]] || ['🌡️', '']) : (WX[j.current.weather_code] || ['🌡️', '']);
+    $('t-' + b.key).textContent = `${w[0]} ${Math.round(viewingPast ? j.daily.temperature_2m_max[0] : j.current.temperature_2m)}°`;
+    $('wx-' + b.key).textContent = `${w[1]} · High ${Math.round(j.daily.temperature_2m_max[0])}° · Low ${Math.round(j.daily.temperature_2m_min[0])}°` + (viewingPast ? '' : ` · Wind ${Math.round(j.current.wind_speed_10m)} mph`);
     $('sun-' + b.key).textContent = `🌅 Sunrise ${fmtTime(j.daily.sunrise[0])}   🌇 Sunset ${fmtTime(j.daily.sunset[0])}`;
     $('fc-' + b.key).innerHTML = j.daily.time.slice(1, 6).map((t, i) => {
       const d = new Date(t + 'T12:00:00'); const e = WX[j.daily.weather_code[i + 1]] || ['🌡️', ''];
@@ -1478,12 +1585,14 @@ async function patsLive() {
 }
 (async function renderPats() {
   const el = $('pats');
-  let p = await loadJSON('data/pats.json');
-  if (!p || (!p.last && !p.next)) { try { const live = await patsLive(); if (live) p = live; } catch (e) {} }
+  let p = await loadJSON(viewingPast ? `data/archive/pats-${isoDay(today)}.json` : 'data/pats.json');
+  if (!viewingPast && (!p || (!p.last && !p.next))) { try { const live = await patsLive(); if (live) p = live; } catch (e) {} }
+  if (viewingPast && !p) { el.innerHTML = '<p class="muted">This day\'s Patriots report wasn\'t saved.</p>'; return; }
   if (p && !p.record && !p.last && !p.next) p = null;
   if (!p) { el.innerHTML = '<p class="muted">Patriots info is in the locker room. Check back later.</p>'; return; }
   let html = p.record ? `<p style="margin:0 0 4px"><strong>Record:</strong> ${esc(p.record)}</p>` : '';
-  if (p.next && new Date(p.next.date) > new Date(Date.now() - 4 * 3600000)) {
+  const refNow = viewingPast ? new Date(today.getTime() + DAY) : new Date(Date.now() - 4 * 3600000);
+  if (p.next && new Date(p.next.date) > refNow) {
     const d = new Date(p.next.date);
     const days = Math.round((new Date(d.getFullYear(), d.getMonth(), d.getDate()) - today) / DAY);
     html += `<h3>Next Game</h3>
