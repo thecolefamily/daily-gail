@@ -259,18 +259,18 @@ body.grinch .fj-big{font-weight:700}
 .gift-stage{position:relative; min-height:230px; display:flex; align-items:center; justify-content:center}
 .gift-btn{display:inline-block; background:var(--accent2); color:#fff; text-decoration:none; font-weight:700; font-size:22px; padding:18px 28px; border-radius:16px; box-shadow:0 4px 14px rgba(0,0,0,.18)}
 .gift-btn span{display:block; font-weight:400; font-size:16px; margin-top:4px; opacity:.95}
-.present{position:absolute; inset:0; margin:auto; width:230px; height:220px; border:none; background:none; cursor:pointer; padding:0; transition:opacity .6s ease .5s, transform .6s ease .5s}
+.giftbox{position:absolute; inset:0; margin:auto; width:230px; height:220px; border:none; background:none; cursor:pointer; padding:0; transition:opacity .6s ease .5s, transform .6s ease .5s}
 .p-box{position:absolute; left:15px; right:15px; bottom:20px; height:130px; border-radius:6px; background:
   linear-gradient(90deg, transparent 44%, #f2c14e 44%, #f2c14e 56%, transparent 56%), #c8202f; box-shadow:0 8px 18px rgba(0,0,0,.25)}
 .p-lid{position:absolute; left:5px; right:5px; bottom:146px; height:36px; border-radius:6px; z-index:2; background:
   linear-gradient(90deg, transparent 44%, #f2c14e 44%, #f2c14e 56%, transparent 56%), #a8172a; box-shadow:0 4px 8px rgba(0,0,0,.2); transition:transform .7s cubic-bezier(.3,1.6,.6,1)}
 .p-bow{position:absolute; left:50%; bottom:168px; transform:translateX(-50%); font-size:58px; z-index:3; transition:transform .7s cubic-bezier(.3,1.6,.6,1)}
 .p-tag{position:absolute; left:0; right:0; bottom:-6px; font-family:var(--hand-font); font-size:28px; color:var(--accent2)}
-.present:not(.open) .p-box{animation:wiggle 2.6s ease-in-out infinite}
+.giftbox:not(.open) .p-box{animation:wiggle 2.6s ease-in-out infinite}
 @keyframes wiggle{0%,80%,100%{transform:rotate(0)} 84%{transform:rotate(-3deg)} 88%{transform:rotate(3deg)} 92%{transform:rotate(-2deg)} 96%{transform:rotate(2deg)}}
-.present.open .p-lid{transform:translate(70px,-120px) rotate(35deg)}
-.present.open .p-bow{transform:translate(40px,-150px) rotate(40deg)}
-.present.open{opacity:0; transform:scale(.85); pointer-events:none}
+.giftbox.open .p-lid{transform:translate(70px,-120px) rotate(35deg)}
+.giftbox.open .p-bow{transform:translate(40px,-150px) rotate(40deg)}
+.giftbox.open{opacity:0; transform:scale(.85); pointer-events:none}
 .confetti{position:absolute; top:40%; left:50%; font-size:22px; pointer-events:none; animation:pop 1.4s ease-out forwards}
 @keyframes pop{to{transform:translate(var(--dx), var(--dy)) rotate(var(--r)); opacity:0}}
 /* ---------- First-visit gift wrap ---------- */
@@ -546,7 +546,7 @@ body.grinch .fj-big{font-weight:700}
         🎬 Your TikTok Collection from Jenna
         <span>Months of videos that made me think of you ❤️</span>
       </a>
-      <button class="present" id="present" type="button" aria-label="Open your present">
+      <button class="giftbox" id="present" type="button" aria-label="Open your present">
         <span class="p-lid"></span><span class="p-bow">🎀</span><span class="p-box"></span>
         <span class="p-tag">Tap to open!</span>
       </button>
