@@ -1,0 +1,20 @@
+{
+ "updated": "2026-12-19T09:00:07.382069Z",
+ "record": "7-6",
+ "last": {
+  "date": "2026-12-11T01:15Z",
+  "home": true,
+  "opp": "Minnesota Vikings",
+  "us": "9",
+  "them": "10",
+  "won": false,
+  "tie": false
+ },
+ "next": {
+  "date": "2026-12-22T01:15Z",
+  "home": false,
+  "opp": "Kansas City Chiefs",
+  "venue": "Arrowhead Stadium",
+  "tv": "ESPN"
+ }
+}
