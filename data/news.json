@@ -1,7 +1,12 @@
 {
- "updated": "2026-12-26T09:04:57.381972Z",
+ "updated": "2026-12-27T09:08:11.097013Z",
  "feeds": {
   "maineLocal": [
+   {
+    "title": "UNE researchers to study Old Orchard Beach salt marsh",
+    "source": "The Portland Press Herald",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUVc0T043UmhWaURVTkp4a09nUjNDLUhkdDRCem1SOW81U3JjM25oUU15Tjc0eDBCRHNkcURwRnV4WmVjQ3kwTHVNX0hZa0c4ZFMxVHVac21CR1RVM0ZseGZtb1RqYUFHZ3pmS3dDSTg2MUkybXNJQUtfcVVHdDliSFZJTkh1QVE4aUozUmZ4NndoZHhsS2MzTw?oc=5"
+   },
    {
     "title": "UNE project aims to help Old Orchard Beach prepare for rising sea levels",
     "source": "newscentermaine.com",
@@ -11,11 +16,6 @@
     "title": "Annual Lobster Dip in Old Orchard Beach to raise money for Special Olympics",
     "source": "WGME",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY3F1QkVmUWE3SlRCT3VUYUNHTS1ZNHJKMF9Cemd3N3M5WC1aS1lQdS03RnhTOU1xcjZVN3VwVWxtcWVIWDc2YnViVV9mQzJRLUpwdlVYQ2pRUzhTYzU3TWdlZXRrZ2dUa0NQbkRkNTRQZ1Vrb2RSeHdCbG1QWGdnd0J5QlJmaTl6MHJkdE44OUFuYVp4Zi1DYVQ3MkM5NlZqc3pGNW1HU0lxZUE?oc=5"
-   },
-   {
-    "title": "UNE researchers to study Old Orchard Beach salt marsh",
-    "source": "Portland Press Herald - Maine Sunday Telegram",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUVc0T043UmhWaURVTkp4a09nUjNDLUhkdDRCem1SOW81U3JjM25oUU15Tjc0eDBCRHNkcURwRnV4WmVjQ3kwTHVNX0hZa0c4ZFMxVHVac21CR1RVM0ZseGZtb1RqYUFHZ3pmS3dDSTg2MUkybXNJQUtfcVVHdDliSFZJTkh1QVE4aUozUmZ4NndoZHhsS2MzTw?oc=5"
    },
    {
     "title": "Old Orchard Beach Basketball Schedule",
@@ -38,21 +38,26 @@
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUMyUDhmY2UtUzR2eWFTaGNaX2wwd2Fob3h1NllzRXJTU2J2VXQ5SHctbV9JQTFKU0c4blR6bm11bzJMUFhJTWhTaUxkTHlqbThxY3lTQWFDUXlwRHJnT0pvVWpkX1ktNjlfOWY4RFJaUGE0SXhSYnQ5RHl3ZVdfaF82WVBVc2dHaGtjb2ZGMXlEampyQ3JCQm1jUnphVFE?oc=5"
    },
    {
-    "title": "Old Orchard Beach vs Lewiston Girls Basketball - Nov 25, 2026",
-    "source": "Sports Illustrated",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOWV4Q0ZFQTFiZklZOGsybGo0cnpuRTZOOTItWjFxZGs1SC1KaUd0RDFTMm5EZWtuV2RFOTZGaEdkazJJRkhaMVNNOEtYaWlPQTBJaXhPZlloT09MdGE2SXlzWkJIRzVLakIwaG1vbDItZHpTNUdmNE9YRkczMWFuTE1LSER6S2h3UFdvUTZZVzRuMEFmWnpMcnBNQXFkRURPNThVYXd3?oc=5"
+    "title": "Local Spotlight: Kelly Blake",
+    "source": "Saco Bay News",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTSjFEY2Y2QzYyclRqSHpPNGt4dXZfRTBZdjhEYkNyNjMxMlp5VzJWdE5ZUl9JM2I0RW9xeDQ0VzJrUXl2ZTJqdFFrdFVBSWd1SnVZc3BmUGpGdGxMVTFUaXdaakVlUQ?oc=5"
    }
   ],
   "flLocal": [
+   {
+    "title": "New Smyrna Beach Girls Soccer Schedule",
+    "source": "MaxPreps",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORTVGcURtLWF6Zk45ZzV2VUJvTFFfSlJzR3p6V04wNGxGV3AtTFpOa1YwUHFQbTc4TXhadm1MWGFJLUNhbW5tOGQ1aURVUVlENVMtQk1XX2VGa0ZVZk9OdjZtOHNWb3M3UWVnRVF1eHVfZUduYjloeTBGcEZfMEZsck1XVXJldk1Ra3VVaFpyaThNVThXWk5uNzYyaUo0MTZWQ0t5Ng?oc=5"
+   },
    {
     "title": "New Smyrna Beach prepares for beachside parking transition",
     "source": "Hometown News Volusia",
     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZG1XSUU3U195SUNCRFcyQnVEV2hUMXNGMFNUYV9RWkV2dDdpRTZoMThwOWFJc2lWcDNzMGU5NWFXd1g3VGwtcnpldUJoUG1QaC1Oa2tTMmdwaXQ2OF81OXFfYWdxbElFbWpfMVBtdU95VWRxX2JjNExlOERJZEd2YWRMc190LTFLWEZVeUgyVHJEVFk2QWRDUC1MZU1kalNsN21Ra0pBU0VYTG45ZS1TdldXNUszMTlKeW5QX2dCcG55VGRrU2lyUlBGYm13ckI5Wm9pWGtCY1pLMXhFMWVEQlJQbjgxWjZiQXlR?oc=5"
    },
    {
-    "title": "Undefeated: After blanking New Smyrna Beach 2-0, Flagler Palm Coast's girls soccer team heads into winter break with an 11-0 record",
-    "source": "Observer Local News",
-    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQbFdDb3BpaHBLMlZoZ0Izb1otQ19XZUdmQW1hdzB0YXZVZ0pra0dvT1JCTzYtaHlfSGJiX1RoWHVUcGNUbUg4U0NLbkFHT2MtZ3N4blJfM1dLemhVX0gxNHZURFEtZmV2bjl4MU1kTzdsajltRDNBRTUzb0ktY0hsdzB5U3h5a2s4LVZGUTdJMldLYlZsRTJFMUZrM1dNaXJEWmhuNWt5cTVWSVVyUDdQc2RUWm1MajVzQVNUSVVBWW43bWpVWFlfSGF1U3RkVmJQa0JaLWZTYlJfNTg0QWZOMFRySWlFUzZrVUZwOWNSdkFhOU5jWW9pY0NtOUFVT29ISzQ0bXdlUnVBZi1p?oc=5"
+    "title": "Third Wave Caf\u00e9 brings garden dining to New Smyrna Beach",
+    "source": "Daytona Beach News-Journal",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOS0RyXzFVUlNjcjd0Qk4tZG5WZm4xaDJIRlJlNTdMRU5zR3E3UFdqNmM2V2x3NmR6cF9pdXhkaHBkZms4OEdwM25EQTRaZ0NZZEpncG1vMDV3dWNtNlM4c2cxWmxmUmE1TVk1MDNwYWV0RTN0TUttd1lWQ3Q1YUN1VndJZHRjVkVEM2NyVW1iUXNtSjlGY2prUHBRUC1KRUhoWTFBTHVBMjJ4U0hYZlhrbHpiZ0VqeHFNOU5zMDNnMVlFUmdWSVhnSy1wQnFNZEJselFTdVNidE9uSVk5TEJoZWdzclJqczA?oc=5"
    },
    {
     "title": "Cynthia Ann Potter",
@@ -60,197 +65,192 @@
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSTEwTTJLUW1MNDJKLTY3bGRxY08xbS1pV2poOFVSMm84UDdOcjdfUWxyNzE4MmViV1lWbHRLalJZR0pZenRvSmFrUVZUUWJmb1JnWWtjYkEtb3RUN1BNZFdzS2Zyc1I3ZlRLZEtqdS1mRDZyX284eWtwQ21lcFRVWEJVQQ?oc=5"
    },
    {
+    "title": "\ud83d\udc36 Gentle, Playful Dogs Waiting for Adoption in New Smyrna Beach",
+    "source": "NewsBreak: Local News & Alerts",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNODNlT0pGeXRNbE9qQW1idjhtSHhlRFlnNWxwdUY4RDRRQURucXdWclh3bklncUVRMExaTno5TFJlNjY2ZWg0bkljQ21DLWc4N01KREpjQ1lHR1pMcnZYTWxQSXVFMjlCV0plZlZjcWRFbWxqcERWYks1eHRSX2djQUJwZDJiVjdBS29vUmtXTGRYZXJ0MEh5N3FYTkxYQzJQa2g0V1FCY3VZMXNTYjdTMUVmLTNZNllOOUF1WU91VlhWaFdYb2RxVXZVUVN0NndnQ055b3lYY2kydw?oc=5"
+   },
+   {
     "title": "Chicago Bears reportedly to sign new New Smyrna Beach assistant CJ Gardner-Johnson",
-    "source": "Daytona Beach News-Journal",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSmUyMFZieV96SmVETzBQaGUxTmdVa3lNbUVIczNuM1MzZ2RabU5xanJPVlQwSnIzN2VEWHNKUmtqdG9PdnM0eHFHbHFzRnd1eWdTOGNuRm1Hc29mVzFHa21rS3F2Q3lRSUlOUVVSbnJBZG9odUxiX0oyQ2RSbXgxeG53XzBhck1GbHlKclBLb1gwSDE5QS1OMDk1M21wd0ZJNWE0NEZCNWhQaTM1UFFDTXk3ZTYyamlRb0hwR19GbzdVVEk?oc=5"
+    "source": "Yahoo Sports",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV09QUFEyc2k3bE5rVjR1emVtX0ZoS2RNZEg1R3I2b0xUSzROck5yaWlQTFhyQVVYX3RpVmZZVWI5aE9qUnNWUE1QZXI1SGhqNjBLY1AwVDRIZTZzaDNsZENwYUlGUmNhY08zQWUwWFprN2ZmNEExV2JRYUw5N182UDdObW5QS2FacEpiZGU2TGZzRE0?oc=5"
+   },
+   {
+    "title": "George R Sommer Jr",
+    "source": "Legacy | Obituary",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMzRYX01lbE9TV1ZIaXJLekhJTWpPMEFDWDVfNjlwWFpOalUxSDVES0dCWG5MLTc5TG9qbWcyd3dZbDR2N3NKamlOV0ZBN0tpcnd1R0ZsM054b0YtOU9taGY2bGxBMGZlb0t3S19WbGNoQUVvM3B6OTgxUjB3dHFFby1EV3hIUQ?oc=5"
    },
    {
     "title": "New fire assessment to fund NSB fire services",
     "source": "NewsBreak: Local News & Alerts",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTXd5dklhUm5zbzg0RVhyTnF1Z3BLZHNfV0VXUmtkWnlGZXdzVWdELWE3Y3ZZdWZoYnZwZkhPSXVIVTRaOUNLai1KcEFlMWJwYzd4VjRXdmVqai1CYmY2LUF3NTVVeHpfUHQ0Z2t2ZUFCY0JJWE9QUm1EVmw4eUc5MFZZUm81Q3pnSXk5d2tadmJsWXY2VW5kT0M2Ym1JaW1VWC1yMkZMd3ZkcGg5V091SHdpVXpyNXM1R1Y1ZU1LcG11bl9yNUE?oc=5"
-   },
-   {
-    "title": "Charles W Ascherl",
-    "source": "Legacy | Obituary",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcG1Na3U1VjRqbmphNTN6QmtfdHpCUXFkYTI2WUR5V3ZQSDNSZlVta1pub015bDJyUjVtMHdkLURDQmFHdFVkbkp6WmJFNndpT21Rc1lSU052QllrVU5ZWEFsX1ZmQjBnM2RqQmNmLUZJSzdhcDRqZjQ4dmJWcldzZjd4Yno?oc=5"
-   },
-   {
-    "title": "Evelynn Ann Dowling Atkins",
-    "source": "Legacy | Obituary",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUXB6eDhqcHNPYVNFd1NWY0NBNThxVFNOUjBzVGFYOWlYNU9JLTdIcmdpU3JoQjFmZzdLeU15cUhGYWFfcE1PQ1cxQWRQRGk3ZDFkRjRRaEotNE53b1VUTE1GTGRIMjNQMkFybE5PMVBUVmdFY1h2U2xkM0ZSaFBJVkMzNExKczBOMnBfdnZn?oc=5"
-   },
-   {
-    "title": "Florida city says homes beside dredged canals escaped flooding while 24 others did not",
-    "source": "The Cool Down",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUzk3SjVTaExsbFFNaTdza2h0b2lydVlFdzFsRHF4cmNxM21WNXZIdl9VbGdUSGZ4di1qVlZVaGg0UjhPSGpMYlhiTVZVck9IWEJmZmphVXdDYjh4QTZ5RUNuczRmcnkzNTYxQmhoNVFkVUtkUGVHQi1iY0VpWjM0ZTR0bDE2aFU?oc=5"
    }
   ],
   "maine": [
-   {
-    "title": "\"Avoid travel if possible\": Floodwaters, downed trees and power lines impacting roads in Maine",
-    "source": "WMTW",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUnNOakpWTkpHSU5BRWpDRTJucWJmSmh1bW9ndXhkdmxnd1F5SlI5V2lsaWl3aThMUlVOeHgyRGVfT1NXXy04Z0VucUZGb1JmcjNXZEczRS1wbzh2MFV4clJrbEFVSGlPZFJjVzVZREtVMFczN1RQTVFHQUxrNnRscDNzcEJDeVQ0YnYwckNmb1I1UnNFRmdWNUc1S1p2VlJPNThhZThMT1RJVFluOG82dUJmOHVqZ3NubDFKQ09rOVN1aXZKYkZz?oc=5"
-   },
-   {
-    "title": "Christmas Storm Slams Maine With Flooding, Road Closures And Widespread Power Outages As Rivers Rise",
-    "source": "The Maine Wire",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX1FlR0p1ejlsREFxV1hYOFRhbFY0Nkdra2RZSjBnbFBRc3dMa0xrZmE0dG5fUjN0eHkzWUhRWlJjUHAwTnM4b1VOLTl6SGNkLUhmQ2FnVUhsdTRKekVYUWJXNGJLVkpWTGwtd1FDa0Q2N3psb3VIRV9oaFVxaFZ5Q2lWSGVJMWFJZmZDVDlnUU5XN2FzOGcwSGpwakhBUmUzOVhieTl4NEV0TG0wOFZGajNxeWZLNExZVlYyRmp2a2pOMzJSMHJZVGdFZGh0bDA5WWtB?oc=5"
-   },
-   {
-    "title": "NEWS CENTER Maine Weather Video Forecast",
-    "source": "newscentermaine.com",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdTJXU05aa1owNzUwQmFuNHBsZlkxekhuZjAtbnVlaklubzBGQ0w2MlJTbVkzaFJOcHdvVmliU0FYMW5pVk1NRDFRaHRnRXhvUVlWVTJsdndMa0ZXUmdLSWl3UWNDOUFUc2xXdnRCSVBBbzkxZVRFZzYwRnVoVGtJNDEwS0tqTk9ySTM2MXBhSnZoVG1yNEh6MW81eW0wSzhIak5OZWN0azF5VHpWdGtiaFFKTTk1VkF0Vk8wcEJ1NHJTeXFrbm5RNDdxNkxQaFNu?oc=5"
-   },
-   {
-    "title": "Tens of thousands without power following strong winds overnight",
-    "source": "WGME",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb2lFOFRZQmwxQkVYeXJEYW0zSzBWYk1yU3l0MC0xejFYTEhzVE5DUVNoSWE2WUpoQTRsVUlsb1QxcmRjWW1wV0xKUlBCTGZjZEQyMG5GLWUwRVRjQ3MwWFRzSGlFUkd3M3RXRmlpNDB6X1VQTGNmN3hLRDRSZElWUWxoeGRCQ1J5X1ZDNmFjNk94M0tkR3pJ?oc=5"
-   },
-   {
-    "title": "2026 Maine Policy Blueprint",
-    "source": "Maine Policy Institute",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42dkh5RWo4U1Y0MmhWTGpBdjI2cm1fUFNzbXpPN1JVVi1fWE1rNEF5SkV1Q0lVVmlVS0NkbTNtWXd2eDRTUVJxUnAzSGNQcUxRcmZiWWFKaUltNmhoRmxIWXBVeHJHV095Rm9RSVZB?oc=5"
-   },
-   {
-    "title": "2027 Southern Maine vs Plymouth State - Women's - Information",
-    "source": "FloHockey",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdVkzdk5sTnZoQ3c3b181c3JqcC1HT1ZVTHJLTkp3Vjh4X2g5akJpVGJMLWJJOHd6RHlkY01RY0xnVmx6dWRFN3ZEc0ZvX3drVjY3eTVDMVBQdTdwM2tIVlI4RUI5OHB1V2NiYnk4dmlQRG90M29xUTgzSG0zT3l4Y0ZXNnlDUm9Ib0liZE5yZi1FaXplSVBob2NFZ2U1QQ?oc=5"
-   },
    {
     "title": "Heavy rain, strong winds and flooding concerns return to Maine Monday",
     "source": "WMTW",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNldvVTBkUThxdk9GN01lZ3MyOWpQRUVuZV83SjNFWFltc1M5ME9NbXViMU5ZcGFtbmlHeUpDRWhza1JiZW1Id2liYmF5aE9SMlZNNkRnNi1PTWNHZmVsSXNrY01OSXkwRkdZSkhTb3dmZFppb3NLUFJZUEs3OXJsSnkybFNnTHJ2cHVJbFRqRTdNenhoYnM1RkRwejBwckpPN0xKNlEySXhRQQ?oc=5"
    },
    {
-    "title": "What's Open and Closed in Maine on Christmas Day? Major Retailers Shut Down Under State Law",
-    "source": "The Maine Wire",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR2RMVkQ5WmRXa2hieTZBU3VRWmFTWnRldXZ4SHh1UGZodnNxcXFDUTZHTzNmOXhyYnVHNC11cnpLT1o0alZNN0xDUlR1N2tZdkppVG1vUVR1NWdjU20wQ25ON2lEZUxIeUdPUEJqZWFPVVNFd0c4cmEybzFjOFZURkRieUFHQkF0ZVUxX1lud1RKcTZuRXRZYnctaDFPWXdmQVhTQWZXZWhYYXpqUXZtOTV5bTQxV3FDSmgxZE5iUmdqWFFyMVE?oc=5"
+    "title": "PROVIDENCE BRUINS RECALL LUKE CAVALLIN AND RYAN TATTLE FROM MAINE MARINERS",
+    "source": "Providence Bruins",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY3NLM1ZzemRWamd3TVJoYXdrZVFsWlJiZzNoSTk3eWtENFU4MFBQM1AwSG5JTGlSTVFEd2Q4Z1FacXFpX05lakhIZTdHeHNRUU56SFBTbzlrN0NKRjVtbTNJYTFRWEh6bDNOVUc2UWZXMzd3RzMzRkhSX2dhTDAwMHhkSDAtRlRvQ1dXMUVPRFVMd1JLdF83bVVucm1xclNNZElObTFETVFPVGVsR0RMTTV3?oc=5"
+   },
+   {
+    "title": "Maine Mariners vs. Adirondack Thunder - Dec. 26, 2026",
+    "source": "ECHL",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12bXRuSXFNbGxQcXFRU3ZET1BYckNBUnNyOXZ2VFF3V2RsaHViQlBVLWl4eGh3cFFEN0puR244Rm5YaVJzcXhpTHFxN1ZHUjhPMUhpTi1xUUdKZFR3YkUxVXNtcUY3Y2JEdEhRM3JDcWVjOVpWQVg1dWpsWUg?oc=5"
+   },
+   {
+    "title": "Flood watch issued through Dec. 29 for Sagadahoc County and nearby Maine regions",
+    "source": "WGME",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdm44OExCVTM3Zy1TZTR2VkJZZXB1aF9MLWpIM0F3bVlqR1R0ZUR5NjdLZE1qN3RMRzlEWVZEbDRVdUlVa1VVUW1TWF9mRW1tX2g4RGpoSDViVld3dU54b3kyYmNwRGVWdnpjQjhLX0NiTi1KWFNFbk5KdjZnakUxcUZWMGcycEZlXzVMVFBJOWtNazZXcWdpbzVkZldoSVpmRGMwdW5wc2xkSGc?oc=5"
+   },
+   {
+    "title": "Week 19: Of Quiche, Kinship, and the Peaks of Maine",
+    "source": "The Trek",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY1VmOWZhNVljV1Q2Rkl5WDZYQWptMXFHOW1jaVpvRzdrd2hsc2pnWFNjZUhqN3N0anBtUThqRHA5V0lYZ3JtVmNnanJLZFZJOFpEN1hGVEZRRGd5ZTVpVWVZcTJtdlZ4bFh4QWZVZVRTbndJVUxYaW1tOGw4R0xIU3lBSnhsa0R2SUJxZ3JPWQ?oc=5"
+   },
+   {
+    "title": "NEWS CENTER Maine at 11 p.m. Saturday",
+    "source": "newscentermaine.com",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbkdkZVkwRHlpTmRqcVhrUG9xNmJ4ZXVfU2NwejBmbjZPX0NlaTJVbjZGXzBxcG9DM1BFbXZvd1NJY0I0R3BkbDE4Y3NnNU1WT2czQ3gtdlRWZkZRbGNKcEo0ejlPV2UzMmEzeXZnSE5DdXNTS2JjRldONlNhQWF0UUhJRmcyVXprMHdtSkRmVWo0dFdzanNkZEVjYmpvSElNTEdfV3dGbGNQcnpWVUtuOXhlckhldU1sdkNEYXRPVk1mWHdxcDYydFN3?oc=5"
+   },
+   {
+    "title": "Showcase champs return home",
+    "source": "Maine Celtics",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hNjJzZllMRWtoZElkM2d3ZE5TMFZNNXRkWVVaWDVlU3loX3FOT0RxQlQzRjZScjdMZk1rNnFCVHZHWkZtLWxKWUMzamlXSUEyTDVBSGJ4Q0dmSEJieGxIWVF0Y2w?oc=5"
+   },
+   {
+    "title": "These hikers encountered an icy surprise summiting this Maine mountain",
+    "source": "Bangor Daily News",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSVpzeEhia3k5Wm9BNXNTUXlsb2Zzbzl4M2c0dnZNdWVqQm9fSzg4ckc5Z3YwWnY1NFNWWE1LX2VGTUNISWlwb0VESXg3S1FJZHBjTWF6Nm44U2VFLUcxeWYxSG05Sk5pRXlNQXpzdGdVWlA3WEx4cGdMUnNkMHJaMFJqdTV6RnFZb3NTUVZmdTF3RTU1MmNYcUVFX205SjZYblVxbnlNQ3lFdGpXUUllV1lzdkx3bkUzbk9NQ1d0ZEI?oc=5"
    }
   ],
   "florida": [
    {
-    "title": "Five portal targets at each position that would make sense for Florida State 2.0",
-    "source": "247Sports",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdUdUc3d2b25Hd0NnMmRraTJ6VkNyckZsVjNMcWNBVjFaa3pnX1V4RE9DdUhRYVpxX2EtNkpnOUh3bDdCbXA5S1B0VnlyQjQtWm9xRGE4SHQ4angwYnA5S2dyTm1mY3Z2UlhVNGxwWkotOTlvU2Z5RF9xSEpKT0cxMEszajBnWlZ2dVlzUndVbENRQU1ZT0RQNTFjcWNWaDV6TTB0aHlsSGMtQmdHVGJGNFUwZ0dWdUdsMFFyX2JBUW5jNHNrTnc1ZkNoTFJaeGpVdHdzX2NQcjVWdmpLa2k5UFJtN3U?oc=5"
+    "title": "Three children are among four killed in stabbing at apartment in Florida",
+    "source": "The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ3pNOF9HbWZVTEZtYnUtVG50ZUczUU1DdXYwZGlmdXJBSnZoOGxPSG93Sk1UYnh2TXkyMDNER25GM3RfN1VoSk1ibzd6UFB6amQ1eEFoZ0J2emlnZmdDdy10dkFKQlFsVlp2bU5ESVFJZjRaR0xacDluT3BtTHdOSkhhQ1l4YVBsU1Y4OHJKOA?oc=5"
    },
    {
-    "title": "Citing unspecified 'special operations,' US aviation regulator reroutes South Florida-bound flights in area near Cuba",
-    "source": "Anadolu Ajans\u0131",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNekVyZkF0NjVHY0JRMmJWemRoZ3E2NmF1Zmh5RThfX2RwVFhCelhNQmtRUkVoQWp5cjRlTUZnbWdsaGNjMjBZS3hNVlRxWTJia0ZnRlBISEZNTkNlejJKYUhRYUJZRk5JejR6Qm5Qc0RrOWIySFc0RnR2SlcyY0MxUlZOUXJYSU5MMmlXOThEN2phZXdJZFMwZjJHNHBaeDNxR0xYU3FhVkVaRkhnbngxdzIxRFpOdVpSZ0RhbkZ4UTM3Z3NRRXhwRGxKOWhhWkhsdzNmeW9QUzhVekV3aTFwUmktOGlfWmNIMWhsWA?oc=5"
+    "title": "Byron Donalds means business. And companies are happy for a Florida reset.",
+    "source": "Politico",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONGtVZVBwSzJXS1VheGpsVjJEVWRIWEZnTVA2Nkxyam9vU1dpUE95Q0pjeG1ZWHlWVkRraW9ZbWtKajRsdDA1RmxtY2tJUGN0VnpRdnpvQU9aYS1qNE9zRVdJMVRmb0N5VGM3TXQ0a29oMkFvUW5XeHpYMlRPNkprLXI0cXNlNkk1Zjg3a1JscEEzNGM?oc=5"
    },
    {
-    "title": "Frigid in Central Florida as temps struggle to reach 50 degrees",
-    "source": "WESH",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZXBFekRlMkVGb0N1RU1jY2tWSGdOYTJQSzBwQUZtalZWS2pYc2ZKT3VKTjdwU3BSLVRTeXJHdTJ2Y1BpdmItOTV1NFNyYXU0ZFZrNzV0MXF5RU1qUEVEazg4V3hKOWo0Smo4T1dtenpfZHNyZmtodU5vTEFuMUJwWXNPNGh5d2llaExjaVVQbFJQZzJEbVhjUU9FZlJUWnBISlR5cWhxMlZjVW53VGc?oc=5"
+    "title": "Carter's Corner: Gators Arrive In Tampa For ReliaQuest Bowl",
+    "source": "Florida Gators",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTG5LNEtaTFR1VFVYZmNGajV2V1BsTlBfZ1c0QVAyWXRGWVhoSHQteFdjQmJMa2U2UWQ5V2s4WFN2TUUwb1BnUUVJZ2hlT1kwVkxDTWpWdFM3b0tCZi15blR1RVNxT1dYcUZUVG4xU2EzZjVXT1J3NVpLZFgtLVNrWktVaEJRczUyX2gtTmlJanFwb1NNWXJISklVNHpPbnFXbm0wTmN2Z0NEUkpn?oc=5"
    },
    {
-    "title": "FAA reroutes Florida flights for 'special operations' as US warship nears Cuba",
-    "source": "T\u00fcrkiye Today",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbUxUeTBIeDFpdExlMzNTdWg2WjFVekxWaHplazhZcy0wSEFfVll2c1hqUnRZN2lfcWx5bjBkWXVuT2FYVXZqSDNmNWVHNHRNMDVheG5kelJMalhRb3BEUDViR2NzNTJPWUZDZ3NwQ2tsWF9FdkFKMjJLRkF0R3FKenpmaVdpb0E3SVpzSVBiUmdJTk5BekRlT0FoZExyQTY1eTdNVXBkY0tjMV82TkhsQVdxM01CYmVEY2JJ?oc=5"
+    "title": "US Moves 22 Tanker Planes to Florida Amid Cuba Tensions: Report",
+    "source": "The Defense Post",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbHhLb0V6S08xMnlKZTB4Z0x3Q2FXZkdfR09DWTNhVkgyMjVsN2F1aGZoRUhrZERMR2hXdEhKNFIwdEUwZzNMWHE5cTF2VFFPOW1oQmVndTRCazhHWU1SeTVTSGpuY2VXalZYbFhSdzZIRkhCbEFuR3VaUzZTaFMteHBxZ2ZlemtoT2VMSC1keDFMZG92bU9XbERSU2Z3SXVSSUZj?oc=5"
    },
    {
-    "title": "Up to 19 U.S. Air Force Tankers Tracked to Florida as Cuba Tensions Rise",
-    "source": "ClashReport",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeVVSb0FqZnJwUEZwZnNTdDBfZ2pyT3BsRWs5ZlNIS0I2UFVFRXdUTk5Dc01GaGo3Um5hdUgzMDFmWGhWeW9mZGZ0Q21GVVVzNWhncmlvUS1aSFNzN0Y5UFRKRm5RTk1XVEJ5YmhvaC1YLXRucmt1TmoyY1VMa3FrYnp6UGhuSzVzOE5IbDFyanZuRHRUUEZnTjRaR29SejZyeF96d0hhQmhlQWg0djV2ODEybHJEblpWZVFQak96RFZNUQ?oc=5"
+    "title": "Four dead after Florida man told 911 he \u2018killed his family\u2019 in stabbing over Christmas weekend, police say",
+    "source": "NBC News",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ0YwRy1jcVhwU0JmUC0yQzNkX1UxT25Tdmh0cVVPTENuUzZ4Nzl2OGk1NkdKOUpaRDVyM0RDODZsSzc1NDkyUkdSZWNoQ2xKb3J4SFpBNTYwY1BPd2VPY2hheldHTV9pcEhHbFc3WTdYTjJCMXpMYUg1WUlBUWtsNUFDaUc3eFo0Z2VCNjNacDVNN3FGZGNMbXVIUWoycnhTeFhld1ByOFM2SjFvRG5fNktuMWVablNHMFE?oc=5"
    },
    {
-    "title": "As Florida's forecast dips, falling iguanas are expected",
-    "source": "USA Today",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMWJtYzdMa2ZFNUd4akxEVWc2TnUwczBRSjFkOWU1WDVuSk9VdDd1eGY3Z3pLTXJ5eG5GSFJ1aHJ3UDRvcXFaVVB1V1BtVzhhTXpnaTJlSHMwYXlHR0drWFdXWnVTT3NMRUN6UUlEdDM2R0kzVmtTT09zRGs4SXhDTlhRdl9QdWwtSWZYYy1CSEdkRVRlQmQzSEhpNnZIWVhWZlZ5ZnFHTG1McU5oS3M4?oc=5"
+    "title": "The Backcheck: Saturday Battle of Florida loss filled with penalties, power-play offense",
+    "source": "NHL.com",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM2t4dThvWm5GWnJWVV81S1o0ZG9BUEtSQUlScHlfa3k3ZGpwbVo1c0JhZE1hS1ByRFcwYURjUkFzamFuWmJDN21rVFFlV0Z1WHpNOGZvakhvN1kxbi1ha1phZnkyM1FUUS04Mm5EaXp1aHM1dkhrY1F6Mlp6ZmJsQWkxTEVGbDUza2Y3c3o5eXZtZU1HVDc0LUh1RTZvZXV5QUdPLWhtcXlaenlldVQxZWdRUjkwZE5xdkZLMVZyV2N0QQ?oc=5"
    },
    {
-    "title": "South Florida native lends voice to \u2018Grand Theft Auto VI\u2019",
-    "source": "WPLG Local 10",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONXBxVnNSUU5rRTR2MU9XWHhja1p6WFBLUzBzd29WNUJNNHhGRXZWem1RSTVSMmxkREdtSmNEN2lIclVVOU54VVlLT193d2lWUXZiMGxBellrb1Q2RmdfZklPZXk5cEhPMlduYTNQUW9ESTFJenFUYllGTGVaMEFNZDhYbFNiSDluOUI2bHN3TmJMX18tcEhOd3BUUjBsTjM5WnBBUA?oc=5"
+    "title": "First responders find multiple stabbing victims in Florida apartment",
+    "source": "CNN",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSk5OOWxIN2xqY0NBZ0g3Wk5WUkZuMmVpel93TEZiamFMRkVZSXhsMWV4SjdoNURrZXRaUGNCZzN5QjVkaTNmYmdSaEUtNC0xbnk4bnp0S29WLWZCUnd4WVdvaW1vaTJHVExDSGY4T2ZzaGp6OTI5ZWkyZmtLcUxYUUJZc2NlUjJvVHVZbmNWaDBHdHJ1QW42UUNtNC1pRE83NW1VS2JHdmNGUEpOMlQ0VnBZMk9QcTNGdnRvSQ?oc=5"
    },
    {
-    "title": "Christmas Day temperatures drop into the 40s and 50s across South Florida",
-    "source": "WPBF",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObFNCZUxNdktNVnEwRVpYM0d0bDJlRTFLOVdwRjcxVVRYMUJyeFk2ZXQ1WFBmZHVFTTg3VGdkNjNhMHV4MC1Gc1BURmMwNUlJT0EwSUlZWkx2SENVcWI1SEw0QThsYUIzYVJ5SlM2TDUxMk9SMnFLNXJKYU5VYy1CTnVpZ0xYQjM0WHc?oc=5"
+    "title": "Mother and 3 Children Killed in Murder-Suicide Attempt in Florida",
+    "source": "The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLVZhQjF2Nlc5ZWcwT01jN05TT2NlQzNVQXNxZGdVYTlKYkc0WVN3ekZDOHJPWWNZVmJPZ0hsT0YtVndsMjJTRTNzTTRFTUQ2X0pvMTJpYnVNRmEyNHk4aDNWVS0xNzVmM0dZaWdsbGR3UWhQcjA3UTlfaDFvQjJwQnZ1V2dERERPVUV1UXJVTVRCUQ?oc=5"
    }
   ],
   "denver": [
    {
-    "title": "T Mike McGlinchey, DT Malcolm Roach active for Broncos\u2019 Week 16 game vs. Bills",
+    "title": "'They got one more play than we did': Broncos come up just short in 'hard-fought' 24-20 loss to Bills",
     "source": "Denver Broncos",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYUZtMElXTjRyWFhaa0lOaEF2RWlSREpnRVBaU0I3ZkVnTzVHRXJlZ0FMLS1vX0Jtb2JYOUc3Mjd5NkVqZ211dkdKMk91VGNfSm1wVm1Gdm1CRi04Q05ucVRVSmRsT1k5NUctMEt2WE0xaGVrUFRSZTlRNjlLQ1pXVThtVTlSN1A2bzVlZ1BYR3VMM0RTdGF3NXhnMlRJWk5FTFpWZW9XekZUVzE5Z3RN?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWU1iclh4c2tYSnZLUkVuOWRzaGVWNjdpNHBJemhzZ1hSQXU1VHNMMDlGLXNfTGtzZ0ZfZFA3M3pxRXJNN0QxbEdQNDBINXdueEs4TEhuTjdWcVBGcmtEZl9FRDBXRkFDYi1BM2NVdDU3QmFFYzNKQnJ3by1NWUl1MHhHcWtWc0FNVk1nTTBhVWdPX0hTMWZBcktXUUUxd3hkX2wtQzE2bFdROERYQUU1dlhZeldQM2kzTGdZYUZ5NFc5VXJoZ3JKc3Y1WQ?oc=5"
    },
    {
-    "title": "Buffalo Bills at Denver Broncos | Where to watch, stream and listen | Week 16",
-    "source": "Buffalo Bills",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSm8xV2loQVJzWlVVdnFnT2V2eVRBbkJJT3BVQlczOXdaNUxSUXVTVF9xWjRXYmJOUmJPNl9DMl9wNUkwODI4SkJIWmNVWHhVRkEyT24wU1VyUnd3N0h5MUY3UlBySzlvMmw2ek1nbldqRlFMOHMyWTRRZTh2clJCYzFTT2o2NEdnMHFtVUtLLWJNSndBbG5wSHlLRHdHU202TElpazZWSHI5dw?oc=5"
+    "title": "Was he down? NFL responds to controversial fumble in Bills-Broncos game",
+    "source": "Syracuse.com",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQkgwOGJUV1JkNUpDaG9Ea1UtM3J4NXRwaW5GTnk3cGQ5cDBfM1lVQlhYa0pobUc4d3hVUnpmaDhjSUpwVEFhNklwaUNVbV9QM0tjbHgzazZaeUctR0JpNUlON3M1NnE0azJYX1dmcGY2WHdjcHI3WnZ4U2VXNTc5eG9XaWMzR3pKYWNPWWNmMzVvaDJoTmRydGZ2V0M3Zk1Ec1BaYWhjUTFYRXJ1MXRXaVFjdFJ3eFhMZEhLQ1VqUUJBSHZzRlp3eklkdVBLSnFQZ1Q2a2JqQmxwcExxRnpucEdn?oc=5"
    },
    {
-    "title": "Denver Broncos Sports News & Analysis",
-    "source": "USA Today",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XUVVudmRDT2VBTVVaeDVWRzBlOWJsSm15Sy1PWi1PNWtKYUllb0NLMUFCOWJXMXI1cE1neGJBZ3hyVjFRSTN4ZGFSSnhlTXhnanZTUTJHMDNSQU1FN1ZR?oc=5"
+    "title": "Sights of the Game: Raiderettes vs. Broncos",
+    "source": "Raiders.com",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMzlPc1cyRUphN05OMnNvN2tQQ0YzNEQtZWhKTnh3d3JRZzJSQTNKMzdvcVVqV01oeEZRMTJTal9tbG1LeHduOC1keW5uc205UlB5TzU4Zm9laDVGTkc2ZlR1RHZ4NV8wd0s2aG1ENTBrNC1fQWZKMHZXQTRQZDkxQ2t1R2w?oc=5"
    },
    {
-    "title": "Bills 24-20 Broncos (Dec 25, 2026) Game Recap",
+    "title": "Photo appears to show Bryant's left knee down in critical play of Broncos' loss",
     "source": "ESPN",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00U0dnZTJQaGpvUmI5TFpVM25NbWRZQWFIbS1EQXU2el9iZjNtNk81ZklxcVo5eEN4S3QxWDJZNTQ4Y0otUDVyb3dPMDVKV0psUV9Rd2ljRDZRYzg?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMEJlZEw0bmFsRmpFOG4xN21HWjhnaVMwcUtCVzlZUjhwVTNVWEc0bWprR1ZqWFVTR2lJd3I2ZmxpejhRdUJSWEFoQTEwRlB4N08wbWdiMzdZeWlUNmhrUmxuei15Wm1hUzFEZXY5SWpIa2hPc1JNWF81anpGVTVSdjFfT1FjbjdRYzhLejhBUk9tQQ?oc=5"
    },
    {
-    "title": "Can't-Miss Play: Josh Allen's 46-yard TD launch to DJ Moore is a Christmas Miracle for Buffalo",
-    "source": "NFL.com",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTy1IVnJ2RWJkazh3b01MN1lHNl9JeUhvNHZ3OHJXZlhqM0dNMkI1VDVhRlRxLXNRNzBhZTVWN1RXSDF3Sm41a3VHRmJVVW5jdkZlOHZjSVkwNWJvc3ZLQ0hHQXhydW9qcjBWQkF2VGFCUGdwbEhNYlJwZmdqSm5hX0NmUFh2OE9IbkpRbGdnWDh0anE2OWlGVmM0SVYya1RNVnhtWDZ2U1V5ZHMyQl95aFVNSzdCcUZiT0NfaQ?oc=5"
+    "title": "Sean Payton Analyzes Broncos' Performance in Close Loss to Bills",
+    "source": "Sports Illustrated",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdkZLM3YwN2ozbE03ZGgwMWs2eXlkRUFxYm5zV0dqakJseUh3Q0NMWWo0T2ZVeXlDdllBcnh0YWNvYktJdHF5M3ZkVmxkeHVvQng0YmxvMkNBa3pyTHVYM3dqTUdhQVNrUmZObFJrNHYyclZCYU4yTkpjU0N2ZVR1VHVMOGl4bWF6aHk0MTMxd2Y?oc=5"
    },
    {
-    "title": "Winners and Losers from the Denver Broncos\u2019 24-20 loss to the Buffalo Bills",
-    "source": "Mile High Report",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVW5FejhjTnVQalpqY1lFeldqTkpUVDlmLTFGdzk5WnRDdVZXLUNYbVN3anYxTUtnN3VZbS1tZ3JTQk51VXZJSktRYmo1dGtHQ0xoODlwRnJlckdya3U2SVNfemFCdkNFYWZ5clZ3eXVZXzk5c1VtRGczcE1Td3VVWWpBYVBoNEtaTm1saVhLa21SYURoMzNQY2ZqQldyUVJENHdIa3N4SVA1OWNIbkJWWlhmb3dtVDBRQjU1RXBCbk9SdUNUYjcwT0VHOVBISHFhekE?oc=5"
-   },
-   {
-    "title": "Did Broncos\u2019 Pat Bryant actually fumble in final minute vs. Bills?",
-    "source": "The Denver Post",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcnlDYTliZlprSkNCaktHNlJMT2w3ajBsRXlLT3ZYQks1QUhJejBmNU5GbDJBVDlFYzk3M3ZLeWY3LTF1SWFMc0drZm8zckRnRkxBcXl1MkpueXU4UTNoVnE5dElTZC1pSEhBR3BWTjhZTng4dkk2UXItYi1DVUFOOVZqQmdscmpXTkVWMw?oc=5"
-   },
-   {
-    "title": "Nuggets defeat Warriors on Christmas Day",
+    "title": "Full Game Highlights: Denver Nuggets @ Golden State Warriors",
     "source": "NBA.com",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SXzBlRFptOXlIckJ6R1VreEE0ZTFHTmZCTGVYZGFMR181TjZEa0tJaVJYcVBrUWxFNTg5bmswSURIZVhiZ3FnTDdJcDQ4R04yQUFwcXlId2dXYTFCUEIyeHpfZV9Wdy1LMmNKdGxlN19EOEE?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSmcyUW5MVjhISUhFYVFjNkhZb3VveU1LcVhGc1MtNzFFeWw1VWQ3NHBuVzhBcV9GcWNOZnhzX085M3FNYzJLY3NveEx5SkZDeWRRNXViM2czS0pCYVVKcDNuZ3ktQWxNZnJRMDVqdFRQRjFWMEh0NFFHOFJuLXpqd0dSZmU0eEp2aG9ZX3RLWGVPTzg3WEE?oc=5"
+   },
+   {
+    "title": "Where the Broncos stand in postseason positioning \u2013 Denver Sports",
+    "source": "Denver Sports 104.3 The Fan",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OTGhJY1A2X29lc09UZDFxZ3VRZjJXaWxfY0ZCYlh6elNHUGwwdUd3cTJ4MDhhZkEyZm5CMW5xVTVrYlZYTnVldkpiNUVnWDMzam1TS2RNVUpFTmlBbzJJS3V3NVIwdFZkM012bGhkcDRsOUpXcjVJaA?oc=5"
+   },
+   {
+    "title": "Studs and duds from Broncos\u2019 loss to Bills in Week 16",
+    "source": "Broncos Wire",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQX2dHdVR1WXZ0M1NsZ3JhWVdBMXdVMDd2cVlBZ2h0a0Z0LWRiUFU2bk43STBxempOTE43alZrM0ZuUDh6RVpneU1mUGdhc3NwQlJtSWloZzBzdDc4WlBxd1lNVmxFb1VZTDhFQzJRY2MzcjZVRWloQThjOTQyVnBid1dmOTFfYzdwUkZ4Y3dkN0dRX0loekYxV0RSWS1TSlZRX1hqaDBSVzZtUGxyc1FqMFVhbUtZM0xxelpqUWRaZ3dRMUJZUWgxUU91NGxEdDluRlliNTNVVWU?oc=5"
    }
   ],
   "national": [
    {
-    "title": "Kyiv hit with new attacks as Russia-Ukraine ceasefire ends",
-    "source": "NBC News",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWtwRVp5V2ZsQ3U0b1BIWThiRWs3eUhVMFBfSzVmWGhjTmgzM3NPX09lcGVLLXpmOFBYNEJDTlNLdEhMWFRySklIOTkwWEt4di0xejFUbnQwNnRRWjRMaUw5LWZ2TWpDRXFuVlBMdlZPTy16TDM1aEo4elV0X2s5U0Fqb2FEVF96eFZyYURKakIyNk10X1FLVnNHZjlDUm5UOHBSUTVB?oc=5"
+    "title": "US raises pressure on Cuba amid signs of possible military action",
+    "source": "The Hill",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWHQxekp0cFFOZ1VuLWVXX09uNmRfd0tTRHR6V0EzZmRxU19McnBvTTBaei1lRHBWSE4xMmlTOFRRcmZUSFAxWDN6T3RFUWhGWjV0VUFpQlVkTUxMZnB6a0tHdWlwSjNxYlRfVWh1eGdYU0RSYUZBQ1BNSnVBNlh5WU9hQy3SAYoBQVVfeXFMTVhhUllDTmlMQ2MxZWVZN09aOHY4VzM2dEN6Tzd5WGw3QnNfZVphU3I5b0F3dmpRQ0dQMmJhN05zVGgtZ0dEVFVNTWFvNXltaGFSMlhNZGNLNHBpM0VEdzVvQ2Q3b3cxS1k1cVprcU1UU0U2Wm1aNjlKczJnY3B6eGRYdEl1QzgwUVVR?oc=5"
    },
    {
-    "title": "Storms are still disrupting travel as the holidays provide no break from winter\u2019s grasp",
-    "source": "AP News",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTWdSY29ZUzZ1MU1INTBMYkttc2tlUTFIcVJ1c1ZfUS1sa196TEk5bU10SXZqVGIxeHp5RU40djVLeEtnc2o0T3hndGRxeFhXRjd2OHF2UE1JLWR1bFRPUEx6VlQ5d0t5bUNIcjhlVDF2SzJIbU1EdkhGVVREMkJLV0JieTVUUmJDT0pfVG9rZGYza2JyelE?oc=5"
+    "title": "Nor\u2019easter could disrupt travel as millions head home after Christmas",
+    "source": "NPR",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaERnSVFkcHRPdERXQll0Z3NHSjZpZm1aWFBSWW1scDA0Q2ZSQnl0TUJjbHZ0LVlWQVlRVlNjWGlQWWZLejhnLWJuMXBoeTl5LVMyRjFJQnZVVWNFRWlfUDdMLXVNczBmMmxBTUszSDBQNXZKWnA5S1paQW5JenRUbmttNWZ2dFdRc1E?oc=5"
    },
    {
-    "title": "Pope Leo laments \u2018darkness of wars\u2019 and warns of AI risks in Christmas message",
-    "source": "The Guardian",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1qXzlXY2RNRS1HNmVJQmt2UWhTdTVOSTZlb1NWZzB3Y1BVT2pnQkdxYWtUcG1IZDgtQ2NxT0ljbDRGV2hKZ3FZcm5OQ18wYkZvVU53LUV3cjZyUU5iYWJMUE9UeFlWMFRyalUxS3IwczRTaTV2OTZlMEhCeHVJcGlJUWJ2VW9PQzd5SGlwcU5JUktlNHMtUnloY01TVVZ3a3VDb1FwbEwwNUxielk3eVNR?oc=5"
-   },
-   {
-    "title": "Trinidad and Tobago recalls its diplomats from Cuba",
-    "source": "CBS News",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JRGFONzI4aW9qa05aTDhOeUk5T05tZ2s4VW56ZnZFQ0hFcEN3NmhKd2VSWDgtVXpnYnRuYmNFb2VUTUJ2bmp1YzB3R3NXdE50c0lFc21UbHpFeGU0RzZoTTBwMWR1aldYUTV5MjZoaXBpdU1kVkpF?oc=5"
-   },
-   {
-    "title": "US warship spotted off Cuba as fears of military strike mount",
+    "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
     "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5"
    },
    {
-    "title": "Northern California storm impacts: More rain and snow expected to impact travel Saturday",
+    "title": "Hezbollah confirms its top military commander was assassinated by Israel",
+    "source": "Axios",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wZXJtaDdzeE1aLXJ2TTBxOWEwbU1iV0ZnMW15NS0xdzhQOGYweXBJNHp2a3l5WkVvNXpKY3NTN1BZSlJhT1dhaGxFQzZSQk5vSC1KbTdTaVF3Z2gtZGNmTzlvenlITk13TTc5akh1bWNXdjBpMEE?oc=5"
+   },
+   {
+    "title": "Three children, one woman stabbed to death in Florida",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZlRha0VaOFg2SkplMmNZeWJjRDBVTE4wMTduRmFjQ0ZLT1htckR4WkxwS3IwdDVCRzQ3WUZ4NS15bFh6ZWNkUHBTbGRBOEZjMS1RdXU0MDdNSzFvSHlCejVSRHNRZjdJSXFuSXJtS0ZZZmZ4UHFpank5cVZzZFg4ZWUwRHVrYTliUDc2bU00MmFfeDJwdjV2bnJYZW1nZm8?oc=5"
+   },
+   {
+    "title": "Northern California forecast: Storms bring heavy rain, Sierra snow, gusty winds starting Saturday",
     "source": "KCRA",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0VNUWxiZUpRZGxpZlljTG5DT1VlTlNqNmxQWkNZMmE4UnhVX1RfWFVqVnQ2UkdUdTktU0RGMUdUYTVVYnBQRnNWckM5ZEg2N1BLVlBVM1Fmd3hRY2huWEo0enBlS1JsX19sU1RoQjBpUnRKRVJrdHVMWVJjdVFjOWtOcHlvYnRUd2tNZFU1REQtc0RO?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWkVTYTZQdkdsMzR5RjdOcEl5Q2lheG85Y3Fodkw5Y0hvcDZpbS1GaUdUSE9ZdVRiNnRzNkNBU3ZKMVBJX1FJN28zRkxnbDJnWU9lZUlONDNzWTR2Ui1tV1U2d1hJZVRsM29ESXQxVkVzRXVnZ0YwMFBfa2VxRmdsYUY3ZmFNWjRKZE9DTU9tM05EOWY5Qk93Rk9MM1FzNHlqeF85bnJpZEhKX09TaHc0?oc=5"
    },
    {
-    "title": "Stolen tractor-trailer takes authorities on a high-speed multi-county chase in Tennessee",
-    "source": "NBC News",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSGJlM1lZNWlBZm5UVDl4c1F2T1o3SWtYSmN1UHFKMHQ4QWk5bHhob1pteW5jX3U0MFZUTUFneU4wajlYR0pNaGFHV0ZnNVV6bldCR2k3Tkp2eVpPMm1BVUZOQmVaV25UMFl0WkJ5WXBTQWZjRGZtSFE3VTNNZVRMN0djY0x1d3Zub2k2OGhzUnB5Qnp1WEt2UEthRzQ2QQ?oc=5"
+    "title": "People share DNA for genealogy. The FBI used it to solve the 2022 Idaho murders",
+    "source": "The Seattle Times",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd1NhSXAyZWs1eUNacVk5VzFscWhrYWZkbExSUVY4ZnpBYXZWY2NIN1VOcERGVWVHdC05N1UwUTNqNGtlT05wN09ldy1kbWxKa0VFNVJKMjhJcnhqWWZwekRTa2VIRTdRbGk2THZ2QTRsRGZfZmpXd203VnlSSlotS0pCSjBfM0tVc1ZSei1SMndIQ0gtb0V0M2ZUQnNuMEJ1M1luOWpZbw?oc=5"
    },
    {
-    "title": "Finland Says Missile It Shot Down Dec. 23 Was Likely Russian",
-    "source": "Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRlk5M0NOcS0xRDFrM3lMclR2OTBsYnNZenNrOHF4SXJZeGFoS0xScmNUelR1U2JLdV9jcE5CYUE2bzhaWjdyV1JIVnA1V2Z2b0x4Z0JBaUFSNmVpX04yZlpET21qTHpLNDZxTVhnZlk1aEFfX0tZTUh1dFRKa3FDQXdSc0hITmZoeHQtT0VydXJkOFdFNHBYN3Rrbml4MFBuY3M0emQwTHdha2tiSmtlODVnUl8?oc=5"
+    "title": "Will Serbia\u2019s New Government Take On Russia?",
+    "source": "The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVzN3T1B6MkZBSXh5REZEdTZ6eWRla3BZS2J4S0N4VVlJaXdCTHc0djdtTWFMLWJnLTlnOUJWRFRKVkpXbmRNbTNsemw2WmpyQktLN2JmWGVaZWkxNE1GS1AxOGxreE1BTDN2cnZ2V0VCZmstQmU4TjlVTElUNG5xQWVURHFrOVl6QmNPMDhn?oc=5"
    }
   ]
  }
