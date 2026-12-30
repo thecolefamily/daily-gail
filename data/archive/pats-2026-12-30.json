@@ -1,0 +1,20 @@
+{
+ "updated": "2026-12-30T09:13:42.556945Z",
+ "record": "8-7",
+ "last": {
+  "date": "2026-12-27T18:00Z",
+  "home": false,
+  "opp": "New York Jets",
+  "us": "0",
+  "them": "34",
+  "won": false,
+  "tie": false
+ },
+ "next": {
+  "date": "2027-01-04T01:20Z",
+  "home": true,
+  "opp": "Denver Broncos",
+  "venue": "Gillette Stadium",
+  "tv": "NBC"
+ }
+}
