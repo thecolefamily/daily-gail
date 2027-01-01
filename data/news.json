@@ -1,11 +1,242 @@
 {
- "updated": "2026-12-31T09:12:33.071031Z",
+ "updated": "2027-01-01T09:14:23.367996Z",
  "feeds": {
-  "maineLocal": [],
-  "flLocal": [],
-  "maine": [],
-  "florida": [],
-  "denver": [],
-  "national": []
+  "maineLocal": [
+   {
+    "title": "Standoff at Old Orchard Beach inn ends with 2 arrests",
+    "source": "1019por.com",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNlJ1eFRULVRQWllrN0Y2MUFocEktT2dtczBDTERoSW1EQ2pNWHlmSGRRb09LQ2lKR3VlRVg4dVY1LVF4aTZUbFl3dzNqQzRvY2Z6NVA0ekw5NzM5S2s5c2IzSnNCUk5XLXFZZ3BZWHNyQk1rM0pSak11NU03MG5RUDdOVlFhd2ZkclNlVnRrcw?oc=5"
+   },
+   {
+    "title": "Annual Old Orchard Beach Lobster Dip returns Jan. 1",
+    "source": "newscentermaine.com",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUXpSX3hXOHNCMnNBR2lneTdRd0ZIVk9ZQjVuRTBKWmo0T0lVaXI2Ti1PWC1VRkUtVWhrZFl2ZnBHSmJ6NzFnc01yeEhaZXNyS0ljME1YcnJLeTVvd0g2UmJCMFREdE1mUm9Sa3lmVmZFVW9qQ2pDTFJIQVpVNElJYVpXenZOMWViOTlVM1JjRy1xSXhubTB3ejR4eW9YY2FKNE90Y2dDaHpJUGVYVjByelo0bjZGaUUtbUk3NUpraV9KRU55ZlFWTVN1RXVlUHNqakJWcWdrbDF1TlluRGZ0RlZKRQ?oc=5"
+   },
+   {
+    "title": "Powerful winds leave behind extensive damage in southern Maine",
+    "source": "WGME",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUWxNODdQRE1YUUFXUGdSR214TFI3dzJHaklWbHh6dEZUOTJTRFFOc2duVzJETWp2eDN3SjFFdk5KWnd5VkdwbkpJU3pxN3p6blNYLWVfdmFjenNrY1hjYXdhQjFGT1VQSmk0dUxTY2VyVXBkNTBaZFNZTFdaVDg0RkJGc3gxd2RVR2lIVmhEdkwyVGR6d0l5WmVnMnFuSjVZd3p6QUhn?oc=5"
+   },
+   {
+    "title": "Old Orchard Beach vs Valley Girls Basketball - Dec 28, 2026",
+    "source": "Sports Illustrated",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOanVmbVZwYkk2SnR2TkR0RUpFQ0NJbFJuRTVsSXFoNWg5UGN5cEpqcmtKT21TUGhlMW9BN25mWGpGdjdHaFNza1M0ODhfOGUxaWE3Q0QwbUVvS24tSHU5dXk1M2N6UmlwR2pDX2cxZkhfdTV3WjRYdGk0YkxJbnhEUGVKOENVdE1kUS01dVVWTHRvMUVDZDZVb18yeFNheUpzeVpN?oc=5"
+   },
+   {
+    "title": "Still looking for New Year's Eve plans to ring in 2027? Here's what's happening across Maine",
+    "source": "WMTW",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU202dml6OEhZUkQzdkl4dDhzREtFZi1qS3ByWnJjWFBHb21xZnpIdG9qRFI1VzVFNVFxSEt6QkZHX21aN2Y3aHlKMDhFMzV3QjdIQmwtVHJVSmY4T1hMcS1fWHlKNGhXd3lqUUZIRkVzZnNxQTNXUTlsMU1kcEhmMWllOWlfcFhGbGJSUEVsemo4RTdzN0R0ODc0UmxYRFA2dnVYa0pYbTNnQVVh?oc=5"
+   }
+  ],
+  "flLocal": [
+   {
+    "title": "The Little Theatre of New Smyrna Beach plans big expansion",
+    "source": "Hometown News Volusia",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQM1hTWnczSk5rbEF6TXJZMFZETzdUZ0J5MlZvNnNMS1otOGpMMUdvdVNibGxXNVZGcmNCeWJGZVExc3kwcVM5SnVxUDBNMC11NzFxeHJmS0IyVTlKWC1rMGpTTVhLaUFOWUUwaGFzS0VVWThhTVQzbVlOWk5RbTdYUUNfbVp1NHRLWi1DVklaUDFtQmZBT3dKeTNIMXhDLUJIYmJWdmI3c2xtUFAyalFqemh1TmtTQjNhX0JtLTJjaExBbll2XzZHNm1GdGpkTUJEVTV2X3l3Q3drb2RPYnk3T3JtYUhhaWx1UzQw?oc=5"
+   },
+   {
+    "title": "Titusville vs New Smyrna Beach Girls Basketball - Jan 6, 2027",
+    "source": "Sports Illustrated",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVURyTjRROEt4a3pMWWdSZ29VeVkwTXJUR1N2WmJUdFU0NkRDbEN3UnZBcUJEc3A1azBFQjRBWUtVejhDWGhuMWdkRDBDdnFUTVVpanRtdlRwbnU0VGh4NHhJTVpZRExablI1cE51YnA3ZnFBVkhWazBCRjU1X05JU2RidW5tbHpfa1JwWC1STGNIQWdpTnNDc2xGQ3cyTy1XVEI2MjFmSzJ1dw?oc=5"
+   },
+   {
+    "title": "Atlantic (Port Orange) @ New Smyrna Beach Sr H S - My Wrestlers",
+    "source": "FloWrestling",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdHJVbjZGOFdRb1NEM3VmZWZlZUtOb1ZSRTJ6M19taXp0aUEwX29vcFcxMWtrVGVzcU0yalVtWDVaU0NsdzhWSGVQLUhfWTdaRDNSY0lEcnRCUXdaSXNkbDlrSW1nZTFCYTdsR0MtS195bXhIMHdZNC03QWNvV1gxbFJFUUdTLTJuNHN0cTVJdW80VUk2aFBMa0xNVmFKWWdoY2RN?oc=5"
+   },
+   {
+    "title": "Spotted seatrout season opens Jan. 1 near New Smyrna. Know the limits",
+    "source": "Daytona Beach News-Journal",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeWFwMGxGaDdlc3pJT1pzOGpPYWVPRlRCV2xJYWtwcmlqZUE1Y0JpZFNyTTZITmllWkpNenFad2J6WDU4RE5sWDViQktuVGM4WURYR0xYbm1ianpUblhFYlVLOGZVYWhRNmxVQWRhOTVxekgwWFd3OG10QjM0SFYwQlZzQmZJMU5BUVMzYWRTSjE0SS1mRWNjVmZSRkkwTnhKNjBjcHhPV0JCUmdROWxBc21PamN1dVI3cEczS0RHb1NDcm1EVVc1aDFnYW50NFo3SU42TjQyM0REUTk2cldKNnZMRVVZeDJHWnVkZmxB?oc=5"
+   },
+   {
+    "title": "Vera Eugenia Dexter",
+    "source": "Legacy | Obituary",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FUVlDc2F0R2RhTVF2VWFmUmpENk95S3pLYXhjcGYwR3h1ZXZoOVdIZ0gzdDR0VWV0dFdTaHhOVng1dFRnQkdyTUF3OVdrNm9ObjRvR2liQWlCNTRHSzVMLWhoSHhtTk5TVzVZaFdqeTI5MjllMVpHaTlTOWl2bDg?oc=5"
+   },
+   {
+    "title": "New Smyrna Beach Basketball Videos",
+    "source": "MaxPreps",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRDZlblZqcXhmMGVQUlJmOVVzOHZzSlZVcVFldWFQSFRlaGUzUV9uenRBUUtmd3NCSGNfWUZPUGF1NHNXY0JSMHNCRV8zbFREZnB1OXJHQmtoOWlzRnREWUZqNkRicDY0TnRUeFlhc1NZLXg0cEZqMjhiQ3NpWXBBbUVfR2FpcVdGSXN2Ym0yMzc2RndJcDhXdGd2eFJ1dnpkZ1BYWDFHdlg2VzV5NV9vNHRMdTlDaDJHYTZsWjBUMmlZbEtSTWRUQllxMG9sNmNrUlRmZ18zeHBadw?oc=5"
+   },
+   {
+    "title": "James Edward Carroll",
+    "source": "Legacy | Obituary",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSHNJaVBvdW50dVRtYzBZcHZCV01ubGExNUZoY2p3T3N3VmZhaFhVd3E2dHJJRVNqX3BfOGl2WmY2U3ZfWWgwT2daQnJsTTQwZllkUGNkcW55RW1xX0RCd1l0a3RGY3hiY0M0OUQ4RkczVnFnbGlGckRQMG9zdGNWRWt3?oc=5"
+   },
+   {
+    "title": "Pre New Years Shootout Day 2 - Part 2 - 12/29/2026 | Live & On Demand",
+    "source": "NFHS Network",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcnZIcnd0VTE5bFJsbDJvQktraVNCY2haUzNDSHA2M0xJOXNHNUk3XzlKNVozR1VVT0Z4ZExMSlZMSWM3R3YxbnRzVkhFZ0NLaktKTXNCWEp0RzItdnRNcXJwVlFYV2JrdDdubHJrd3hLaDdxaVRqbWJoS25QUWpfOEpmbW5OX3Vlc3Yyd2Z4NWppUQ?oc=5"
+   }
+  ],
+  "maine": [
+   {
+    "title": "Annual Wild Blueberry Drop helps Maine usher in 2027",
+    "source": "WMTW",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX0F2RlpyQlhya2pJREtILUVoVFdIWHViMmtabDNydDdVMzJDZGFCNGFVOHM2YTVRSHhMendlXzB5MTVpRmh1RWo1cFI3VVVKckZtSDg1bXJmRGw5ZWFIQWctNVdaMEhCTzZNeS1FWjBKVFdtbnFHcUZCd2RMOV9CRWJPRnNRaFFMZDFkNy1XaVhEZl9U?oc=5"
+   },
+   {
+    "title": "Sain's 28 points lift Maine over Vermont, 64-59",
+    "source": "University of Maine Athletics",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbWxTUGIzT1lzX0Q0M1gzTXRFLVAxNEpDajdCWHJCUWZ5VEdGYkdFVjVFWVJ3NEZEMk9CNTk5bm5qMUlSemhnQTJjaGJ5SGctWmxtdndPZWUxYkN5VnBtbGpmQ1FsRTdQRW9Gb2ZJNXdhcUlpTU5jOUdFQjJTbm5pZVh4dHBad0FiRGFiZ0pzZHNpOEI0aWpIMnR6RkgxRFZXbXZfRmdoaw?oc=5"
+   },
+   {
+    "title": "Fireworks, live music and more: New Year\u2019s Eve celebrations across Maine",
+    "source": "WGME",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdmpYaWJjSk16M2U4U3ZJWjhaMEJiQ0t6dlNNOWhHUGZNNERJanZmT1JJXzNLTm45SHloTEEzZ29oR3NmZ3lYdXIwbGRGUmxGcDhXakIzd3M4NlBGQkJFTjlMbHF6MHhncE91VmhLR09CclRhZkF0VWNCTXZ6eDVRRWMzRGgxZnlicmh4bVFmWFlCczF2aE03VnpuYm1nZw?oc=5"
+   },
+   {
+    "title": "Celtics Cruise to 6th straight win",
+    "source": "Maine Celtics",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkM29RN3ZZT3RLcDQ2ck5PVnkyZGFfRVRGdGc3eTVyZnp2cDZRQWtmaTUzcFJNYmZtWnRXV2ZBdlo0c3RQZmZpODRZS3pRdmM4RVQwUkJoczJuRHVtM1pCQm9n?oc=5"
+   },
+   {
+    "title": "8 Maine outdoor shows to put on your 2027 calendar",
+    "source": "Bangor Daily News",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcWdzUkFXbUpZNGh0N3dEMnVwdHZWdUFvcnNXYzRlbXZpRjdyQ2FQclFSenNWLTI1dFdMUXV4WEdPUVU1cHV2bEVsYlNuZDdRQmdickxCakdRZllUUmx6SVpvdG5rRXJhXzUwRE1ZT1RLWHhock91UC1YWkdRaDhQc1B5TjFGQ3M4YTVPMFkyN3ZLN2VDMUViMWNRZnBKalRT?oc=5"
+   },
+   {
+    "title": "Award-winning Maine Warden Service K-9 retires",
+    "source": "WABI",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmJIX3hjWGxxd2w4Z1JXenZBeGYtbkY1ZVJ5S1F5T3V5TmRiUVhfeUpSbGs2REpEdEpaXzB1UHRMR1plTzhjUnJ6NUNMWUhtVFI1anQ2QU12TDA0T2dsc1pDRnI2NjQ5UHZhZnpsMGdHU2NNemVJRG9NN0FObDN2VmVWSTHSAZgBQVVfeXFMT1F6dEJ1N0kwX0ljWERHY0NPZGN5NEJaQ3dIMDVobE1BamNvSWg4eV9PYWxWWkRJV0E2MDJfNkJOZE5kLUlOUXNZdktzYWFFdllVZEpMNGVWZ1A0R204MUhSZEswdW56YjFzakU2RDBUZnJNWGdhYjg0UmtIRV9vRWJYc2ZHdmc2clJZNDVZdGpKZUE3S185X2w?oc=5"
+   },
+   {
+    "title": "Some Maine State Parks offer free entry for New Year's Day hikers",
+    "source": "newscentermaine.com",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeHcxOVJRWm5SbmlIQVRCbTJfM2FQN0dQbS1IRkZKOTNQbDdBUk9uZjRfd1NoWFpNbENRTDZFZnFtQl8zbDVPSTlWNmE4cV9IckZIbGRwQTA3bUZ5bUgyRFh1cURpcFc5S2xlcnFmWHFfTEZ2VkFRcXBDR3RCNUpzTUM0SVQxWTNxNlBjXzFDbnVwc1AtRE9LXzJBLTdHclQ0WVQtcXgzS1huempnWDJReVE5cERzRWJjaENNNDBxRFdxaXhmam1UbkNQdml0blNUYmphcnRDTFk3aGVQU0tvaDF2N0NDdUtWc3FIX0JtQVgtS25QZVRiSw?oc=5"
+   },
+   {
+    "title": "Maine had the most power outages in the US on Christmas. It\u2019s nothing new.",
+    "source": "Portland Press Herald - Maine Sunday Telegram",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLVNFcWZfaHZhRUhDaEZzNVVXaFI5MmlKWkR0bWg5OGxvZmptX0pCbUJPSDNvUm94c0ZYeDcwWGJjMTZkQVBHVXlZZWF4THBpUUJJeE9UT2JUVjRLRDBiVW1BbUNCVE1UcHVLcmllWUJ4dDByOXlTd09VSlR3UnJzWWNnUGpqLUJxX29heFFRZGE1VEVPRWJITjJJbm1zUVpqS2NXcTRNaXhRQWdpcmEtVTZHLUNXcVE?oc=5"
+   }
+  ],
+  "florida": [
+   {
+    "title": "BOWL FINAL: Nebraska 22, Florida 18",
+    "source": "Florida Gators",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY1p2X1lxTUJjSUNLYTVLOFZwOE5CYVB2T0s5ajgxNzN0dHc5ZlBQRTktXzhkcjgxVE9FaW5vZ3FLVklpT3FXX2JyeUY0V3JjWTVlSnVvbTVsaEJtdk02LTJMNENXSW1Ma3NNZlIwcmdHUHM3UUdHa3lkZWtmQUM2eW1SZmYyUEEtNTcyXzEwWXR3QVZHSUZrQW5CU1RHS04zeFFoaW5pVGZpYVIzVDY4?oc=5"
+   },
+   {
+    "title": "Amendment 3, more Florida laws going into effect Jan. 1 | Here's the list:",
+    "source": "WESH",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRzNid1hhd3dkQXlDX3pSVlVwV1IxdmpwcWJpZ3FRb1pLYjhyUUNPdjFXZTNCWlo0NVA1aEU4S19PSHlIOG85NDNtYm9JbEtYMDhZT1ljN0x3VzhOTWlMSTVtazZhQzFfOThHUnkyZEt2dFh2Z2k5d1FJd2Z6SFJYRTRDWQ?oc=5"
+   },
+   {
+    "title": "Nebraska 22-18 Florida (Dec 31, 2026) Game Recap",
+    "source": "ESPN",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KSWpPbVlrOUZDVnpiQlc0Q0d5Z3BPeVVhci1wWGRaOUxzOGdmYWpndGhjazBXZWIwWG1MNUFfMS1MNDNjamYtNkZhelp4cEtpVnZCczE5QXAyeWFOUTBuLV85aVZiUVh6Q0hiWQ?oc=5"
+   },
+   {
+    "title": "Sumrall, Faulkner discuss Florida QB Will Griffin's development: 'Excited about his trajectory'",
+    "source": "247Sports",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRTMwTFN0SVc1cHBNVXo0bHFNTDVQSHRyUmZLRFIwcldtMXVaWEtiX1AtU0xHcGNnVEtiMHlCdVBpU2FWNms4ZTExaXEwNDZINThSUkk3STNsWkQyb2U3Q1l3YUtGTGFPWkZvUnJ2U0ZLMFhKNV9ELVROOTNlRTFUYXRIalpRTkpBSjdrS0cyTEhzTkx1cWxmbzJ2NkVObl9NYnN0andhMVd0dF9xYUwzZGJwRDEwLTdvM3g0bGp3aExSSmtqSHFBdzhJbnE?oc=5"
+   },
+   {
+    "title": "Kamryn Grant Grabs Another SWAC Award - Florida A&M",
+    "source": "FAMU Athletics",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaFhsRFFuZXVFSkRXb1N2dHhxUDE5RGhhYzlfdGtsUmVpQlJtUjVaRnVuOTN6RjhLSjQ0QnVYaXhwYkVKR09fM2ZObTBjTXo0clJfUWFyei1JV05ZQXJ4czhRWFZjLXZabWdPSnRJQktYaE12TENzV0lPQlFpZzhfbHByUGRxN1A5ZWs3NnBkV1ZHZG53Z2hTOS1GS0JaUW9jRGEwSw?oc=5"
+   },
+   {
+    "title": "10 Best Small Towns in Florida With Mom-and-Pop Businesses, Quiet Shorelines, and Laid-back Vibes",
+    "source": "Travel + Leisure",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSHc4aXNMRXBYcXM4SzBsTXRCbUhUSXhwTTg4Rm92TjNwTWViYnhLWHRnVW50TC1OLW5jcXlNUFhOV3UwZXByenZDNnNMZlEzQUJaZ2lTYzZ4VWxJeHdXd0dHQWdTZ1duMnlZRUxBb01XN3VNdGZJdlQzY0RnYU9Vci00MA?oc=5"
+   },
+   {
+    "title": "Nebraska Beats Florida, Gets Eight Wins, and Wins Ugly Like Iowa",
+    "source": "Corn Nation",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcFY2T3dic3JGcDJESUp2UkxBcjVOdnpqZ3YtamZKZjA2d3VoVWxCSWNBWUFEWUoxVnU4eEpIeWZjbktNOGxFaF9IWEpNUkptLUtRMXZrRE9oenlPaWdVRzl4TW5KN1RCQmZJWElqMGNNT1o4VXhkRG50TzV6SGdyR000dkhnS09yeFdpZW1xZVJpSzE4bWpPNjJEaHVlTnFlRkVIeG50QzA?oc=5"
+   },
+   {
+    "title": "NOTEBOOK: Barkov streaking into 2027; A December to remember in Florida",
+    "source": "NHL.com",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS1F1SjhIelhIdWxBY1h3MXU4RnlMZFVZNDh0UlFyazFvSGlqZWN1ZnJTLWNHbm11MlRvM1R3SU9jQ29mTzdEa3BVSFZ6em5aVGhnd3dsdGdkaU02YlNoVktqMmRSc2d1NjU3RFhFVDBpN0dwV1pMekVOTmp3MDNFWTRhaVZyQzJWbTl0MTRweGJUcW1jOUlMckUxLUNjVDBCRTJFTHdn?oc=5"
+   }
+  ],
+  "denver": [
+   {
+    "title": "Injury Report: Pair of Broncos remain limited in practice ahead of Week 17 game vs. Patriots",
+    "source": "Denver Broncos",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWhPUFZYdnhHNVpIYjVDWFZ1ajN5b0syRnVGUHp4TXN1aTluTTRrMjRIbnlCMVZfRThTcmNucjJUeGt5Nm1HdTFBRTdGeFlwTG10QlZGVjhXT3hyQXpsYzBmY09jb2hzWXFsREFwQVdrN3dwVlJqa2wxdGktcHFVT1FkQV84VUpoLUJKQkg5UXc2RXliekduOGlCQnc0bXduVTllZVY1bmVKRFM5amplU2NIcXVsbWVkUkNoUGRMaE9ZMWpsMTJ0eVlkOTNFZ3BKMmdZaA?oc=5"
+   },
+   {
+    "title": "Six Denver Broncos players named to AFC Pro Bowl team",
+    "source": "Denver7",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdFZEQTM4VnFaUUt5TUJLajZhSjltWVFZNVprZUdvRWFvUGFjZ3Nockk5T0Y0STJETHdRTU9jTXZvWjJjU2JtX2VnR1Z1UlBmdmhXM0tfV3Yza0VmeWdCTlNQd3dYc3RnQWJZMWItcW4wUGhxMlh3Z1NlTXpmd0hnOVV4MXJLNnFSYVkya1RZUDZKSFlFLUp3?oc=5"
+   },
+   {
+    "title": "Broncos cut safety ahead of Patriots game (but he could return)",
+    "source": "Broncos Wire",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVVpPRWtINkdtQ3NDSWRhWHVhOUVQcEttSTVwSlVuZVRwRVQwM092ZzlQRUpnSXBJX2FTV1pOcGh3UlR2N0NMZlZaZW9Vc29za21rSGMwSm9meV9WT2hka0tlOVM3WVpLRk5ReU9XSjVuTHhmNFJIRWUtN0NOd2hVZVpFbTV3M0xpeDdGRExTOWdVQnJST1FrSG90NHI0eW1sN0V4UW9lM01QOGRaVHduQWxDN3N5cUpU?oc=5"
+   },
+   {
+    "title": "Denver Broncos at New England Patriots: TV channel, time, what to know",
+    "source": "KRQE",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaUpScktXa2pTai1VQl9lT3JMbEpsZDRqbW1tQ2sxa2tSbTg1VDB5bnZDMUxJU2lnT0ljLURPZmEwNVFPVEpVRGNTR0dXeXdDVmFVa2lVSDlHVVlrdXpRdEM3VDhCby15aDNmSFpHYWxncEZYWllRSWZ3NHlSNzJMMWlMTS1xblZNamdXNklTaHdqcG5laURSZzlxNTLSAaIBQVVfeXFMUDdmcWFWSlBqZzdQVE9oTEJzTEphR19jUVNYaUFIdllYNWJhOXh4OEFkSFVlQXA4Uk5mUHFXNllQR3V2OHRsVGtYNkFqaWR5MzY0U1J1bFU5ZjhFWGRFRkk4RkxOVl96VEtJMGV3YmlKd00wZnZxNC1SazczVUQwcXVJQjlnR2tjMldpRWpvc3ZfNV9MRktNclR5dDNRd1BiZk5n?oc=5"
+   },
+   {
+    "title": "Nuggets play Timberwolves on New Year's Eve | Denver Nuggets",
+    "source": "NBA.com",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BY0ZHdE94eFh0bnJlM3Zaa3FkN3dSa2ZiUTVKODBTT3pma2FmVzdzalBVbWtKTkJ0Y2RXeElGbzViVHZjYmtWbVhVVFdVZ2Z0aGh5Ymh4SVZxU0JxZGk3eTVkd25yMmtTYnNWcHJaNk5aN00yOVE?oc=5"
+   },
+   {
+    "title": "Nuggets vs. Timberwolves | 3 takeaways from Denver\u2019s rivalry response",
+    "source": "Denver Gazette",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOFBLNzJDLWVZMjE1ekFBdUhWNXczY3pfcGF3S1FsVnpWaHd4azBSVkRpWm5Ia0FMRHZFMWdqcDVOR3I5VnRiSnFPSVRiODdtNG1WWkU4bXNkc2FGTzRXNWpHWHBTa3BjMlE3cnhBQ1VmSnNTRWpVanFPRnJPcjFDcjItM0Uwd3lmOTROdHhZakNScnJVanJLT25NUVhUV21ybWd0eFdRb3o1VTQ?oc=5"
+   },
+   {
+    "title": "Avalanche melt down in NHL Winter Classic, lose to Mammoth in final seconds \u2013 Denver Sports",
+    "source": "Denver Sports 104.3 The Fan",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX3hNcTJSc1JzV3czemg1WVRhdXNwMnJwVVhCTjV2SVBpb29xVFgwa1FUR2xyOV9scENfVUtQX2RCTUJfd1pZdWk4QzZRSFlxejJDbFR6cGM4dVl3M0hBUXRwMkhtVXRKdG9JTENPNzVDT2tLUGJSOXBra3E2a1FBS1ZoYnZiWmlJNzllYmdzM1dLaGlSM0xNN0ozeFdrVVVrN0FhMXVjLS1WYUpaRlJiQXVYQjUyUzRFc0pBZ2N3?oc=5"
+   },
+   {
+    "title": "After overcoming series of obstacles, ILB Alex Singleton relishes hard-earned and 'truly special' first career Pro Bowl nod",
+    "source": "Denver Broncos",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQR19MQ1REWmtwdEcwemZLc0RiUE9ROTFTZ1JteEtES3pCZ0hIZERPb3pZUHZRRU5uQ1BoWHZCUTEtZlZpTVlGdkZuYjQ3UnpUSkxBRm5hTHpoN3N6UGF2SVZuTGNMTFdDbHZPLUJvdV8wWVZkRE81RFBrVG5vM0VFR2pOdDgwRkE0eGxHVVhXN3pJMXV5SG1ZMEpETVNVaHg2RC1HRXFLQkNTTGt4eExFRFNKNmJTSWFuSEtYaUFTb1g3VXRQSVB1X1M3aG5yTkYyZVFQOWYzU2dkNXh3VHFFZl9fc0NkYlYyT3E0?oc=5"
+   }
+  ],
+  "national": [
+   {
+    "title": "Russia Kills Six in Violation of Ceasefire, Ukraine Says",
+    "source": "U.S. News & World Report",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEJxUFVyZkFVN01sdHVkLWdQc2o4MVpTVjBoRjFHQTFacDVBelRsUGs3VTV3dG03X1FicmIyRmFBVjUtS3l1UXltV1Ywb2NiYmZlVnRQTDRrT3dtNm1PNk1la3Q1eGdtR1JEQ2plcDNNTzdQdkRBU0ZPQ3FHYnhsaFcwekt2YUliU2cyTzUybVVGcUx4NGFSdExYX0VXNXg2SlU3QWptcFh6UWxjbVE?oc=5"
+   },
+   {
+    "title": "Potentially catastrophic new year storm bears down on California",
+    "source": "The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTE94U0VUT2hlS2N4YVhId0g1YTFkbXp6Q1hOUVZCMnlCaHBWVTg5TnZ6N3p2WUROY3VLY0Z2b0NNTlpITnZHZ09TVzYyQ1VlTXgxeGNEZE1DalFDOVlqdG50dVdZajhIbmZGV2xyMEY2dmxoTDRsSWVLdnprS0xLTWkzXzVzbTU0amc?oc=5"
+   },
+   {
+    "title": "Iran\u2019s deeply buried nuclear site poses a challenge for biggest U.S. bombs",
+    "source": "The Washington Post",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMGRoUGhGV1JjTzY5RDBJNmM5b1VzbXVmamNOY0lSNmVyaWdEeUdwS290LXFtLVd2OHJIaWVRcW1jMXN2bENYUlZqUENKeGxpMW5ZUVNDVFBQYUowR08wejFaUHRMbnVvNkdKWHZBYXl3c2tSUmFGbndGLTc3U1NnaGs3TFZkQjZZcExsRGlYbFMxMFQ4WGoweXpFaTYxUmlueVctdzR0b2pBQ3pvbnZPcXI3QTZZczdRbEtjWEhZM3pqY3d5X2psaXJ5RzA0U01S?oc=5"
+   },
+   {
+    "title": "Check out Ohio's best colleges, ranked by U.S. News",
+    "source": "The Columbus Dispatch",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMU9jaXd1eUI5TVJ4UW9QYlpuQ2ZvODNlcHRCZi1wWVd2UkhlOU95UlNOR0dJaDJOb0Q2SkdhdHZKU0VXNFl2bUlVYXBGYWp6RTYwY2MwcGxsOHpuY0tIYXhGTkdUOVVfbjFpYUpPQ08tYXNWdmhTOTY1clUyNGJqNHRUdUJROUV1cnNLa01yNXBuOWtK?oc=5"
+   },
+   {
+    "title": "Corvallis' Good Samaritan Regional makes U.S. News top three in Oregon maternity care",
+    "source": "KVAL",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUHFSd3Fzb2xBVF9pYWRPbDZHalhmdWU1WnZVSjc1b0lxTHlmbjJJbHJHMHZZZlo1b1NzMmZ1bkVfaEZudlpra2QzcEplS0E3RVh4NExRejZ4cVlTS3YwR25vYktDUml4cVI3eDJwUnYwMFAzUTd4UEhiUl9pYWhVa1hKYmI2Y2l2c01oMTBSU3ByXzFRV1J6eGQ5SlM2X1VPYjdzalZEcTZvYnFCTjdR?oc=5"
+   },
+   {
+    "title": "Beloved nurse and professor released after spending three months in ICE custody",
+    "source": "The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMG9melp2VllRNDcwWUs0OEtqVGYxVk1HaTJoQkdTQlJUQVBFcjRGU29vbS0tTnRiV1NMT1NGR2RSNzNPR3RBUkF6SHRPajJYZUNHTUJzS3kyeFdNdzlLN1l0LUhPY3lFSXdZdUN2TXQ4WjdWakxRdjluaFRoa2tUX3ZVMEhKUW1UdUozekUtUzh4d3M0bkFCZnRRTQ?oc=5"
+   },
+   {
+    "title": "Colleges With High First-Year Retention Rates | Best Colleges | U.S. News",
+    "source": "U.S. News & World Report",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYmdEakczanRWODFLQnRaQU54eXRhbVFnRThqQlJ5MWlGMnNpLWJsUi1uM00yUWpmdWtNX0JjUXdRYnpXUF9vUFpMbEFDUlJSMzhpbjFKNXdRN2g2NzZtQWxjTXlkZHZDNTBPT2tSQm5rNGhsY25rYzNRWEs0YnNTdHByX1YtYkRrMDBaR0RXTkF0WUhtc2JvSjdJUlo0ME90WENQQ2x3?oc=5"
+   },
+   {
+    "title": "China Calls for Strict Controls on AI to Curb 'Extreme Risks' in New Draft Law",
+    "source": "U.S. News & World Report",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQanJwS19HUlVIajAwaUw2ZXBLdDB3RkdKZnpOOVd3RXVuSUhGbXVOZTRZajRLVVF6bVdHdW1Zek93VzRIbjJkcTJ4TlY2a3E5NVpWNkxTUU91Nk9CaHdqWVpGTXp3bkdJcGtxVmN6UHNuVEd4eUdBVHdwNUxhTGVfZW00YkJNeHppU0RPNjdiTjFjUmE0dGtGZGY2SFNlYzN1MFA2elNBREZVYUhJNi1LRXFYaWVmakdLeW5JWkloa1dvZkZVeS1BMHpRWjdLZw?oc=5"
+   }
+  ]
  }
 }
